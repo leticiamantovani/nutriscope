@@ -1,12 +1,12 @@
 "use client";
 
 import { Check } from "lucide-react";
-import { motion } from "framer-motion";
+import { Fragment } from "react";
 import { cn } from "@/shared/lib/utils";
 import type { AnalysisPhase } from "../model/analysis";
 
 const STEPS: { phase: AnalysisPhase; label: string; live: string }[] = [
-  { phase: "reading", label: "Reading ingredients", live: "Reading the product ingredients…" },
+  { phase: "reading", label: "Reading", live: "Reading the product ingredients…" },
   { phase: "classifying", label: "Classifying", live: "Classifying each ingredient…" },
   { phase: "explaining", label: "Explaining", live: "Generating the explanation…" },
 ];
@@ -19,9 +19,10 @@ export interface AnalysisProgressProps {
 }
 
 /**
- * Three-step indicator that mirrors the stream: reading → classifying →
- * explaining. The active step pulses; completed steps show a check.
- * A visually hidden status line announces changes to screen readers.
+ * Three-step status line that mirrors the stream: reading → classifying →
+ * explaining. The active step prints reversed with a blinking block
+ * cursor; completed steps get a check. A visually hidden status line
+ * announces changes to screen readers.
  */
 export function AnalysisProgress({ phase, className }: AnalysisProgressProps) {
   const current = ORDER.indexOf(phase);
@@ -35,44 +36,32 @@ export function AnalysisProgress({ phase, className }: AnalysisProgressProps) {
       <p role="status" className="sr-only">
         {liveText}
       </p>
-      <ol className="flex flex-wrap items-center gap-x-5 gap-y-2" aria-hidden="true">
+      <ol className="type-label flex flex-wrap items-center gap-x-1 gap-y-1" aria-hidden="true">
         {STEPS.map((step, index) => {
           const state =
             index < current ? "done" : index === current ? "active" : "pending";
           return (
-            <li
-              key={step.phase}
-              className={cn(
-                "flex items-center gap-2 text-small font-medium transition-colors",
-                state === "active" && "text-foreground",
-                state === "done" && "text-brand-green-strong",
-                state === "pending" && "text-muted-foreground/70",
-              )}
-            >
-              <span className="relative flex size-5 items-center justify-center">
-                {state === "done" ? (
-                  <Check className="size-4" />
-                ) : (
-                  <>
-                    <span
-                      className={cn(
-                        "size-2.5 rounded-full",
-                        state === "active" ? "bg-primary" : "bg-border",
-                      )}
-                    />
-                    {state === "active" ? (
-                      <motion.span
-                        className="absolute inset-0 rounded-full bg-primary/30"
-                        animate={{ scale: [0.6, 1.4], opacity: [0.7, 0] }}
-                        transition={{ duration: 1.2, repeat: Infinity, ease: "easeOut" }}
-                      />
-                    ) : null}
-                  </>
+            <Fragment key={step.phase}>
+              {index > 0 ? <li className="text-muted-foreground">/</li> : null}
+              <li
+                className={cn(
+                  "inline-flex items-center gap-1.5 px-1.5 py-0.5",
+                  state === "done" && "text-foreground",
+                  state === "active" && "bg-foreground text-background",
+                  state === "pending" && "text-muted-foreground",
                 )}
-              </span>
-              {step.label}
-              {state === "active" ? "…" : ""}
-            </li>
+              >
+                {state === "done" ? (
+                  <Check className="size-3.5" />
+                ) : (
+                  <span className="tabular-nums">{index + 1}</span>
+                )}
+                {step.label}
+                {state === "active" ? (
+                  <span className="caret-blink inline-block h-3 w-1.5 bg-current" />
+                ) : null}
+              </li>
+            </Fragment>
           );
         })}
       </ol>

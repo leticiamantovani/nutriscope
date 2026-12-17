@@ -3,18 +3,28 @@ import { Container } from "@/shared/components/container";
 
 export function VerdictExplainer() {
   return (
-    <section aria-labelledby="verdict-title" className="bg-brand-sand/60 py-16 sm:py-20">
+    <section id="verdicts" aria-labelledby="verdict-title" className="scroll-mt-4 pb-16 sm:pb-24">
       <Container>
-        <div className="mb-8 max-w-xl space-y-2">
-          <h2 id="verdict-title" className="text-heading">
-            Four levels, no ambiguity
-          </h2>
-          <p className="text-muted-foreground">
-            Each level has its own color, icon, and name — you never rely on
-            color alone to understand the verdict.
-          </p>
+        <div className="bar-t grid gap-10 pt-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-16">
+          <div className="space-y-4">
+            <h2 id="verdict-title" className="text-display">
+              Four verdicts
+            </h2>
+            <p className="max-w-md text-muted-foreground">
+              Every ingredient gets exactly one. Each verdict has its own mark
+              and name as well as its color, so a report reads the same
+              printed in black and white.
+            </p>
+            <p className="max-w-md font-mono text-small">
+              <span className="font-semibold text-pen" aria-hidden="true">
+                *
+              </span>{" "}
+              An asterisk means the AI estimated the verdict because the
+              ingredient isn&apos;t in the curated list.
+            </p>
+          </div>
+          <VerdictLegend />
         </div>
-        <VerdictLegend variant="detailed" />
       </Container>
     </section>
   );

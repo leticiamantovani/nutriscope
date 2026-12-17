@@ -2,67 +2,52 @@ import { cn } from "@/shared/lib/utils";
 import { VERDICTS_BY_SEVERITY, VERDICT_META } from "../model/verdict";
 
 export interface VerdictLegendProps {
-  /** `inline` = compact row for the results card; `detailed` = with descriptions. */
-  variant?: "inline" | "detailed";
   className?: string;
 }
 
-/** Always-visible key for the four verdict levels (icon + color + label). */
-export function VerdictLegend({
-  variant = "inline",
-  className,
-}: VerdictLegendProps) {
+/**
+ * The verdict key, boxed like a nutrition panel. Each line uses the same
+ * row treatment as the report, so the key shows exactly what to look for.
+ */
+export function VerdictLegend({ className }: VerdictLegendProps) {
   return (
-    <ul
-      aria-label="Verdict legend"
-      className={cn(
-        variant === "inline"
-          ? "flex flex-wrap gap-x-4 gap-y-2"
-          : "grid gap-3 sm:grid-cols-2",
-        className,
-      )}
-    >
-      {VERDICTS_BY_SEVERITY.map((verdict) => {
-        const meta = VERDICT_META[verdict];
-        const Icon = meta.icon;
-        return (
-          <li
-            key={verdict}
-            className={cn(
-              "flex items-start gap-2",
-              variant === "detailed" &&
-                "rounded-2xl border bg-card p-4 shadow-xs",
-            )}
-          >
-            <span
+    <div className={cn("border-2 border-foreground bg-card p-3 sm:p-4", className)}>
+      <p
+        aria-hidden="true"
+        className="font-display condensed text-heading font-black uppercase"
+      >
+        Verdict key
+      </p>
+      <div className="bar-t mt-2" aria-hidden="true" />
+      <ul aria-label="Verdict legend">
+        {VERDICTS_BY_SEVERITY.map((verdict) => {
+          const meta = VERDICT_META[verdict];
+          const Icon = meta.icon;
+          return (
+            <li
+              key={verdict}
               className={cn(
-                "flex shrink-0 items-center justify-center rounded-full border",
-                meta.classes.chip,
-                variant === "inline" ? "size-6" : "size-9",
+                "grid gap-x-4 gap-y-1 border-b border-l-4 border-b-border px-3 py-3 last:border-b-0 sm:grid-cols-[11rem_minmax(0,1fr)] sm:items-baseline",
+                meta.classes.row,
               )}
-              aria-hidden="true"
             >
-              <Icon className={variant === "inline" ? "size-3.5" : "size-5"} />
-            </span>
-            <span className="min-w-0">
               <span
                 className={cn(
-                  "block font-semibold",
-                  variant === "inline" ? "text-small leading-6" : "text-body",
-                  meta.classes.ink,
+                  "inline-flex items-baseline gap-1.5 font-mono text-small tracking-wide uppercase",
+                  meta.classes.mark,
                 )}
               >
+                <Icon className="size-4 shrink-0 translate-y-[0.18em]" aria-hidden="true" />
                 {meta.label}
               </span>
-              {variant === "detailed" ? (
-                <span className="block text-small text-muted-foreground">
-                  {meta.description}
-                </span>
-              ) : null}
-            </span>
-          </li>
-        );
-      })}
-    </ul>
+              <span className="text-small">
+                <span className="sr-only">: </span>
+                {meta.description}
+              </span>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
   );
 }

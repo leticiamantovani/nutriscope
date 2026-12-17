@@ -1,58 +1,55 @@
-import { Keyboard, ScanSearch, MessageSquareText } from "lucide-react";
 import { Container } from "@/shared/components/container";
 
 const STEPS = [
   {
-    icon: Keyboard,
-    title: "Type the product",
-    text: "A common name is enough: “instant noodles”, “sandwich cookie”. No sign-up.",
+    title: "Type what's on the front of the package",
+    text: "A plain name works: “instant noodles”, “sandwich cookie”, “cola”. Add the brand if you know it. No account needed.",
   },
   {
-    icon: ScanSearch,
-    title: "We read the list",
-    text: "We look up the product in Open Food Facts and classify each ingredient into four levels.",
+    title: "We find the ingredient list",
+    text: "The product is looked up in Open Food Facts, an open database of packaged food. Each ingredient is checked against a curated list and gets one of four verdicts.",
   },
   {
-    icon: MessageSquareText,
-    title: "Understand the alerts",
-    text: "The AI explains, in plain language, why each item deserves attention.",
+    title: "Read the note",
+    text: "A short explanation covers the ingredients worth worrying about, and why. If an ingredient isn't in the curated list, the AI estimates its verdict and we mark it with an asterisk.",
   },
 ];
 
+/** "Directions for use", set like the side panel of a box. */
 export function HowItWorks() {
   return (
-    <section id="how-it-works" aria-labelledby="how-title" className="py-16 sm:py-20">
+    <section id="how-it-works" aria-labelledby="how-title" className="scroll-mt-4 pt-6 pb-16 sm:pt-10 sm:pb-24">
       <Container>
-        <div className="mb-8 max-w-xl space-y-2">
-          <h2 id="how-title" className="text-heading">
-            How it works
-          </h2>
-          <p className="text-muted-foreground">
-            One flow, three steps, no menus.
-          </p>
-        </div>
-        <ol className="grid gap-4 sm:grid-cols-3">
-          {STEPS.map((step, index) => {
-            const Icon = step.icon;
-            return (
+        <div className="bar-t grid gap-10 pt-8 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-16">
+          <div className="space-y-4">
+            <h2 id="how-title" className="text-display">
+              Directions
+            </h2>
+            <p className="max-w-xs text-muted-foreground">
+              No account and nothing to install. All you need is the name on
+              the package.
+            </p>
+          </div>
+          <ol className="border-t border-foreground">
+            {STEPS.map((step, index) => (
               <li
                 key={step.title}
-                className="group rounded-3xl border bg-card p-6 shadow-xs transition-[transform,box-shadow] duration-(--duration-base) ease-(--ease-soft) hover:-translate-y-0.5 hover:shadow-md"
+                className="grid grid-cols-[3.25rem_minmax(0,1fr)] gap-x-5 border-b border-foreground py-6 sm:grid-cols-[5.5rem_minmax(0,1fr)] sm:gap-x-8 sm:py-8"
               >
-                <div className="mb-4 flex items-center justify-between">
-                  <span className="flex size-11 items-center justify-center rounded-2xl bg-accent text-primary">
-                    <Icon className="size-5" aria-hidden="true" />
-                  </span>
-                  <span className="font-heading text-heading text-muted-foreground">
-                    0{index + 1}
-                  </span>
+                <span
+                  aria-hidden="true"
+                  className="font-display condensed text-mega font-extralight leading-[0.78] tabular-nums"
+                >
+                  {index + 1}
+                </span>
+                <div className="space-y-2">
+                  <h3 className="text-heading">{step.title}</h3>
+                  <p className="max-w-prose text-muted-foreground">{step.text}</p>
                 </div>
-                <h3 className="text-body font-bold">{step.title}</h3>
-                <p className="mt-1 text-small text-muted-foreground">{step.text}</p>
               </li>
-            );
-          })}
-        </ol>
+            ))}
+          </ol>
+        </div>
       </Container>
     </section>
   );

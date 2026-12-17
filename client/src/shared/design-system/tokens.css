@@ -2,73 +2,96 @@
  * NutriScope design tokens.
  * Single source of truth for color, type scale, radius and motion.
  * Components must consume these through Tailwind utilities
- * (bg-primary, text-verdict-avoid, font-heading, text-display…) —
+ * (bg-primary, text-verdict-avoid, font-display, text-mega…) —
  * never hardcode hex/oklch or font names elsewhere.
+ *
+ * Direction: a printed label read with a blue pen in hand.
+ * Paper + ink carry the page; cobalt "pen" is the only accent and marks
+ * our own annotations (focus, selection, estimates, notes). Structure
+ * comes from rules, not cards or shadows.
  */
 
 :root {
   color-scheme: light;
 
-  /* ---- Brand palette (warm + fresh accent) ---------------------------- */
-  --brand-orange: oklch(0.74 0.16 58);
-  --brand-orange-strong: oklch(0.56 0.17 46);
-  --brand-coral: oklch(0.74 0.15 30);
-  --brand-mustard: oklch(0.86 0.13 92);
-  --brand-green: oklch(0.80 0.15 135);
-  --brand-green-strong: oklch(0.52 0.13 148);
-  --brand-cream: oklch(0.985 0.01 85);
-  --brand-sand: oklch(0.955 0.02 80);
-  --brand-cocoa: oklch(0.27 0.03 50);
-  --brand-cocoa-soft: oklch(0.47 0.03 55);
+  /* ---- Print palette --------------------------------------------------- */
+  --paper: oklch(0.958 0.014 84);       /* unbleached stock, page ground */
+  --paper-deep: oklch(0.925 0.02 80);   /* kraft, secondary surfaces */
+  --label-stock: oklch(0.985 0.007 88); /* fresh label, result sheet */
+  --ink: oklch(0.21 0.014 60);          /* warm process black */
+  --ink-soft: oklch(0.43 0.016 62);     /* secondary text, ≥ 7:1 on paper */
+  --hairline: oklch(0.80 0.018 75);     /* thin rules between rows */
+  --pen: oklch(0.45 0.2 264);           /* cobalt ballpoint — the accent */
+  --pen-soft: oklch(0.9 0.05 264);
 
   /* ---- Semantic surface/ink tokens (shadcn contract) ------------------ */
-  --background: var(--brand-cream);
-  --foreground: var(--brand-cocoa);
-  --card: oklch(1 0 0);
-  --card-foreground: var(--brand-cocoa);
-  --popover: oklch(1 0 0);
-  --popover-foreground: var(--brand-cocoa);
-  --primary: var(--brand-orange-strong);
-  --primary-foreground: oklch(0.995 0.005 85);
-  --secondary: var(--brand-sand);
-  --secondary-foreground: var(--brand-cocoa);
-  --muted: oklch(0.95 0.015 80);
-  --muted-foreground: var(--brand-cocoa-soft);
-  --accent: oklch(0.95 0.05 92);
-  --accent-foreground: var(--brand-cocoa);
-  --destructive: oklch(0.55 0.19 27);
-  --border: oklch(0.90 0.02 75);
-  --input: oklch(0.87 0.025 75);
-  --ring: var(--brand-orange);
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--label-stock);
+  --card-foreground: var(--ink);
+  --popover: var(--ink);
+  --popover-foreground: var(--paper);
+  --primary: var(--ink);
+  --primary-foreground: var(--label-stock);
+  --secondary: var(--paper-deep);
+  --secondary-foreground: var(--ink);
+  --muted: var(--paper-deep);
+  --muted-foreground: var(--ink-soft);
+  --accent: var(--pen-soft);
+  --accent-foreground: var(--ink);
+  --destructive: oklch(0.5 0.19 27);
+  --border: var(--hairline);
+  --input: var(--ink);
+  --ring: var(--pen);
 
   /* ---- Verdict colors — RESERVED ------------------------------------
-   * Used exclusively by the ingredient verdict system (chips, legend,
-   * summary). Never reuse for buttons, links or decoration, so the
+   * Used exclusively by the ingredient verdict system (report rows,
+   * tally, key). Never reuse for buttons, links or decoration, so the
    * meaning of each color stays unambiguous.
-   * Ink tokens (text/icon) are ≥ 4.5:1 on their -soft background.
+   * Ink tokens are ≥ 4.5:1 on paper, label stock and their -soft fill.
+   * "danger" prints reversed (light text on a solid block) so it always
+   * dominates the page.
    */
-  --verdict-ok: oklch(0.44 0.11 155);
-  --verdict-ok-soft: oklch(0.95 0.04 155);
-  --verdict-ok-border: oklch(0.80 0.09 155);
+  --verdict-ok: oklch(0.45 0.1 150);
+  --verdict-ok-soft: oklch(0.94 0.035 150);
+  --verdict-ok-border: oklch(0.72 0.08 150);
 
-  --verdict-caution: oklch(0.50 0.12 72);
-  --verdict-caution-soft: oklch(0.965 0.06 92);
-  --verdict-caution-border: oklch(0.82 0.11 88);
+  --verdict-caution: oklch(0.49 0.105 68);
+  --verdict-caution-soft: oklch(0.945 0.05 85);
+  --verdict-caution-border: oklch(0.74 0.11 80);
 
-  --verdict-avoid: oklch(0.49 0.18 28);
-  --verdict-avoid-soft: oklch(0.955 0.035 28);
-  --verdict-avoid-border: oklch(0.70 0.16 28);
+  --verdict-avoid: oklch(0.49 0.19 28);
+  --verdict-avoid-soft: oklch(0.935 0.04 28);
+  --verdict-avoid-border: oklch(0.57 0.2 28);
 
-  --verdict-danger: oklch(0.38 0.16 8);
-  --verdict-danger-soft: oklch(0.94 0.04 8);
-  --verdict-danger-border: oklch(0.52 0.18 8);
-  --verdict-danger-foreground: oklch(0.99 0.005 8);
+  --verdict-danger: oklch(0.33 0.12 15);
+  --verdict-danger-soft: oklch(0.93 0.035 12);
+  --verdict-danger-border: oklch(0.33 0.12 15);
+  --verdict-danger-foreground: oklch(0.975 0.012 84);
+
+  /* ---- Texture --------------------------------------------------------- */
+  /* Monochrome paper grain: alpha-only noise, tinted by whatever is under it. */
+  --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.16'/%3E%3C/svg%3E");
+  --halftone-size: 5px;
+
+  /* ---- Type axes ------------------------------------------------------- */
+  --stretch-condensed: 62%;
+  --stretch-narrow: 82%;
+  --stretch-wide: 118%;
 
   /* ---- Shape & motion ------------------------------------------------- */
-  --radius: 1rem;
+  --radius: 0.125rem;
+  --rule-hair: 1px;
+  --rule: 2px;
+  --rule-heavy: 3px;
+  --rule-bar: 8px;
+
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-print: cubic-bezier(0.7, 0, 0.25, 1);
+  --ease-stamp: cubic-bezier(0.3, 1.6, 0.5, 1);
   --duration-fast: 150ms;
   --duration-base: 260ms;
+  --duration-print: 620ms;
 }
 
 @theme inline {
@@ -92,15 +115,12 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
-  /* Brand (decorative use: illustration, gradients, marks) */
-  --color-brand-orange: var(--brand-orange);
-  --color-brand-orange-strong: var(--brand-orange-strong);
-  --color-brand-coral: var(--brand-coral);
-  --color-brand-mustard: var(--brand-mustard);
-  --color-brand-green: var(--brand-green);
-  --color-brand-green-strong: var(--brand-green-strong);
-  --color-brand-sand: var(--brand-sand);
-  --color-brand-cocoa: var(--brand-cocoa);
+  /* Print (pen = the one accent; everything else is paper and ink) */
+  --color-pen: var(--pen);
+  --color-pen-soft: var(--pen-soft);
+  --color-paper: var(--paper);
+  --color-paper-deep: var(--paper-deep);
+  --color-ink: var(--ink);
 
   /* Verdict (reserved) */
   --color-verdict-ok: var(--verdict-ok);
@@ -117,19 +137,29 @@
   --color-verdict-danger-border: var(--verdict-danger-border);
   --color-verdict-danger-foreground: var(--verdict-danger-foreground);
 
-  /* Typography — two families, four sizes */
-  --font-heading: var(--font-nunito), ui-rounded, system-ui, sans-serif;
-  --font-sans: var(--font-inter), system-ui, sans-serif;
+  /* Typography — one grotesque across widths + one mono for data */
+  --font-display: var(--font-archivo), "Arial Narrow", sans-serif;
+  --font-sans: var(--font-archivo), sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
 
-  --text-display: clamp(2.25rem, 1.4rem + 3.6vw, 3.5rem);
-  --text-display--line-height: 1.05;
-  --text-display--letter-spacing: -0.02em;
-  --text-display--font-weight: 800;
+  /* Display steps are set extra-condensed (see `condensed` in globals.css). */
+  /* Bounded by viewport height too, so the search stays above the fold. */
+  --text-mega: clamp(3.5rem, min(1.5rem + 6.5vw, 13svh), 7.5rem);
+  --text-mega--line-height: 0.84;
+  --text-mega--letter-spacing: -0.012em;
+  --text-mega--font-weight: 900;
 
-  --text-heading: clamp(1.375rem, 1.1rem + 1.1vw, 1.875rem);
-  --text-heading--line-height: 1.15;
-  --text-heading--letter-spacing: -0.01em;
-  --text-heading--font-weight: 700;
+  --text-display: clamp(2.75rem, 1.7rem + 4.4vw, 5rem);
+  --text-display--line-height: 0.88;
+  --text-display--letter-spacing: -0.008em;
+  --text-display--font-weight: 900;
+
+  --text-heading: clamp(1.75rem, 1.35rem + 1.6vw, 2.625rem);
+  --text-heading--line-height: 0.95;
+  --text-heading--font-weight: 800;
+
+  --text-lead: clamp(1.125rem, 1rem + 0.55vw, 1.4rem);
+  --text-lead--line-height: 1.42;
 
   --text-body: 1rem;
   --text-body--line-height: 1.6;
@@ -137,8 +167,13 @@
   --text-small: 0.875rem;
   --text-small--line-height: 1.5;
 
+  /* Mono running labels (caps, tracked). */
+  --text-micro: 0.75rem;
+  --text-micro--line-height: 1.35;
+  --text-micro--letter-spacing: 0.08em;
+
   /* Collapse Tailwind's default small sizes onto the "small" step so
-   * shadcn primitives (text-sm / text-xs) stay within the 4-size scale. */
+   * shadcn primitives (text-sm / text-xs) stay inside the scale. */
   --text-sm: var(--text-small);
   --text-sm--line-height: var(--text-small--line-height);
   --text-xs: var(--text-small);
@@ -146,15 +181,17 @@
   --text-base: var(--text-body);
   --text-base--line-height: var(--text-body--line-height);
 
-  /* Radius scale derived from --radius */
-  --radius-sm: calc(var(--radius) * 0.5);
-  --radius-md: calc(var(--radius) * 0.75);
+  /* Radius: near-square everywhere; every step resolves to the base. */
+  --radius-sm: var(--radius);
+  --radius-md: var(--radius);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.5);
-  --radius-2xl: calc(var(--radius) * 2);
-  --radius-3xl: calc(var(--radius) * 2.5);
-  --radius-4xl: calc(var(--radius) * 3);
+  --radius-xl: var(--radius);
+  --radius-2xl: var(--radius);
+  --radius-3xl: var(--radius);
+  --radius-4xl: var(--radius);
 
   /* Motion */
   --ease-soft: var(--ease-out-soft);
+  --ease-print: var(--ease-print);
+  --ease-stamp: var(--ease-stamp);
 }

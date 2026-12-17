@@ -1,29 +1,41 @@
-/** Above-the-fold copy. Kept separate so the analyze flow stays generic. */
-export function HeroCopy() {
+import { delay } from "@/shared/lib/utils";
+
+/** Above-the-fold title. Kept separate so the analyze flow stays generic. */
+export function HeroTitle() {
   return (
-    <div className="space-y-4">
-      <p className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-small font-semibold text-brand-green-strong">
-        Ingredients, not calories
-      </p>
-      <h1 className="text-display">
-        See what is really on the label
-      </h1>
-      <p className="max-w-xl text-body text-muted-foreground">
-        Type the name of a packaged food and see each ingredient classified
-        as <strong className="font-semibold text-foreground">adequate, moderate, avoid, or carcinogenic</strong>{" "}
-        — plus a clear explanation of what to watch.
-      </p>
-    </div>
+    <h1 className="text-mega">
+      <span className="block animate-print" style={delay(120)}>
+        Read the label.
+      </span>
+      <span className="block font-extralight animate-print" style={delay(320)}>
+        All of it.
+      </span>
+    </h1>
+  );
+}
+
+/** Intro paragraph; placed by AnalyzeExperience relative to the search. */
+export function HeroLead() {
+  return (
+    <p className="max-w-xl text-body animate-rise sm:text-lead" style={delay(520)}>
+      Type the name of something that comes in a package: a cookie, a cup
+      of instant noodles, a soda. We pull up its ingredient list, mark
+      every line{" "}
+      <strong className="font-semibold">
+        adequate, moderate, avoid or carcinogenic
+      </strong>
+      , and explain the ones worth a second look.
+    </p>
   );
 }
 
 export function HeroCompactTitle() {
   return (
-    <h1 className="text-heading">
-      Ingredient analysis
-      <span className="block text-small font-medium text-muted-foreground">
-        Type another product to compare.
-      </span>
-    </h1>
+    <div className="space-y-2">
+      <h1 className="text-display">Read another label</h1>
+      <p className="text-small text-muted-foreground">
+        Every report has its own address. Copy the URL to share it.
+      </p>
+    </div>
   );
 }

@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { createCn } from "cn/config";
 
 /**
@@ -8,16 +9,13 @@ import { createCn } from "cn/config";
 export const cn = createCn({
   extend: {
     theme: {
-      text: ["display", "heading", "body", "small"],
+      text: ["mega", "display", "heading", "lead", "body", "small", "micro"],
       color: [
-        "brand-orange",
-        "brand-orange-strong",
-        "brand-coral",
-        "brand-mustard",
-        "brand-green",
-        "brand-green-strong",
-        "brand-sand",
-        "brand-cocoa",
+        "pen",
+        "pen-soft",
+        "paper",
+        "paper-deep",
+        "ink",
         "verdict-ok",
         "verdict-ok-soft",
         "verdict-ok-border",
@@ -35,3 +33,8 @@ export const cn = createCn({
     },
   },
 });
+
+/** Stagger offset for the CSS entrance utilities (`animate-print`, `animate-rise`…). */
+export function delay(ms: number): CSSProperties {
+  return { "--delay": `${ms}ms` } as CSSProperties;
+}

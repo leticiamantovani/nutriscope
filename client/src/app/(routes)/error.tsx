@@ -10,8 +10,9 @@ export default function RouteError({ retry }: { retry: () => void }) {
   return (
     <Container className="flex flex-1 items-center justify-center py-16">
       <EmptyState
-        title="Something came out of the oven wrong"
-        description="An unexpected error occurred while loading the page. Try again — if it persists, reload the browser."
+        stamp="Misprint"
+        title="Something broke on our side"
+        description="The page didn't load properly. Try again; if it keeps happening, reload the browser."
         action={
           <Button onClick={retry} size="lg">
             <RotateCcw data-icon="inline-start" aria-hidden="true" />

@@ -18,10 +18,12 @@ export interface VerdictMeta {
   severity: 0 | 1 | 2 | 3;
   /**
    * Tailwind classes bound to the reserved verdict tokens.
-   * `chip` styles a badge, `ink` colors text/icons on neutral surfaces.
+   * `row` styles a report line (fill + left rule), `mark` the verdict
+   * label inside that line, `ink` colors text/icons on neutral surfaces.
    */
   classes: {
-    chip: string;
+    row: string;
+    mark: string;
     ink: string;
     dot: string;
   };
@@ -34,7 +36,8 @@ export const VERDICT_META: Record<Verdict, VerdictMeta> = {
     icon: CircleCheck,
     severity: 0,
     classes: {
-      chip: "bg-verdict-ok-soft text-verdict-ok border-verdict-ok-border",
+      row: "border-l-transparent",
+      mark: "text-verdict-ok font-normal",
       ink: "text-verdict-ok",
       dot: "bg-verdict-ok",
     },
@@ -45,7 +48,8 @@ export const VERDICT_META: Record<Verdict, VerdictMeta> = {
     icon: CircleAlert,
     severity: 1,
     classes: {
-      chip: "bg-verdict-caution-soft text-verdict-caution border-verdict-caution-border",
+      row: "border-l-verdict-caution-border",
+      mark: "text-verdict-caution font-semibold",
       ink: "text-verdict-caution",
       dot: "bg-verdict-caution",
     },
@@ -56,7 +60,8 @@ export const VERDICT_META: Record<Verdict, VerdictMeta> = {
     icon: OctagonX,
     severity: 2,
     classes: {
-      chip: "bg-verdict-avoid-soft text-verdict-avoid border-verdict-avoid-border",
+      row: "bg-verdict-avoid-soft border-l-verdict-avoid-border",
+      mark: "text-verdict-avoid font-bold",
       ink: "text-verdict-avoid",
       dot: "bg-verdict-avoid",
     },
@@ -67,7 +72,8 @@ export const VERDICT_META: Record<Verdict, VerdictMeta> = {
     icon: Biohazard,
     severity: 3,
     classes: {
-      chip: "bg-verdict-danger text-verdict-danger-foreground border-verdict-danger-border",
+      row: "bg-verdict-danger text-verdict-danger-foreground border-l-verdict-danger-border",
+      mark: "text-verdict-danger-foreground font-bold",
       ink: "text-verdict-danger",
       dot: "bg-verdict-danger",
     },

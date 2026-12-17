@@ -2,9 +2,9 @@ import { AnalyzeExperience } from "@/features/analyze/components/analyze-experie
 import { Container } from "@/shared/components/container";
 import { SiteFooter } from "@/shared/components/site-footer";
 import { SiteHeader } from "@/shared/components/site-header";
-import { HeroCompactTitle, HeroCopy } from "./hero-copy";
-import { HeroIllustration } from "./hero-illustration";
+import { HeroCompactTitle, HeroLead, HeroTitle } from "./hero-copy";
 import { HowItWorks } from "./how-it-works";
+import { SpecimenLabel } from "./specimen-label";
 import { VerdictExplainer } from "./verdict-explainer";
 
 /**
@@ -16,20 +16,13 @@ export function LandingPage() {
     <>
       <SiteHeader />
       <main className="flex-1">
-        <section className="relative overflow-hidden py-12 sm:py-16 lg:py-20">
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -top-32 right-[-10%] size-[28rem] rounded-full bg-brand-orange/15 blur-3xl"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute -bottom-40 left-[-10%] size-[24rem] rounded-full bg-brand-green/20 blur-3xl"
-          />
-          <Container className="relative">
+        <section className="py-8 sm:py-12 lg:pt-12 lg:pb-20 short:pt-4">
+          <Container>
             <AnalyzeExperience
-              hero={<HeroCopy />}
+              hero={<HeroTitle />}
+              lead={<HeroLead />}
               compactTitle={<HeroCompactTitle />}
-              aside={<HeroIllustration />}
+              aside={<SpecimenLabel />}
             />
           </Container>
         </section>

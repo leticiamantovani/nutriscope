@@ -3,6 +3,14 @@
 @import "shadcn/tailwind.css";
 @import "../shared/design-system/tokens.css";
 
+/* Printed paper has one color scheme. Tie shadcn's `dark:` styles to an
+ * explicit class (never set) instead of the OS preference, so primitives
+ * don't turn ink-grey for visitors in dark mode. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Short viewports (phones in landscape): the search moves above the lead. */
+@custom-variant short (@media (max-height: 520px));
+
 @layer base {
   * {
     @apply border-border outline-ring/50;
@@ -13,19 +21,136 @@
   }
   body {
     @apply bg-background text-foreground text-body;
+    /* Paper grain over the stock color. */
+    background-image: var(--paper-grain);
   }
   h1,
   h2,
   h3 {
-    @apply font-heading text-balance;
+    @apply font-display text-balance uppercase;
+    font-stretch: var(--stretch-condensed);
   }
   ::selection {
-    @apply bg-accent text-accent-foreground;
+    @apply bg-pen text-card;
   }
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
     }
+  }
+}
+
+/* ---- Type helpers ------------------------------------------------------ */
+
+/* Width axis of Archivo (see fonts.ts). */
+@utility condensed {
+  font-stretch: var(--stretch-condensed);
+}
+@utility narrow {
+  font-stretch: var(--stretch-narrow);
+}
+@utility wide {
+  font-stretch: var(--stretch-wide);
+}
+
+/* Running label: mono, caps, tracked — the "ficha técnica" field name. */
+@utility type-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-micro);
+  line-height: var(--text-micro--line-height);
+  letter-spacing: var(--text-micro--letter-spacing);
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+/* ---- Rules (structure instead of cards) ------------------------------- */
+
+@utility bar-t {
+  border-top: var(--rule-bar) solid var(--color-foreground);
+}
+@utility bar-b {
+  border-bottom: var(--rule-bar) solid var(--color-foreground);
+}
+@utility rule-t {
+  border-top: var(--rule-heavy) solid var(--color-foreground);
+}
+@utility rule-b {
+  border-bottom: var(--rule-heavy) solid var(--color-foreground);
+}
+
+/* Dotted leader between an ingredient and its verdict, in currentColor. */
+@utility leader {
+  background-image: radial-gradient(circle, currentColor 0.9px, transparent 1.2px);
+  background-size: 6px 3px;
+  background-repeat: repeat-x;
+  background-position: left bottom 0.32em;
+}
+
+/* Halftone screen, used as a misregistered print "shadow". */
+@utility halftone {
+  background-image: radial-gradient(var(--color-foreground) 1.1px, transparent 1.4px);
+  background-size: var(--halftone-size) var(--halftone-size);
+}
+
+/* ---- Page-entry motion (CSS only; server components) ------------------
+ * Each element takes its own delay through the `--delay` custom property
+ * so the entrance reads as one orchestrated print run.
+ */
+
+@utility animate-print {
+  animation: print-in var(--duration-print) var(--ease-print) both;
+  animation-delay: var(--delay, 0ms);
+}
+@utility animate-rise {
+  animation: rise-in 560ms var(--ease-out-soft) both;
+  animation-delay: var(--delay, 0ms);
+}
+@utility animate-rule {
+  transform-origin: left center;
+  animation: rule-draw 720ms var(--ease-print) both;
+  animation-delay: var(--delay, 0ms);
+}
+@utility animate-pen {
+  stroke-dasharray: var(--pen-length, 600);
+  animation: pen-draw 900ms var(--ease-out-soft) both;
+  animation-delay: var(--delay, 0ms);
+}
+@utility animate-drop {
+  animation: drop-in 700ms var(--ease-out-soft) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+@keyframes print-in {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@keyframes rule-draw {
+  from {
+    transform: scaleX(0);
+  }
+}
+@keyframes pen-draw {
+  from {
+    stroke-dashoffset: var(--pen-length, 600);
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
   }
 }
 
@@ -38,7 +163,13 @@
     visibility: hidden;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
+  .animate-print,
+  .animate-rise,
+  .animate-rule,
+  .animate-pen,
+  .animate-drop,
   .caret-blink {
     animation: none;
   }

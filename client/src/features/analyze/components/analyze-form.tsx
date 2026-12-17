@@ -1,7 +1,7 @@
 "use client";
 
-import { ArrowRight, LoaderCircle, Search } from "lucide-react";
-import { useId, useState, type FormEvent, type RefObject } from "react";
+import { ArrowRight } from "lucide-react";
+import { Fragment, useId, useState, type FormEvent, type RefObject } from "react";
 import { Button } from "@/shared/components/ui/button";
 import { Input } from "@/shared/components/ui/input";
 import { cn } from "@/shared/lib/utils";
@@ -58,19 +58,21 @@ export function AnalyzeForm({
   return (
     <form
       onSubmit={handleSubmit}
-      className={cn("w-full space-y-3", className)}
+      className={cn("w-full space-y-4", className)}
       role="search"
       aria-label="Analyze product"
     >
       <label htmlFor={inputId} className="sr-only">
         Packaged food name
       </label>
-      <div className="flex flex-col gap-2 sm:flex-row">
-        <div className="relative flex-1">
-          <Search
-            className="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted-foreground"
+      <div className="flex flex-col border-(length:--rule-heavy) border-foreground bg-card focus-within:ring-3 focus-within:ring-ring/50 has-[[aria-invalid=true]]:border-destructive sm:flex-row">
+        <div className="flex min-w-0 flex-1 items-center">
+          <span
             aria-hidden="true"
-          />
+            className="type-label flex shrink-0 items-center self-stretch border-r border-foreground px-3 text-muted-foreground"
+          >
+            Product
+          </span>
           <Input
             ref={inputRef}
             id={inputId}
@@ -79,7 +81,7 @@ export function AnalyzeForm({
             inputMode="search"
             autoComplete="off"
             enterKeyHint="search"
-            placeholder="e.g. sandwich cookie, instant noodles, soda…"
+            placeholder="sandwich cookie, instant noodles, cola…"
             value={value}
             onChange={(event) => {
               setValue(event.target.value);
@@ -87,23 +89,22 @@ export function AnalyzeForm({
             }}
             aria-invalid={showHint || undefined}
             aria-describedby={showHint ? hintId : undefined}
-            className="h-14 rounded-2xl bg-card pl-12 text-body shadow-sm md:text-body"
+            className="h-14 rounded-none border-0 bg-transparent px-3 text-lead placeholder:text-muted-foreground/80 focus-visible:ring-0 aria-invalid:ring-0 sm:h-16 md:text-lead"
           />
         </div>
         <Button
           type="submit"
           size="lg"
-          className="h-14 rounded-2xl px-6 text-body font-semibold shadow-sm"
+          className="h-14 rounded-none border-0 border-t-2 border-foreground px-7 font-display condensed text-lead font-black tracking-wide uppercase focus-visible:ring-0 sm:h-16 sm:border-t-0 sm:border-l-2"
           aria-disabled={!isValid}
         >
           {isBusy ? (
             <>
-              <LoaderCircle
-                data-icon="inline-start"
-                className="animate-spin"
+              Reading
+              <span
+                className="caret-blink inline-block h-[0.9em] w-2 bg-current"
                 aria-hidden="true"
               />
-              Analyzing…
             </>
           ) : (
             <>
@@ -121,20 +122,26 @@ export function AnalyzeForm({
       ) : null}
 
       {examples.length > 0 ? (
-        <div className="flex flex-wrap items-center gap-x-2 gap-y-1.5 text-small text-muted-foreground">
-          <span>Try:</span>
-          {examples.map((example) => (
-            <button
-              key={example}
-              type="button"
-              onClick={() => {
-                setValue(example);
-                submit(example);
-              }}
-              className="rounded-full border border-border bg-card px-3 py-1 text-small text-foreground transition-colors outline-none hover:border-ring hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50"
-            >
-              {example}
-            </button>
+        <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1.5">
+          <span className="type-label mr-1 text-muted-foreground">Or try</span>
+          {examples.map((example, index) => (
+            <Fragment key={example}>
+              {index > 0 ? (
+                <span aria-hidden="true" className="text-muted-foreground">
+                  /
+                </span>
+              ) : null}
+              <button
+                type="button"
+                onClick={() => {
+                  setValue(example);
+                  submit(example);
+                }}
+                className="font-mono text-small underline decoration-dashed decoration-1 underline-offset-4 outline-none transition-colors hover:text-pen hover:decoration-pen focus-visible:ring-3 focus-visible:ring-ring/50"
+              >
+                {example}
+              </button>
+            </Fragment>
           ))}
         </div>
       ) : null}

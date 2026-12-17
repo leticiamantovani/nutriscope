@@ -2,8 +2,8 @@ import type { ReactNode } from "react";
 import { cn } from "@/shared/lib/utils";
 
 interface EmptyStateProps {
-  /** Optional decorative icon/illustration rendered above the title. */
-  icon?: ReactNode;
+  /** Short rubber-stamp word above the title ("Not on file", "No signal"). */
+  stamp?: string;
   title: string;
   description?: ReactNode;
   /** Primary (and optionally secondary) call to action. */
@@ -11,39 +11,32 @@ interface EmptyStateProps {
   className?: string;
 }
 
-/** Generic centred message block for empty, error and not-found states. */
+/** Message block for empty, error and not-found states, marked with a stamp. */
 export function EmptyState({
-  icon,
+  stamp,
   title,
   description,
   action,
   className,
 }: EmptyStateProps) {
   return (
-    <div
-      className={cn(
-        "mx-auto flex max-w-md flex-col items-center gap-4 text-center",
-        className,
-      )}
-    >
-      {icon ? (
-        <div
-          className="flex size-14 items-center justify-center rounded-2xl bg-secondary text-foreground [&_svg]:size-7"
+    <div className={cn("mx-auto flex max-w-lg flex-col items-start gap-5", className)}>
+      {stamp ? (
+        <span
           aria-hidden="true"
+          className="inline-block -rotate-3 border-2 border-foreground px-2 py-0.5 font-mono text-small font-semibold tracking-widest uppercase"
         >
-          {icon}
-        </div>
+          {stamp}
+        </span>
       ) : null}
-      <div className="space-y-2">
-        <h2 className="text-heading">{title}</h2>
+      <div className="space-y-3">
+        <h2 className="text-display">{title}</h2>
         {description ? (
-          <p className="text-muted-foreground">{description}</p>
+          <p className="text-lead text-muted-foreground">{description}</p>
         ) : null}
       </div>
       {action ? (
-        <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
-          {action}
-        </div>
+        <div className="flex flex-wrap items-center gap-2 pt-1">{action}</div>
       ) : null}
     </div>
   );
