@@ -1,0 +1,119 @@
+{
+ "query": "Leite Moça",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7891000065440",
+   "name": "LEITE CONDENSADO SEMIDESNATADO",
+   "names": [
+    "LEITE CONDENSADO SEMIDESNATADO",
+    "Leite moça"
+   ],
+   "brands": "Nestlé Moça",
+   "url": "https://world.openfoodfacts.org/product/7891000065440",
+   "ingredients_text": "Leite Integral, Açúcar, Lactose",
+   "ingredient_names": [
+    "Whole milk",
+    "Sugar",
+    "Lactose"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:contains-lactose",
+    "en:contains-milk",
+    "pt:não contem"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:canned-foods",
+    "en:milks-liquid-and-powder",
+    "en:milks",
+    "en:condensed-milks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "b"
+  },
+  {
+   "code": "7891000100103",
+   "name": "condensed milk",
+   "names": [
+    "condensed milk",
+    "Leite Condensado Integral moça lata"
+   ],
+   "brands": "Nestlé, Moça",
+   "url": "https://world.openfoodfacts.org/product/7891000100103",
+   "ingredients_text": "whole milk, sugar, lactose.",
+   "ingredient_names": [
+    "Whole milk",
+    "Sugar",
+    "Lactose"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-colorings",
+    "en:contains-lactose",
+    "en:contains-milk",
+    "en:no-flavors"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:condensed-milks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7891000317396",
+   "name": "leite condensado Moça Zero Lactose",
+   "names": [
+    "leite condensado Moça Zero Lactose"
+   ],
+   "brands": "Nestlé, Moça",
+   "url": "https://world.openfoodfacts.org/product/7891000317396",
+   "ingredients_text": "Leite Integral, Açúcar, Enzima Lactase",
+   "ingredient_names": [
+    "Whole milk",
+    "Sugar",
+    "Lactase"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-lactose"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:condensed-milks"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "7891000107041",
+   "name": "Leite Condensado Desnatado Light Moça Caixa 410g",
+   "names": [
+    "Leite Condensado Desnatado Light Moça Caixa 410g"
+   ],
+   "brands": "MOCA",
+   "url": "https://world.openfoodfacts.org/product/7891000107041",
+   "ingredients_text": "Leite desnatado, açúcar, lactose.",
+   "ingredient_names": [
+    "Skimmed milk",
+    "Sugar",
+    "Lactose"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:contains-lactose",
+    "en:contains-milk"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:condensed-milks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  }
+ ]
+}

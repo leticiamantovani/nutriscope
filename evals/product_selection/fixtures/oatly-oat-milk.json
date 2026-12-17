@@ -1,0 +1,411 @@
+{
+ "query": "Oatly Oat Milk",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7394376616228",
+   "name": "The original oat-ly barista edition oat drink",
+   "names": [
+    "The original oat-ly barista edition oat drink"
+   ],
+   "brands": "Oatly",
+   "url": "https://world.openfoodfacts.org/product/7394376616228",
+   "ingredients_text": "water,  oats  10%, rapeseed oil, acidity regulator (dipotassium phosphate), minerals (calcium carbonate, potassium iodide), salt, vitamins (d2, riboflavin and b12),",
+   "ingredient_names": [
+    "Water",
+    "Oat",
+    "Rapeseed oil",
+    "E340ii",
+    "Minerals",
+    "Salt",
+    "Vitamins",
+    "Ergocalciferol",
+    "E101i",
+    "Vitamin b12",
+    "E170i",
+    "Potassium iodide"
+   ],
+   "additives_tags": [
+    "en:e340",
+    "en:e340ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-milk",
+    "en:vegan",
+    "en:carbon-footprint",
+    "en:fsc",
+    "en:fsc-mix",
+    "en:no-soy",
+    "en:Natural sugars from oats"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:plant-based-foods-and-beverages",
+    "en:beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:dairy-substitutes",
+    "en:cereals-and-their-products",
+    "en:milk-substitutes",
+    "en:plant-based-beverages",
+    "en:plant-based-milk-alternatives",
+    "en:cereal-based-drinks",
+    "en:oat-based-drinks"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "7394376123337",
+   "name": "Organic oat drink",
+   "names": [
+    "Organic oat drink"
+   ],
+   "brands": "Oatly",
+   "url": "https://world.openfoodfacts.org/product/7394376123337",
+   "ingredients_text": "water,  oats * 10%,  sea salt, * organic ingredient",
+   "ingredient_names": [
+    "Water",
+    "Oat",
+    "Sea salt"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:organic",
+    "en:eu-organic",
+    "en:no-milk",
+    "en:vegan",
+    "en:eu-agriculture",
+    "en:fsc",
+    "en:fsc-mix",
+    "en:gb-org-05",
+    "en:no-lactose",
+    "en:no-soy",
+    "en:se-eko-01"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:plant-based-foods-and-beverages",
+    "en:beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:dairy-substitutes",
+    "en:cereals-and-their-products",
+    "en:milk-substitutes",
+    "en:plant-based-beverages",
+    "en:plant-based-milk-alternatives",
+    "en:cereal-based-drinks",
+    "en:unsweetened-beverages",
+    "en:oat-based-drinks"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "7394376620157",
+   "name": "Barista edition oat drink",
+   "names": [
+    "Barista edition oat drink"
+   ],
+   "brands": "Oatly",
+   "url": "https://world.openfoodfacts.org/product/7394376620157",
+   "ingredients_text": "Water, OATS 10%, rapeseed oil, acidity regulator (dipotassium phosphate), minerals (calcium carbonate, potassium iodide), salt, vitamins (D2, riboflavin, B12).",
+   "ingredient_names": [
+    "Water",
+    "Oat",
+    "Rapeseed oil",
+    "E340ii",
+    "Minerals",
+    "Salt",
+    "Vitamins",
+    "Ergocalciferol",
+    "E101i",
+    "Vitamin b12",
+    "E170i",
+    "Potassium iodide"
+   ],
+   "additives_tags": [
+    "en:e340",
+    "en:e340ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:fsc",
+    "en:vegan",
+    "en:fsc-mix"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:plant-based-foods-and-beverages",
+    "en:beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:dairy-substitutes",
+    "en:cereals-and-their-products",
+    "en:milk-substitutes",
+    "en:plant-based-beverages",
+    "en:plant-based-milk-alternatives",
+    "en:cereal-based-drinks",
+    "en:oat-based-drinks"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "7394376665035",
+   "name": "Oat Drink Whole",
+   "names": [
+    "Oat Drink Whole"
+   ],
+   "brands": "Oatly",
+   "url": "https://world.openfoodfacts.org/product/7394376665035",
+   "ingredients_text": "oat base (water, oats 10%), rapeseed oil, acidity regulator, (dipotassium phosphate), calcium carbonate, calcium phosphates, iodised salt, vitamins (d2, riboflavin and b12),",
+   "ingredient_names": [
+    "Oat base",
+    "Rapeseed oil",
+    "Acidity regulator",
+    "E170i",
+    "E341",
+    "Iodised salt",
+    "Vitamins",
+    "Ergocalciferol",
+    "E101",
+    "Vitamin b12",
+    "Water",
+    "Oat",
+    "E340ii"
+   ],
+   "additives_tags": [
+    "en:e170",
+    "en:e170i",
+    "en:e340",
+    "en:e340ii",
+    "en:e341"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:vegan",
+    "en:fsc",
+    "en:fsc-mix"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:plant-based-foods-and-beverages",
+    "en:beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:dairy-substitutes",
+    "en:cereals-and-their-products",
+    "en:milk-substitutes",
+    "en:plant-based-beverages",
+    "en:plant-based-milk-alternatives",
+    "en:cereal-based-drinks",
+    "en:oat-based-drinks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "7394376665028",
+   "name": "SEMI OAT DRINK",
+   "names": [
+    "SEMI OAT DRINK"
+   ],
+   "brands": "Oatly",
+   "url": "https://world.openfoodfacts.org/product/7394376665028",
+   "ingredients_text": "Water, oats 10%, rapeseed oi1, acidity regulator (dipotassium phosphate), minerals (calcium carbonate, potassium iodide), salt, vitamins (d2, riboflavin, b12).",
+   "ingredient_names": [
+    "Water",
+    "Oat",
+    "Rapeseed oi1",
+    "Acidity regulator",
+    "Minerals",
+    "Salt",
+    "Vitamins",
+    "Ergocalciferol",
+    "E101",
+    "Vitamin b12",
+    "E340ii",
+    "E170i",
+    "Potassium iodide"
+   ],
+   "additives_tags": [
+    "en:e340",
+    "en:e340ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:vegan",
+    "en:carbon-footprint",
+    "en:fsc",
+    "en:fsc-mix",
+    "en:high-in-calcium"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:plant-based-foods-and-beverages",
+    "en:beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:dairy-substitutes",
+    "en:cereals-and-their-products",
+    "en:milk-substitutes",
+    "en:plant-based-beverages",
+    "en:plant-based-milk-alternatives",
+    "en:cereal-based-drinks",
+    "en:oat-based-drinks"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "7394376620713",
+   "name": "Whole Oat Drink",
+   "names": [
+    "Whole Oat Drink"
+   ],
+   "brands": "Oatly",
+   "url": "https://world.openfoodfacts.org/product/7394376620713",
+   "ingredients_text": "Water, OATS 10%, rapeseed oil, acidity regulator (dipotassium phosphate), minerals (calcium carbonate, potassium iodide), salt, vitamins (D2, riboflavin, B12).",
+   "ingredient_names": [
+    "Water",
+    "Oat",
+    "Rapeseed oil",
+    "Acidity regulator",
+    "Minerals",
+    "Salt",
+    "Vitamins",
+    "Ergocalciferol",
+    "E101",
+    "Vitamin b12",
+    "E340ii",
+    "E170i",
+    "Potassium iodide"
+   ],
+   "additives_tags": [
+    "en:e340",
+    "en:e340ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:vegan",
+    "en:fsc",
+    "en:fsc-mix"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:plant-based-foods-and-beverages",
+    "en:beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:dairy-substitutes",
+    "en:cereals-and-their-products",
+    "en:milk-substitutes",
+    "en:plant-based-beverages",
+    "en:plant-based-milk-alternatives",
+    "en:cereal-based-drinks",
+    "en:oat-based-drinks"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "7394376620720",
+   "name": "Oatly Semi Oat Drink imp",
+   "names": [
+    "Oatly Semi Oat Drink imp"
+   ],
+   "brands": "Oatly",
+   "url": "https://world.openfoodfacts.org/product/7394376620720",
+   "ingredients_text": "Water, OATS 10%, rapeseed oil, acidity regulator (dipotassium phosphate), minerals (calcium carbonate, potassium iodide), salt, vitamins (D2, riboflavin, B12).",
+   "ingredient_names": [
+    "Water",
+    "Oat",
+    "Rapeseed oil",
+    "Acidity regulator",
+    "Minerals",
+    "Salt",
+    "Vitamins",
+    "Ergocalciferol",
+    "E101",
+    "Vitamin b12",
+    "E340ii",
+    "E170i",
+    "Potassium iodide"
+   ],
+   "additives_tags": [
+    "en:e340",
+    "en:e340ii"
+   ],
+   "labels_tags": [
+    "en:fsc",
+    "en:fsc-mix"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:plant-based-foods-and-beverages",
+    "en:beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:dairy-substitutes",
+    "en:cereals-and-their-products",
+    "en:milk-substitutes",
+    "en:plant-based-beverages",
+    "en:plant-based-milk-alternatives",
+    "en:cereal-based-drinks",
+    "en:oat-based-drinks",
+    "en:Pat milks"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "7394376621673",
+   "name": "Oatly Barista Organic Oat Drink",
+   "names": [
+    "Oatly Barista Organic Oat Drink"
+   ],
+   "brands": "Oatly",
+   "url": "https://world.openfoodfacts.org/product/7394376621673",
+   "ingredients_text": "Water, OATS 10%, rapeseed oil, sea salt, acidity regulator (potassium carbonate)",
+   "ingredient_names": [
+    "Water",
+    "Oat",
+    "Rapeseed oil",
+    "Sea salt",
+    "Acidity regulator",
+    "E501i"
+   ],
+   "additives_tags": [
+    "en:e501",
+    "en:e501i"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:organic",
+    "en:eu-agriculture",
+    "en:eu-organic",
+    "en:vegan",
+    "en:se-eko-01"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:plant-based-foods-and-beverages",
+    "en:beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:dairy-substitutes",
+    "en:cereals-and-their-products",
+    "en:milk-substitutes",
+    "en:plant-based-beverages",
+    "en:plant-based-milk-alternatives",
+    "en:cereal-based-drinks",
+    "en:oat-based-drinks"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  }
+ ]
+}

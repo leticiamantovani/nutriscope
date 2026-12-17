@@ -1,0 +1,393 @@
+{
+ "query": "Snickers",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "5900951311505",
+   "name": "SNICKERS",
+   "names": [
+    "SNICKERS"
+   ],
+   "brands": "MARS POLSKA SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+   "url": "https://world.openfoodfacts.org/product/5900951311505",
+   "ingredients_text": "milk chocolate (sugar, cocoa butter, chocolate, skim milk, lactose, milkfat, soy lecithin), peanuts, corn syrup, sugar, palm oil, skim milk, lactose, salt, egg whites, artificial flavor, peanuts, milk, egg and soy, tree nuts,",
+   "ingredient_names": [
+    "Milk chocolate",
+    "Peanut",
+    "Corn syrup",
+    "Sugar",
+    "Palm oil",
+    "Skimmed milk",
+    "Lactose",
+    "Salt",
+    "Egg white",
+    "Artificial flavouring",
+    "Milk",
+    "Egg",
+    "Soya",
+    "Tree nut",
+    "Cocoa butter",
+    "Chocolate",
+    "Milkfat",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i"
+   ],
+   "labels_tags": [
+    "fr:tidy-man",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars",
+    "en:candy-chocolate-bars-filled-with-caramel"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "5000159560498",
+   "name": "Snickers (5 Stück à 50 g) naciones",
+   "names": [
+    "Snickers (5 Stück à 50 g) naciones",
+    "Snickers (5 Stück à 50 g)"
+   ],
+   "brands": "Mars Incorporated",
+   "url": "https://world.openfoodfacts.org/product/5000159560498",
+   "ingredients_text": "Sucre, sirop de glucose, cacahuètes, lait écrémé en poudre, beurre de cacao, pâte de cacao, lactosérum (lait), huile de tournesol, beurre clarifié (lait), graisse de palme, sel, émulsifiant (lécithine de soja), blanc d'œuf déshydraté.",
+   "ingredient_names": [
+    "Sugar",
+    "Glucose syrup",
+    "Peanut",
+    "Skimmed milk powder",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Whey",
+    "Sunflower oil",
+    "Clarified butter",
+    "Palm fat",
+    "Salt",
+    "Soya lecithin",
+    "Egg white"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i"
+   ],
+   "labels_tags": [
+    "en:Grüner Punkt",
+    "en:Responsible Sourced Cocoa"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:bonbons",
+    "en:candy-chocolate-bars",
+    "en:candy-chocolate-bars-filled-with-caramel",
+    "en:candy-chocolate-bars-filled-with-caramel-and-peanuts"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "5000159559003",
+   "name": "Unknown product",
+   "names": [
+    "Unknown product"
+   ],
+   "brands": "Snickers",
+   "url": "https://world.openfoodfacts.org/product/5000159559003",
+   "ingredients_text": "الطاقة الاسعرات حرارية eight: 50 ge 000159559003 5 الوزن الصافي: - T.Ta CONSUMER CARE",
+   "ingredient_names": [
+    "الطاقة الاسعرات حرارية eight",
+    "T.Ta CONSUMER CARE",
+    "Ge 000159559003 5 الوزن الصافي"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:chocolate-candy-bars"
+   ],
+   "nova_group": null,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "5000159560061",
+   "name": "Snickers",
+   "names": [
+    "Snickers",
+    "3"
+   ],
+   "brands": "Snickers",
+   "url": "https://world.openfoodfacts.org/product/5000159560061",
+   "ingredients_text": "Suiker, glucosestroop, pinda's, magere melkpoeder, cacaoboter, cacaomassa, weipermeaat (melk), zonnebloemolie, botervet (melk), palmvet, zout, emulgator (sojalecithine), kippenei-eiwitpoeder.",
+   "ingredient_names": [
+    "Sugar",
+    "Glucose syrup",
+    "Peanut",
+    "Skimmed milk powder",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Whey permeate",
+    "Sunflower oil",
+    "Butterfat",
+    "Palm fat",
+    "Salt",
+    "Soya lecithin",
+    "Kippenei-eiwitpoeder"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:green-dot",
+    "fr:tidy-man",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "5000159560863",
+   "name": "Snickers san chin",
+   "names": [
+    "Snickers san chin",
+    "Snickers x10"
+   ],
+   "brands": "Snickers",
+   "url": "https://world.openfoodfacts.org/product/5000159560863",
+   "ingredients_text": "SUCRE, SIROP DE GLUCOSE, CACAHUÈTES, LAIT ÉCRÉMÉ EN POUDRE, BEURRE DE CACAO, PÂTE DE CACAO, HUILE DE TOURNESOL, LACTOSE, MATIÈRE GRASSE DU LAIT, PETIT - LAIT EN POUDRE, MATIÈRE GRASSE DE PALME, SEL, ÉMULSIFIANT (LÉCITHINE DE SOJA), BLANC D' OEUF EN POUDRE, PROTÉINE DE LAIT, EXTRAIT NATUREL DE VANILLE.PEUT CONTENIR: NOISETTE.",
+   "ingredient_names": [
+    "Sugar",
+    "Glucose syrup",
+    "Peanut",
+    "Skimmed milk powder",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Sunflower oil",
+    "Lactose",
+    "Milkfat",
+    "Whey powder",
+    "Palm fat",
+    "Salt",
+    "Soya lecithin",
+    "Egg white",
+    "Milk proteins",
+    "Natural vanilla extract"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i"
+   ],
+   "labels_tags": [
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars",
+    "en:candy-chocolate-bars-filled-with-caramel-and-peanuts"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "5000159541374",
+   "name": "Snickers Ice Cream New Recipe",
+   "names": [
+    "Snickers Ice Cream New Recipe"
+   ],
+   "brands": "Snickers",
+   "url": "https://world.openfoodfacts.org/product/5000159541374",
+   "ingredients_text": "Skimmed milk (15%), sugar, glucose syrup, cream (from milk), peanuts, sweetened condensed skimmed milk, water, coconut fat, cocoa butter, palm fat, cocoa mass, skimmed milk powder, milk fat, lactose, whey permeate (from milk), emulsifiers (soya lecithin, E471), fat reduced cocoa, stabilisers (E407, E410, E412), salt, vanilla extract, natural flavouring (from milk).",
+   "ingredient_names": [
+    "Skimmed milk",
+    "Sugar",
+    "Glucose syrup",
+    "Cream",
+    "Peanut",
+    "Sweetened condensed skimmed milk",
+    "Water",
+    "Coconut fat",
+    "Cocoa butter",
+    "Palm fat",
+    "Cocoa paste",
+    "Skimmed milk powder",
+    "Milkfat",
+    "Lactose",
+    "Whey permeate",
+    "Soya lecithin",
+    "E471",
+    "Fat reduced cocoa",
+    "E407",
+    "E410",
+    "E412",
+    "Salt",
+    "Vanilla extract",
+    "Natural flavouring",
+    "Milk"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e407",
+    "en:e410",
+    "en:e412",
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:new-recipe",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:desserts",
+    "en:frozen-foods",
+    "en:snacks",
+    "en:frozen-desserts",
+    "en:sweet-snacks",
+    "en:confectioneries",
+    "en:ice-creams-and-sorbets",
+    "en:frozen-sticks",
+    "en:ice-creams",
+    "en:bars",
+    "en:ice-cream-bars",
+    "en:frozen-bars",
+    "fr:Snickers Ice Cream"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "5900951310973",
+   "name": "SNICKERS",
+   "names": [
+    "SNICKERS"
+   ],
+   "brands": "Snickers",
+   "url": "https://world.openfoodfacts.org/product/5900951310973",
+   "ingredients_text": "cukier, syrop glukozowy, orzeszki ziemne, odtłuszczone mleko w proszku, tłuszcz kakaowy, miazga kakaowa, permeat serwatki (mleko), olej słonecznikowy, tłuszcz mleczny, tłuszcz palmowy, sól, emulgator (lecytyna sojowa), białko jaja w proszku.",
+   "ingredient_names": [
+    "Sugar",
+    "Glucose syrup",
+    "Peanut",
+    "Skimmed milk powder",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Whey permeate",
+    "Sunflower oil",
+    "Milkfat",
+    "Palm fat",
+    "Salt",
+    "Soya lecithin",
+    "Egg white"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars",
+    "en:candy-chocolate-bars-filled-with-caramel-and-peanuts"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "5000159541336",
+   "name": "Snickers Ice Cream",
+   "names": [
+    "Snickers Ice Cream"
+   ],
+   "brands": "Snickers",
+   "url": "https://world.openfoodfacts.org/product/5000159541336",
+   "ingredients_text": "_Lait_ écrémé 15%, sucre, sirop de glucose, crème légère (_lait_), crème (_lait_), _cacahuètes_, _lait_ écrémé concentré sucré, eau, matière grasse de noix de coco, beurre de cacao, matière grasse de palme, pâte de cacao, _lait_ écrémé en poudre, matière grasse du _lait_, _lactose_, perméat de lactosérum (_lait_), émulsifiants (lécithine de soja, E471), cacao maigre, stabilisants (E407, E410, E412), sel, extrait de vanille, arôme naturel (_lait_), traces de : _fruits à coque_",
+   "ingredient_names": [
+    "Skimmed milk",
+    "Sugar",
+    "Glucose syrup",
+    "Light cream",
+    "Cream",
+    "Peanut",
+    "Sweetened condensed skimmed milk",
+    "Water",
+    "Fat",
+    "Cocoa butter",
+    "Palm fat",
+    "Cocoa paste",
+    "Skimmed milk powder",
+    "Milkfat",
+    "Lactose",
+    "Whey permeate",
+    "Soya lecithin",
+    "E471",
+    "Fat reduced cocoa",
+    "E407",
+    "E410",
+    "E412",
+    "Salt",
+    "Vanilla extract",
+    "Natural flavouring",
+    "Coconut oil",
+    "Natural milk flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e407",
+    "en:e410",
+    "en:e412",
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:green-dot",
+    "en:no-colorings"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:desserts",
+    "en:frozen-foods",
+    "en:sweet-snacks",
+    "en:frozen-desserts",
+    "en:ice-creams-and-sorbets",
+    "en:bars",
+    "en:ice-creams",
+    "en:frozen-bars",
+    "en:ice-cream-candy-chocolate-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

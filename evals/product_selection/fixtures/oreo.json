@@ -1,0 +1,408 @@
+{
+ "query": "Oreo",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7622300336738",
+   "name": "OREO ORIGINAL rol",
+   "names": [
+    "OREO ORIGINAL rol",
+    "OREO ORIGINAL"
+   ],
+   "brands": "Oreo",
+   "url": "https://world.openfoodfacts.org/product/7622300336738",
+   "ingredients_text": "wheat flour, sugar, palm oil, rapeseed oil, wheat starch, low-fat cocoa 4,7%, glucose-fructose syrup, baking powder/leavening agents, (ammonium carbonates, potassium carbonates, sodium carbonates), salt, emulsifiers, (soy lecithins), acidity regulators (sodium hydroxide), flavourings,",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Vegetable oil",
+    "Fat reduced cocoa powder",
+    "Wheat starch",
+    "Glucose fructose syrup",
+    "E501ii",
+    "E503ii",
+    "E500ii",
+    "Salt",
+    "Soya lecithin",
+    "Sunflower lecithin",
+    "Flavouring",
+    "Palm oil",
+    "Palm kernel oil",
+    "Vanilla flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii",
+    "en:e501",
+    "en:e501ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:vegan",
+    "en:cocoa-life"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:biscuits-cookies-shelf-stable"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "6111031005576",
+   "name": "original  oreo",
+   "names": [
+    "original  oreo"
+   ],
+   "brands": "Oreo, Mondelez",
+   "url": "https://world.openfoodfacts.org/product/6111031005576",
+   "ingredients_text": "Farine de Blé, Sucre, Huile Végétale Non Hydrogénée (Palme), Cacao Maigre en Poudre, Amidon de Mais, Sirop de Glucose, Poudres à Lever (E501, E500, E503), Sel, Emulsifiant (Lécithine de Soja-E322), Arôme Artificiel (Vanilline)",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Non hydrogenated vegetable oils",
+    "Fat reduced cocoa powder",
+    "Corn starch",
+    "Glucose syrup",
+    "Raising agent",
+    "Salt",
+    "Emulsifier",
+    "Artificial flavouring",
+    "Palm oil",
+    "E501",
+    "E500",
+    "E503",
+    "Soya lecithin",
+    "E322",
+    "Vanillin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e501",
+    "en:e503"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "6111031005590",
+   "name": "Oreo chocolate",
+   "names": [
+    "Oreo chocolate"
+   ],
+   "brands": "Oreo",
+   "url": "https://world.openfoodfacts.org/product/6111031005590",
+   "ingredients_text": "sugar, wheat flour, non-hydrogenated vegetable oils, cocoa mass, cocoa powder, glucose-fructose syrup, raising agents (E503, E500, E450), salt, emulsifiers (E322, E476), skimmed milk powder, whey powder, lactose, milk proteins, flavoring",
+   "ingredient_names": [
+    "Sugar",
+    "Wheat flour",
+    "Non hydrogenated vegetable oils",
+    "Cocoa paste",
+    "Cocoa powder",
+    "Glucose fructose syrup",
+    "Raising agent",
+    "Salt",
+    "Emulsifier",
+    "Skimmed milk powder",
+    "Whey powder",
+    "Lactose",
+    "Milk proteins",
+    "Flavouring",
+    "E503",
+    "E500",
+    "E450",
+    "E322",
+    "E476"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e450",
+    "en:e476",
+    "en:e500",
+    "en:e503"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622202225512",
+   "name": "Original Oreo",
+   "names": [
+    "Original Oreo"
+   ],
+   "brands": "Cadbury",
+   "url": "https://world.openfoodfacts.org/product/7622202225512",
+   "ingredients_text": "Refined Wheat Flour (Maida), Sugar, Fractionated Fat, Palmolein, Invert Sugar, Cocoa Solids (2%), Leavening Agents (500)(ii), 503 (ii)), Starch, lodised Salt, Emulsifier (322), Nature Identical Flavouring Substances. Allergen Information: Contains Wheat, Sulphite, Soy. \nMay Contain Milk and Barley.",
+   "ingredient_names": [
+    "Maida",
+    "Sugar",
+    "Fractionated Fat",
+    "Palm olein",
+    "Invert sugar",
+    "Cocoa solids",
+    "Raising agent",
+    "Ii",
+    "Starch",
+    "Iodised salt",
+    "Emulsifier",
+    "Nature identical flavouring"
+   ],
+   "additives_tags": [
+    "en:e322"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:green-dot-india"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:filled-biscuits",
+    "en:Des"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622210137258",
+   "name": "Double Crème",
+   "names": [
+    "Double Crème",
+    "Oreo Double Creme"
+   ],
+   "brands": "Oreo",
+   "url": "https://world.openfoodfacts.org/product/7622210137258",
+   "ingredients_text": "Socker, vetemjöl/hvedemel, vegetabilisk olja/-olie (palm), fettreducerad/fedtfattig kakao 3,6%,  vetestärkelse/hvedestivelse, glukos-fruktossirap, bakpulver/hævemidler (kaliumväte-/hydrogenkarbonat,  ammoniumväte-/hydrogenkarbonat, natriumväte-/hydrogenkarbonat), salt, emulgeringsmedel/emulgator (sojalecitin,solroslecitin), arom  (vanillin)",
+   "ingredient_names": [
+    "Sugar",
+    "Wheat flour",
+    "Palm oil",
+    "Colza oil",
+    "Wheat starch",
+    "Fat reduced cocoa powder",
+    "Glucose fructose syrup",
+    "E501",
+    "E503",
+    "E500",
+    "Salt",
+    "Soya lecithin",
+    "Sunflower lecithin",
+    "Flavouring"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:cocoa-life"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622210834751",
+   "name": "Milka oreo",
+   "names": [
+    "Milka oreo"
+   ],
+   "brands": "Milka Oreo",
+   "url": "https://world.openfoodfacts.org/product/7622210834751",
+   "ingredients_text": "سكر، زبدة الكاكاو، مسحوق الحليب خالي الدسم، مستحلب ليستين الصوجا ،نكهات صناعية (فانيلا)",
+   "ingredient_names": [
+    "MILK CHOCOLATE",
+    "SUGAR",
+    "SKIMMED MILK POWDER",
+    "COCOA MASS",
+    "WHEY POWDER",
+    "MILK FAT",
+    "EMULSIFIER",
+    "HAZELNUT PASTE",
+    "ARTIFICIAL VANILLIN FLAVOUR",
+    "MILK CHOCOLATE CONTAINS",
+    "WHEY PERMEATE",
+    "FULL CREAM MILK POWDER",
+    "COCOA BISCUIT PIECES",
+    "WHEAT FLOUR",
+    "NON-HYDROGENATED VEGETABLE OIL",
+    "FAT REDUCED COCOA POWDER",
+    "GLUCOSE SYRUP",
+    "RAISING AGENTS",
+    "SALT",
+    "REFERS TO FOOD GRADE ADDITIVE",
+    "CONTAINS",
+    "HAZENUT",
+    "WHEAT",
+    "Soya",
+    "MAY CONTAIN",
+    "FROM COW",
+    "FROM MILK",
+    "SOYA LECITHIN",
+    "COCOA SOLIDS",
+    "VANILLA FLAVOURED FILLING",
+    "PALM FRUIT",
+    "SODIUM BICARBONATE",
+    "AMMONIUM BICARBONATE",
+    "MILK",
+    "OTHER NUTS"
+   ],
+   "additives_tags": [
+    "en:e500",
+    "en:e500ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:pure-cocoa-butter"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:chocolate-bars",
+    "en:milk-chocolates",
+    "en:milk-chocolate-bars"
+   ],
+   "nova_group": null,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622300744663",
+   "name": "Biscotti al cacao magro ripieni di crema al gusto vaniglia",
+   "names": [
+    "Biscotti al cacao magro ripieni di crema al gusto vaniglia"
+   ],
+   "brands": "Oreo, Mondelez",
+   "url": "https://world.openfoodfacts.org/product/7622300744663",
+   "ingredients_text": "WHEAT FLOUR, sugar, palm oil, rapeseed oil, lean cocoa powder 4.3%, WHEAT STARCH, glucose-fructose syrup, raising agents (ammonium carbonates, potassium carbonates, sodium carbonates), salt, emulsifier (SOY LECITHINS), acidity regulator (sodium hydroxide), flavouring. MAY CONTAIN MILK.",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Palm oil",
+    "Colza oil",
+    "Fat reduced cocoa powder",
+    "Wheat starch",
+    "Glucose fructose syrup",
+    "E503",
+    "E501",
+    "E500",
+    "Salt",
+    "Soya lecithin",
+    "E524",
+    "Flavouring"
+   ],
+   "additives_tags": [
+    "en:e500",
+    "en:e503",
+    "en:e524"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:cocoa-life",
+    "en:green-dot",
+    "fr:tidy-man",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "6111031005194",
+   "name": "Oreo Original",
+   "names": [
+    "Oreo Original"
+   ],
+   "brands": "Oreo",
+   "url": "https://world.openfoodfacts.org/product/6111031005194",
+   "ingredients_text": "farine de blé, sucre, matière grasse de palme, cacao maigre en poudre, amidon, sirop de glucose-fructose, poudre à lever, bicarbonate de potassium, bicarbonate de sodium, bicarbonate d'ammonium, sel, émulsifiant, lécithine de soja, arôme artificiel",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Palm fat",
+    "Fat reduced cocoa powder",
+    "Starch",
+    "Glucose fructose syrup",
+    "Raising agent",
+    "E501ii",
+    "E500ii",
+    "E503ii",
+    "Salt",
+    "Emulsifier",
+    "Soya lecithin",
+    "Artificial flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii",
+    "en:e501",
+    "en:e501ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

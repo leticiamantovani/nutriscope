@@ -1,0 +1,54 @@
+{
+ "query": "Petit Écolier Milk Chocolate",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "3017760002073",
+   "name": "Petit Écolier Milk Chocolate",
+   "names": [
+    "Petit Écolier Milk Chocolate",
+    "Petit Ecolier chocolat au lait"
+   ],
+   "brands": "LU",
+   "url": "https://world.openfoodfacts.org/product/3017760002073",
+   "ingredients_text": "wheat flour 35%, sugar, butter oil 9%, cocoa butter, cocoa mass, skimmed milk powder, whey powder (milk), raising agents (ammonium carbonates, sodium carbonates, diphosphates), salt, emulsifiers (soy lecithins, e476), acidity regulator (citric acid), aroma",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Butter oil",
+    "Cocoa mass",
+    "Skimmed milk powder",
+    "Whey powder",
+    "Raising agents",
+    "Salt",
+    "Emulsifiers",
+    "Acidity regulator",
+    "Aroma"
+   ],
+   "additives_tags": [
+    "en:e330",
+    "en:e450",
+    "en:e476",
+    "en:e500",
+    "en:e503"
+   ],
+   "labels_tags": [
+    "en:green-dot",
+    "en:pure-cocoa-butter"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits",
+    "en:biscuit-with-a-chocolate-bar-covering",
+    "en:milk-chocolate-biscuits",
+    "en:biscuit-with-a-milk-chocolate-bar-covering"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "query": "Kellogg's Frosted Flakes",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "0041192100192",
+   "name": "Frosted Flakes",
+   "names": [
+    "Frosted Flakes"
+   ],
+   "brands": "Kellogg's",
+   "url": "https://world.openfoodfacts.org/product/0041192100192",
+   "ingredients_text": "Milled corn, sugar, malt flavor, contains 2% or less of salt. Vitamins and Minerals: Iron (ferric phosphate), niacinamide, vitamin B6 (pyridoxine hydrochloride), vitamin B2 (riboflavin), vitamin B1 (thiamin hydrochloride), folic acid, vitamin D3, vitamin B12.",
+   "ingredient_names": [
+    "Corn",
+    "Sugar",
+    "Malt flavouring",
+    "Contains 2% and less of salt",
+    "Vitamins",
+    "Minerals",
+    "E375",
+    "Vitamin b6",
+    "E101i",
+    "Thiamin",
+    "Thiamin hydrochloride",
+    "Folic acid",
+    "Cholecalciferol",
+    "Vitamin b12",
+    "Iron",
+    "Pyridoxine hydrochloride",
+    "Ferric orthophosphate"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:breakfast-cereals-not-fortified-with-vitamins-and-chemical-elements"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "0038000916106",
+   "name": "Frosted Flakes of Corn",
+   "names": [
+    "Frosted Flakes of Corn"
+   ],
+   "brands": "Kellogg's",
+   "url": "https://world.openfoodfacts.org/product/0038000916106",
+   "ingredients_text": "Milled corn, sugar, malt flavor, salt, bht, vitamins and minerals (iron, vitamin c (ascorbic acid and sodium ascorbate), niacinamide, vitamin b6 (pyridoxine hydrochloride), vitamin b2 (riboflavin), vitamin b1 (thiamin hydrochloride), vitamin a palmitate, folic acid, vitamin d, vitamin b12).",
+   "ingredient_names": [
+    "Milled corn",
+    "Sugar",
+    "Malt flavouring",
+    "Salt",
+    "E321",
+    "Vitamins",
+    "Minerals",
+    "Iron",
+    "Vitamin c",
+    "E375",
+    "Vitamin b6",
+    "E101",
+    "Thiamin",
+    "Thiamin hydrochloride",
+    "Retinyl palmitate",
+    "Folic acid",
+    "Vitamin d",
+    "Vitamin b12",
+    "E300",
+    "E301",
+    "Pyridoxine hydrochloride"
+   ],
+   "additives_tags": [
+    "en:e321"
+   ],
+   "labels_tags": [
+    "en:vitamin-d-source"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:corn-flakes"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "0038000219634",
+   "name": "Frosted Flakes",
+   "names": [
+    "Frosted Flakes"
+   ],
+   "brands": "Kellogg's",
+   "url": "https://world.openfoodfacts.org/product/0038000219634",
+   "ingredients_text": "milled corn, sugar, malt flavoring, salt, bht (for freshness), iron, vitamin c (ascorbic acid, sodium ascorbate), niacinamide, vitamin b6 (pyridoxine hydrochloride), vitamin b2 (riboflavin), vitamin b1 (thiamin hydrochloride), vitamin a palmitate, folic acid, vitamin d, vitamin b12.",
+   "ingredient_names": [
+    "Corn",
+    "Sugar",
+    "Malt flavouring",
+    "Salt",
+    "E321",
+    "Iron",
+    "Vitamin c",
+    "E375",
+    "Vitamin b6",
+    "E101i",
+    "Vitamins",
+    "Thiamin",
+    "Thiamin hydrochloride",
+    "Retinyl palmitate",
+    "Folic acid",
+    "Vitamin d",
+    "Vitamin b12",
+    "For freshness",
+    "E300",
+    "E301",
+    "Pyridoxine hydrochloride"
+   ],
+   "additives_tags": [
+    "en:e321"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:corn-flakes"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "0038000635700",
+   "name": "Frosted Flakes",
+   "names": [
+    "Frosted Flakes"
+   ],
+   "brands": "Kellogg's",
+   "url": "https://world.openfoodfacts.org/product/0038000635700",
+   "ingredients_text": "milled corn, sugar, contains 2% or less of malt flavor, salt, bht for freshness, vitamins and minerals: iron, vitamin c (ascorbic acid and sodium ascorbate), niacinamide, vitamin b6 (pyridoxine hydrochloride), vitamin b2 (riboflavin), vitamin b1 (thiamin hydrochloride), Vitamin A (palmitate), folic acid, Vitamin D, Vitamin B12",
+   "ingredient_names": [
+    "Corn",
+    "Sugar",
+    "Contains 2% and less of malt flavor",
+    "Salt",
+    "Bht for freshness",
+    "Vitamins",
+    "Minerals",
+    "Vitamin c",
+    "E375",
+    "Vitamin b6",
+    "E101i",
+    "Thiamin",
+    "Thiamin hydrochloride",
+    "Vitamin a",
+    "Folic acid",
+    "Vitamin d",
+    "Vitamin b12",
+    "Iron",
+    "E300",
+    "E301",
+    "Pyridoxine hydrochloride",
+    "Retinyl palmitate"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:corn-flakes"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0038000270116",
+   "name": "Frosted Flakes",
+   "names": [
+    "Frosted Flakes"
+   ],
+   "brands": "Kellogg's",
+   "url": "https://world.openfoodfacts.org/product/0038000270116",
+   "ingredients_text": "Milled corn, sugar, malt flavor, salt, iron (ferric phosphate), niacinamide, vitamin B6 (pyridoxine hydrochloride), vitamin B2 (riboflavin), vitamin B1 (thiamin hydrochloride), folic acid, vitamin D3, vitamin B12.",
+   "ingredient_names": [
+    "Milled corn",
+    "Sugar",
+    "Malt flavouring",
+    "Salt",
+    "Iron",
+    "E375",
+    "Vitamin b6",
+    "E101",
+    "Vitamins",
+    "Thiamin",
+    "Thiamin hydrochloride",
+    "Folic acid",
+    "Cholecalciferol",
+    "Vitamin b12",
+    "Ferric orthophosphate",
+    "Pyridoxine hydrochloride"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:crunchy-cereal-clusters"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

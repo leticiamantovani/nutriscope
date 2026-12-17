@@ -1,0 +1,65 @@
+{
+ "query": "Kraft Mac and Cheese",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "0021000028030",
+   "name": "Kraft Mac and cheese",
+   "names": [
+    "Kraft Mac and cheese"
+   ],
+   "brands": "Heinz, Kraft",
+   "url": "https://world.openfoodfacts.org/product/0021000028030",
+   "ingredients_text": "pasta (enriched wheat flour (wheat flour, niacin, ferrous sulfate (iron), thiamin mononitrate (vitami̇n b1), riboflavin (vitamin b2), folic acid], whole wheat flour), cheese sauce mix (whey, milkfat, milk protein concentrate, salt, calcium carbonate, sodium triphosphate, potassium chloride, citric acid, sodium phosphate, lactic acid, natural flavor, milk, with paprika, annatto, and turmeric added for color, enzymes, cheese culture, sodium caseinate), contains: wheat, milk, kraft heinz foods company chicago, il 60601 kraftheinz",
+   "ingredient_names": [
+    "Pasta",
+    "Fortified wheat flour",
+    "Cheese sauce mix",
+    "Kraft heinz foods company chicago",
+    "Il 60601 kraftheinz"
+   ],
+   "additives_tags": [
+    "en:e100",
+    "en:e160b",
+    "en:e270",
+    "en:e330",
+    "en:e451",
+    "en:e451i"
+   ],
+   "labels_tags": [
+    "en:no-artificial-flavors"
+   ],
+   "categories_tags": [],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "0002100065883",
+   "name": "Kraft Mac & cheese",
+   "names": [
+    "Kraft Mac & cheese"
+   ],
+   "brands": "",
+   "url": "https://world.openfoodfacts.org/product/0002100065883",
+   "ingredients_text": "ENRICHED MACARONI (WHEAT FLOUR, DURUM FLOUR, NIACIN, FERROUS SULFATE [IRON], THIAMIN MONONITRATE [VITAMIN B1], RIBOFLAVIN [VITAMIN B2], FOLIC ACID), CHEESE SAUCE MIX (WHEY, MILKFAT, SALT, MILK PROTEIN CONCENTRATE, SODIUM TRIPHOSPHATE, CONTAINS LESS THAN 2% OF TAPIOCA FLOUR, CITRIC ACID, LACTIC ACID, SODIUM PHOSPHATE, CALCIUM PHOSPHATE, WITH OLEORESIN PAPRIKA, OLEORESIN TURMERIC, AND ANNATTO ADDED FOR COLOR, ENZYMES, CHEESE CULTURE).",
+   "ingredient_names": [
+    "Macaroni",
+    "CHEESE SAUCE MIX"
+   ],
+   "additives_tags": [
+    "en:e160b",
+    "en:e160c",
+    "en:e270",
+    "en:e330",
+    "en:e451",
+    "en:e451i"
+   ],
+   "labels_tags": [
+    "en:no-artificial-flavors"
+   ],
+   "categories_tags": [],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  }
+ ]
+}

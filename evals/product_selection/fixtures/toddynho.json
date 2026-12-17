@@ -1,0 +1,76 @@
+{
+ "query": "Toddynho",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7894321722016",
+   "name": "Bebida láctea UHT sabor chocolate",
+   "names": [
+    "Bebida láctea UHT sabor chocolate",
+    "Toddynho sabor Chocolate"
+   ],
+   "brands": "Toddynho",
+   "url": "https://world.openfoodfacts.org/product/7894321722016",
+   "ingredients_text": "SORO DE LEITE RECONSTITUÍDO, LEITE INTEGRAL RECONSTITUÍDO, CALDA DE CACAU (ÁGUA, CACAU), AÇÚCAR, ÓLEO MISTO VEGETAL (SOJA, PALMA), EXTRATO DE MALTE DE CEVADA, FOSFATO TRICÁLCICO, VITAMINAS [MALTODEXTRINA, ÁCIDO L-ASCÓRBICO (VITAMINA C), ACETATO DE RETINILA (VITAMINA A), ÁCIDO FÓLICO (VITAMINA B9)], SAL, VITAMINA D3, ESTABILIZANTES (CARBOXIMETILCELULOSE SÓDICA, CITRATO DE SÓDIO, CARRAGENA), EMULSIFICANTES (MONO E DIGLICERÍDEOS DE ÁCIDOS GRAXOS, LECITINA DE SOJA), AROMATIZANTES.",
+   "ingredient_names": [
+    "Whey",
+    "Whole milk",
+    "CALDA DE CACAU",
+    "Sugar",
+    "ÓLEO MISTO VEGETAL",
+    "Barley malt extract",
+    "E341iii",
+    "Vitamins",
+    "Salt",
+    "Cholecalciferol",
+    "ESTABILIZANTES",
+    "EMULSIFICANTES",
+    "AROMATIZANTES",
+    "Water",
+    "Cocoa",
+    "Soya",
+    "Palm",
+    "Maltodextrin",
+    "E300",
+    "ACETATO DE RETINILA",
+    "Folic acid",
+    "CARBOXIMETILCELULOSE SÓDICA",
+    "Sodium citrate",
+    "CARRAGENA",
+    "E471",
+    "Soya lecithin",
+    "Vitamin c",
+    "Vitamin a"
+   ],
+   "additives_tags": [
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:enriched-with-vitamins",
+    "en:calcium-source",
+    "en:fsc",
+    "en:fsc-mix",
+    "en:vitamin-b9-source"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:dairies",
+    "en:milks-liquid-and-powder",
+    "en:non-alcoholic-beverages",
+    "en:dairy-drinks",
+    "en:milks",
+    "en:flavoured-milks",
+    "en:homogenized-milks",
+    "en:pasteurised-products",
+    "en:chocolate-milks",
+    "en:uht-milks",
+    "en:uht-milk-fortified-with-vitamins",
+    "en:flavoured-drinks",
+    "en:sweetened-beverages"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

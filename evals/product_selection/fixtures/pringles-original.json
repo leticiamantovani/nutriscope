@@ -1,0 +1,426 @@
+{
+ "query": "Pringles Original",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "5053990156009",
+   "name": "Original",
+   "names": [
+    "Original",
+    "Pringles Original"
+   ],
+   "brands": "Pringles",
+   "url": "https://world.openfoodfacts.org/product/5053990156009",
+   "ingredients_text": "Pommes de terre déshydratées, huiles végétales (tournesol, palme, mais) en proportion variable, farine de blé, farine de mais, farine de riz, maltodextrine, émulsifiant (E471), sel, colorant (norbixine de rocou).",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "Wheat flour",
+    "Corn flour",
+    "Rice flour",
+    "Maltodextrin",
+    "E471",
+    "Salt",
+    "E160bii",
+    "Sunflower oil",
+    "Palm oil",
+    "Corn"
+   ],
+   "additives_tags": [
+    "en:e160b",
+    "en:e160bii",
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:halal",
+    "en:vegan",
+    "en:halal-food-authority",
+    "fr:tidy-man",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:snacks",
+    "en:vegetable-based-foods-and-beverages",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:vegetables-based-foods",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:vegetables",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:crisps-made-from-reconstituted-potato"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "5053990107339",
+   "name": "Original pringles",
+   "names": [
+    "Original pringles",
+    "Pringles Original"
+   ],
+   "brands": "Pringles",
+   "url": "https://world.openfoodfacts.org/product/5053990107339",
+   "ingredients_text": "Dehydrated potatoes, Sunflower oil, Wheat flour, Corn flour, Rice flour, Maltodextrin, Emulsifier (E471), Salt, Colour (Annatto norbixin).",
+   "ingredient_names": [
+    "Kartoffelp Ole",
+    "Rice flour",
+    "Wheat starch",
+    "Maism",
+    "Maltodextrin",
+    "Salt",
+    "Yeast extract",
+    "Yeast powder",
+    "F",
+    "Sunflower",
+    "Corn",
+    "E471",
+    "E160b"
+   ],
+   "additives_tags": [
+    "en:e160b",
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:vegan",
+    "en:green-dot",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:stacked-extruded-potato-crisps"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "5053990127726",
+   "name": "ORIGINAL",
+   "names": [
+    "ORIGINAL",
+    "Pringles Original"
+   ],
+   "brands": "Pringles",
+   "url": "https://world.openfoodfacts.org/product/5053990127726",
+   "ingredients_text": "Dehydrated potatoes, sunflower oil, corn flour, WHEAT flour, rice flour, maltodextrin, emulsifier (E471), rapeseed oil, salt, colour (annatto norbixin).",
+   "ingredient_names": [
+    "Pommes de terre déshydratées",
+    "Huile de tournesol",
+    "Farine de maïs",
+    "Farine de BLÉ",
+    "Farine de riz",
+    "Maltodextrine",
+    "Émulsifiant",
+    "Huile de colza",
+    "Sel",
+    "Colorant",
+    "E471",
+    "Norbixine de rocou"
+   ],
+   "additives_tags": [
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-palm-oil",
+    "en:vegan",
+    "en:green-dot"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "nl:Chips/Borrelhapjes"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "5053990167807",
+   "name": "Pringles Original",
+   "names": [
+    "Pringles Original"
+   ],
+   "brands": "Pringles",
+   "url": "https://world.openfoodfacts.org/product/5053990167807",
+   "ingredients_text": "Kartoffelpüreepulver, Sonnenblumenöl, Maismehl, Weizenmehl, Reismehl, Maltodextrin, Emulgator (E471), Salz, Farbstoff (Annatto Norbixin).",
+   "ingredient_names": [
+    "Mashed potato",
+    "Sunflower oil",
+    "Corn flour",
+    "Wheat flour",
+    "Rice flour",
+    "Maltodextrin",
+    "E471",
+    "Salt",
+    "E160bii"
+   ],
+   "additives_tags": [
+    "en:e160b",
+    "en:e160bii",
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:halal",
+    "en:vegan",
+    "en:halal-food-authority",
+    "en:with-sunflower-oil"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:stacked-extruded-potato-crisps"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "5053990156061",
+   "name": "Pringles Original",
+   "names": [
+    "Pringles Original"
+   ],
+   "brands": "Pringles",
+   "url": "https://world.openfoodfacts.org/product/5053990156061",
+   "ingredients_text": "Pommes de terre déshydratées, huiles végétales (tournesol, maïs), farine de riz, amidon de BLÉ, farine de maïs, émulsifiant (E471), maltodextrine, sel, extrait de levure, levure en poudre, colorant (rocou).",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "Rice flour",
+    "Wheat starch",
+    "Corn flour",
+    "E471",
+    "Maltodextrin",
+    "Salt",
+    "Yeast extract",
+    "Yeast powder",
+    "E160b",
+    "Sunflower oil",
+    "Corn oil"
+   ],
+   "additives_tags": [
+    "en:e160b",
+    "en:e471"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:stacked-extruded-potato-crisps"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0038000138430",
+   "name": "Original Light",
+   "names": [
+    "Original Light"
+   ],
+   "brands": "Pringles",
+   "url": "https://world.openfoodfacts.org/product/0038000138430",
+   "ingredients_text": "DRIED POTATOES, VEGETABLE OIL (CORN OIL, COTTONSEED OIL, HIGH OLEIC SOYBEAN OIL, SUNFLOWER OIL), DEGERMINATED YELLOW CORN FLOUR, CORNSTARCH, RICE FLOUR, MALTODEXTRIN, MONO AND DIGLYCERIDES, 2% SALT, WHEY, SOUR CREAM (CREAM, NONFAT MILK, CULTURES), MONOSODIUM GLUTAMATE, ONION POWDER, COCONUT OIL, DEXTROSE, SUGAR, NATURAL FLAVORS, NONFAT MILK, CITRIC ACID, CASEINATE, LACTIC ACID, YEAST EXTRACT, DISODIUM INOSINATE, DISODIUM GUANYLATE, BUTTERMILK, MALIC ACID, INVERT SUGAR, CULTURED NONFAT MILK, CREAM, WHEAT STARCH.",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "DEGERMINATED YELLOW CORN FLOUR",
+    "Corn starch",
+    "Rice flour",
+    "Maltodextrin",
+    "E471",
+    "Salt",
+    "Whey",
+    "Sour cream",
+    "E621",
+    "Onion powder",
+    "Coconut oil",
+    "Dextrose",
+    "Sugar",
+    "Natural flavouring",
+    "Skimmed milk",
+    "E330",
+    "Caseinate",
+    "E270",
+    "Yeast extract",
+    "E631",
+    "E627",
+    "Buttermilk",
+    "E296",
+    "Invert sugar",
+    "Cream",
+    "Wheat starch",
+    "Corn oil",
+    "Cottonseed oil",
+    "HIGH OLEIC SOYBEAN OIL",
+    "Sunflower oil",
+    "Microbial culture"
+   ],
+   "additives_tags": [
+    "en:e270",
+    "en:e296",
+    "en:e330",
+    "en:e471",
+    "en:e621",
+    "en:e627",
+    "en:e631"
+   ],
+   "labels_tags": [
+    "en:kosher",
+    "en:no-artificial-flavors",
+    "en:contains-gmos",
+    "en:orthodox-union-kosher",
+    "en:No High Fructose Corn Syrup"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:stacked-extruded-potato-crisps"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "0038000138416",
+   "name": "Original Potato Crisps",
+   "names": [
+    "Original Potato Crisps"
+   ],
+   "brands": "Pringles",
+   "url": "https://world.openfoodfacts.org/product/0038000138416",
+   "ingredients_text": "DRIED POTATOES, VEGETABLE OIL (CORN, COTTONSEED, HIGH OLEIC SOYBEAN, SUNFLOWER OIL), DEGERMINATED YELLOW CORN FLOUR, CORNSTARCH, RICE FLOUR, MALTODEXTRIN, MONO -  AND DIGLYCERIDES, SALT, WHEAT STARCH.",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "DEGERMINATED YELLOW CORN FLOUR",
+    "Corn starch",
+    "Rice flour",
+    "Maltodextrin",
+    "E471",
+    "Salt",
+    "Wheat starch",
+    "Corn",
+    "Cottonseed oil",
+    "HIGH OLEIC SOYBEAN",
+    "Sunflower oil"
+   ],
+   "additives_tags": [
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:kosher",
+    "en:contains-gmos",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:stacked-extruded-potato-crisps"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "5053990151585",
+   "name": "Pringles Original",
+   "names": [
+    "Pringles Original"
+   ],
+   "brands": "Pringles",
+   "url": "https://world.openfoodfacts.org/product/5053990151585",
+   "ingredients_text": "Pommes de terre déshydratées, huile de tournesol, farine de maïs, farine de BLÉ, farine de riz, maltodextrine, émulsifiant (E471), huile de colza, sel, colorant (norbixine de rocou).",
+   "ingredient_names": [
+    "Pommes de terre déshydratées",
+    "Huile de tournesol",
+    "Farine de maïs",
+    "Farine de BLÉ",
+    "Farine de riz",
+    "Maltodextrine",
+    "Émulsifiant",
+    "Huile de colza",
+    "Sel",
+    "Colorant",
+    "E471",
+    "Norbixine de rocou"
+   ],
+   "additives_tags": [
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:vegan"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:stacked-extruded-potato-crisps"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

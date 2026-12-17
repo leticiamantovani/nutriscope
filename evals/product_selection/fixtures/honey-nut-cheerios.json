@@ -1,0 +1,478 @@
+{
+ "query": "Honey Nut Cheerios",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "0016000124790",
+   "name": "Honey Nut Cheerios",
+   "names": [
+    "Honey Nut Cheerios"
+   ],
+   "brands": "General Mills",
+   "url": "https://world.openfoodfacts.org/product/0016000124790",
+   "ingredients_text": "Whole Grain Oats, Sugar, Corn Starch, Honey, Brown Sugar Syrup, Salt, Tripotassium Phosphate, Canola Oil, Natural Almond Flavor, Vitamin E, Calcium Carbonate, Vitamin C, sodium ascorbate, Iron, Zinc, mineral nutrients, niacinamide, Vitamin B6, pyridoxine hydrochloride, Vitamin B1, thiamin mononitrate, Vitamin A, palmitate, Vitamin B2, riboflavin, folic acid, Vitamin B13, Vitamin D3",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "Corn starch",
+    "Honey",
+    "Brown sugar syrup",
+    "Salt",
+    "E340iii",
+    "Canola oil",
+    "Natural almond flavouring",
+    "Vitamin e",
+    "E170i",
+    "Vitamin c",
+    "E301",
+    "Iron",
+    "Zinc",
+    "Mineral nutrients",
+    "E375",
+    "Vitamins",
+    "Vitamin b6",
+    "Pyridoxine hydrochloride",
+    "Thiamin",
+    "Thiamin mononitrate",
+    "Vitamin a",
+    "Retinyl palmitate",
+    "E101i",
+    "Folic acid",
+    "Vitamin B13",
+    "Cholecalciferol"
+   ],
+   "additives_tags": [
+    "en:e340",
+    "en:e340iii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:kosher",
+    "en:no-artificial-flavors",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:seeds",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:cereal-grains",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0016000169685",
+   "name": "Honey Nut Cheerios",
+   "names": [
+    "Honey Nut Cheerios"
+   ],
+   "brands": "General Mills",
+   "url": "https://world.openfoodfacts.org/product/0016000169685",
+   "ingredients_text": "Whole Grain Oats, Sugar, Corn Starch, Honey, Brown Sugar Syrup, Salt, Tripotassium Phosphate, Canola and/or Sunflower Oil, Natural Almond Flavor, Vitamin E (mixed tocopherols), Vitamins and Minerals (Calcium Carbonate, Vitamin C (sodium ascorbate), Iron, Zinc, A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B1 (thiamin mononitrate), Vitamin A (palmitate), Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3).",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "Corn starch",
+    "Honey",
+    "Brown sugar syrup",
+    "Salt",
+    "E340iii",
+    "Canola",
+    "Sunflower oil",
+    "Natural almond flavouring",
+    "Vitamin e",
+    "Vitamins",
+    "Minerals",
+    "E306",
+    "E170i",
+    "Vitamin c",
+    "Iron",
+    "Zinc",
+    "B Vitamin",
+    "Vitamin b6",
+    "Thiamin",
+    "Thiamin mononitrate",
+    "Vitamin a",
+    "E101i",
+    "B vitamins",
+    "Folic acid",
+    "Vitamin b12",
+    "Cholecalciferol",
+    "E301",
+    "E375",
+    "Pyridoxine hydrochloride",
+    "Retinyl palmitate"
+   ],
+   "additives_tags": [
+    "en:e306",
+    "en:e340",
+    "en:e340iii"
+   ],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:kosher",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0016000125063",
+   "name": "Honey Nut Cheerios",
+   "names": [
+    "Honey Nut Cheerios"
+   ],
+   "brands": "General Mills",
+   "url": "https://world.openfoodfacts.org/product/0016000125063",
+   "ingredients_text": "whole grain oats, sugar, oat bran, corn starch, honey, brown sugar syrup, salt, tripotassium phosphate, canola oil, natural almond flavor, vitamin e (mixed tocopherols) (added to preserve freshness), calcium carbonate, zinc and iron (mineral nutrients), vitamin c (sodium ascorbate), a b vitamin (niacinamide), vitamin b6 (pyridoxine hydrochloride), vitamin b2 (riboflavin), vitamin b1 (thiamin mononitrate), vitamin a (palmitate), a b vitamin (folic acid), vitamin b12, vitamin d3.",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "Oat bran",
+    "Corn starch",
+    "Honey",
+    "Brown sugar syrup",
+    "Salt",
+    "E340iii",
+    "Canola oil",
+    "Natural almond flavouring",
+    "Vitamin e",
+    "E170i",
+    "Zinc",
+    "Iron",
+    "Vitamin c",
+    "A b vitamin",
+    "Vitamin b6",
+    "E101",
+    "Vitamins",
+    "Thiamin",
+    "Thiamin mononitrate",
+    "Vitamin a",
+    "A b vitamins",
+    "Folic acid",
+    "Vitamin b12",
+    "Cholecalciferol",
+    "E306",
+    "Added to preserve freshness",
+    "Mineral nutrients",
+    "E301",
+    "E375",
+    "Pyridoxine hydrochloride",
+    "Retinyl palmitate"
+   ],
+   "additives_tags": [
+    "en:e306",
+    "en:e340",
+    "en:e340iii"
+   ],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-artificial-flavors",
+    "en:suitable-for-celiacs",
+    "en:celiac-disease-foundation"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0016000401068",
+   "name": "Honey Nut Cheerios",
+   "names": [
+    "Honey Nut Cheerios"
+   ],
+   "brands": "General Mills",
+   "url": "https://world.openfoodfacts.org/product/0016000401068",
+   "ingredients_text": "whole grain oats, sugar, corn starch, honey, brown sugar syrup, salt, tripotassium phosphate, canola and/or sunflower oil, natural almond flavor, vitamin e (mixed tocopherols) added to preserve freshness.",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "Corn starch",
+    "Honey",
+    "Brown sugar syrup",
+    "Salt",
+    "E340iii",
+    "Canola",
+    "Sunflower oil",
+    "Natural almond flavouring",
+    "Vitamin e",
+    "Added to preserve freshness",
+    "E306"
+   ],
+   "additives_tags": [
+    "en:e340",
+    "en:e340iii"
+   ],
+   "labels_tags": [
+    "en:no-gluten"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:puffed-grains",
+    "en:puffed-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0065633132948",
+   "name": "Honey Nut Cheerios",
+   "names": [
+    "Honey Nut Cheerios"
+   ],
+   "brands": "General Mills",
+   "url": "https://world.openfoodfacts.org/product/0065633132948",
+   "ingredients_text": "Whole grain oats, Sugars (sugar, honey, golden syrup), Corn starch, Salt, Calcium carbonate, High monounsaturated canola, canola and/or high monounsaturated sunflower oil, Trisodium phosphate, Tocopherols (for freshness), Natural almond flavour, Monoglycerides, Vitamins and minerals: Iron, Niacinamide (vitamin B3), Calcium pantothenate (vitamin B5), Pyridoxine hydrochloride (vitamin B6), Folate.",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "Corn starch",
+    "Salt",
+    "E170i",
+    "High monounsaturated canola",
+    "Canola",
+    "High monounsaturated sunflower oil",
+    "E339iii",
+    "E306",
+    "Natural almond flavouring",
+    "Monoglycerides",
+    "Vitamins",
+    "Minerals",
+    "E375",
+    "Calcium pantothenate",
+    "Pyridoxine hydrochloride",
+    "Folate",
+    "Honey",
+    "Golden syrup",
+    "For freshness",
+    "Iron",
+    "Pantothenic acid",
+    "Vitamin b6"
+   ],
+   "additives_tags": [
+    "en:e339",
+    "en:e339iii"
+   ],
+   "labels_tags": [
+    "en:no-artificial-colors",
+    "en:no-artificial-flavors",
+    "en:no-artificial-colours-or-flavours"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:Aliments-d-origine-vegetale",
+    "en:Aliments-et-boissons-a-base-de-vegetaux",
+    "en:Cereales-et-derives",
+    "en:Cereales-et-pommes-de-terre",
+    "en:Cereales-pour-petit-dejeuner",
+    "en:Petit-dejeuners"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0016000124950",
+   "name": "Honey Nut Cheerios",
+   "names": [
+    "Honey Nut Cheerios"
+   ],
+   "brands": "Cheerios",
+   "url": "https://world.openfoodfacts.org/product/0016000124950",
+   "ingredients_text": "Whole Grain Oats, Sugar, Corn Starch, Honey, Brown Sugar Syrup, Salt, Tripotassium Phosphate, Canola and/or Sunflower Oil, Natural Almond Flavor, Vitamin E (mixed tocopherols), Calcium Carbonate, Vitamin C (sodium ascorbate), Iron and Zinc (mineral nutrients), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin B₁ (thiamin mononitrate), Vitamin A (palmitate), Vitamin B2 (riboflavin), A B Vitamin (folic acid), Vitamin B12, Vitamin D3.",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "Corn starch",
+    "Honey",
+    "Brown sugar syrup",
+    "Salt",
+    "E340iii",
+    "Canola",
+    "Sunflower oil",
+    "Natural almond flavouring",
+    "Vitamin e",
+    "E170i",
+    "Vitamin c",
+    "Iron",
+    "Zinc",
+    "A b vitamin",
+    "Vitamin b6",
+    "Vitamin b₁",
+    "Vitamin a",
+    "Vitamins",
+    "E101",
+    "A b vitamins",
+    "Folic acid",
+    "Vitamin b12",
+    "Cholecalciferol",
+    "E306",
+    "E301",
+    "Mineral nutrients",
+    "E375",
+    "Pyridoxine hydrochloride",
+    "Thiamin mononitrate",
+    "Retinyl palmitate"
+   ],
+   "additives_tags": [
+    "en:e306",
+    "en:e340",
+    "en:e340iii"
+   ],
+   "labels_tags": [
+    "en:no-gluten"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0065633496385",
+   "name": "Honey nut cheerios",
+   "names": [
+    "Honey nut cheerios"
+   ],
+   "brands": "Cheerios, General Mills",
+   "url": "https://world.openfoodfacts.org/product/0065633496385",
+   "ingredients_text": "WHOLE GRAIN OATS, SUGAR AND/OR GOLDEN SUGAR, CORN STARCH, HONEY, GOLDEN SYRUP, SALT, CALCIUM CARBONATE, HIGH MONOUNSATURATED CANOLA, CANOLA AND/OR HIGH MONOUNSATURATED SUNFLOWER OIL, TRISODIUM PHOSPHATE, MONOGLYCERIDES, TOCOPHEROLS, NATURAL ALMOND FLAVOUR VITAMINS & MINERALS: IRON, NIACINAMIDE (VITAMIN B3), CALCIUM PANTOTHENATE (VITAMIN B5), PYRIDOXINE HYDROCHLORIDE (VITAMIN B FOLATE. CONTAINS ALMOND AND OAT INGREDIENTS.",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "SUCRE DORÉ",
+    "Oat bran",
+    "Corn starch",
+    "Honey",
+    "Salt",
+    "SIROP DORÉ",
+    "E170i",
+    "HUILE DE CANOLA RICHE EN GRAS MONOINSATURÉS",
+    "E339",
+    "MONOGLYCÉRIDES",
+    "ARÔME NATUREL D'AMANDE VITAMINES",
+    "Minerals",
+    "E375",
+    "Calcium pantothenate",
+    "Pyridoxine hydrochloride",
+    "Folic acid",
+    "Vitamin e",
+    "CONTIENT DES INGRÉDIENTS DE L'AMANDE",
+    "Iron",
+    "Vitamin b6",
+    "POUR CONSERVER LA FRAÎCHEUR"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0065633134140",
+   "name": "Honey Nut Cheerios",
+   "names": [
+    "Honey Nut Cheerios"
+   ],
+   "brands": "General Mills",
+   "url": "https://world.openfoodfacts.org/product/0065633134140",
+   "ingredients_text": "whole oats, sugar and / or golden sugar, oat bran, corn starch, honey, salt, golden syrup, calcium carbonate, canola oil rich in monounsaturated fats, trisodium phosphate, monoglycerides, tocopherols, almond natural flavor, \r\nvitamins and minerals : iron, niacinamide (vitamin B3), calcium pantothenate (vitamin B5), pyridoxine hydrochloride (vitamin B6), folate (vit B9)",
+   "ingredient_names": [
+    "Wholemeal oat",
+    "Sugar",
+    "Golden sugar",
+    "Oat bran",
+    "Corn starch",
+    "Honey",
+    "Salt",
+    "Golden syrup",
+    "E170i",
+    "Canola oil rich in monounsaturated fats",
+    "E339iii",
+    "Monoglycerides",
+    "E306",
+    "Almond natural flavor",
+    "Vitamins",
+    "Minerals",
+    "E375",
+    "Calcium pantothenate",
+    "Pyridoxine hydrochloride",
+    "Folate",
+    "Iron",
+    "Pantothenic acid",
+    "Vitamin b6",
+    "Folic acid"
+   ],
+   "additives_tags": [
+    "en:e339",
+    "en:e339iii"
+   ],
+   "labels_tags": [
+    "en:no-artificial-flavors",
+    "en:no-colorings",
+    "en:Verified",
+    "fr:grains entier"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  }
+ ]
+}

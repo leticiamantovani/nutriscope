@@ -21,6 +21,8 @@ PRODUCT_FIELDS = ",".join(
         "ingredients_text_en",
         "ingredients",
         "additives_tags",
+        "labels_tags",
+        "categories_tags",
         "nova_group",
         "nutriscore_grade",
     ]
@@ -33,6 +35,12 @@ _HEADERS = {
 }
 _RETRY_STATUSES = {502, 503, 504}
 
+MAX_CANDIDATES = 8
+# Below this many usable legacy hits, top up from search-a-licious. Each code
+# there costs one product request, so the top-up is capped.
+_MIN_LEGACY_CANDIDATES = 3
+_MAX_FETCHED_CODES = 5
+
 
 class ProductNotFoundError(Exception):
     """No matching product (or no usable ingredient list) in Open Food Facts."""
@@ -42,8 +50,11 @@ def is_barcode(query: str) -> bool:
     return bool(_BARCODE_RE.fullmatch(" ".join(query.split())))
 
 
-async def search_product(query: str) -> dict:
-    """Look up one Open Food Facts product for a user-typed name or barcode."""
+async def search_products(query: str) -> list[dict]:
+    """Candidate Open Food Facts products for a user-typed name or barcode.
+
+    Only products with a usable ingredient list are returned, best-ranked first.
+    """
     cleaned = " ".join(query.split())
     if not cleaned:
         raise ProductNotFoundError
@@ -54,26 +65,38 @@ async def search_product(query: str) -> dict:
         follow_redirects=True,
     ) as client:
         if is_barcode(cleaned):
-            raw = await _fetch_product(client, cleaned)
+            product = await _fetch_product(client, cleaned)
+            raw = [product] if product else []
         else:
             raw = await _fetch_by_name(client, cleaned)
 
-    if raw is None:
+    candidates = [_normalize_product(item) for item in raw if _is_usable_product(item)]
+    if not candidates:
         raise ProductNotFoundError
-    return _normalize_product(raw)
+    return candidates
 
 
-async def _fetch_by_name(client: httpx.AsyncClient, query: str) -> dict | None:
-    product = await _search_legacy(client, query)
-    if product and _is_usable_product(product):
-        return product
+async def _fetch_by_name(client: httpx.AsyncClient, query: str) -> list[dict]:
+    products = await _search_legacy(client, query)
+    if len(products) < _MIN_LEGACY_CANDIDATES:
+        seen = {str(item.get("code") or "").strip() for item in products}
+        codes = [code for code in await _search_codes(client, query) if code not in seen]
+        fetched = await asyncio.gather(
+            *(_fetch_product(client, code) for code in codes[:_MAX_FETCHED_CODES])
+        )
+        products.extend(item for item in fetched if item and _is_usable_product(item))
+    return _dedupe_by_code(products)[:MAX_CANDIDATES]
 
-    codes = await _search_codes(client, query)
-    for code in codes[:3]:
-        candidate = await _fetch_product(client, code)
-        if candidate and _is_usable_product(candidate):
-            return candidate
-    return None
+
+def _dedupe_by_code(products: list[dict]) -> list[dict]:
+    unique: list[dict] = []
+    seen: set[str] = set()
+    for product in products:
+        code = str(product.get("code") or "").strip()
+        if code and code not in seen:
+            seen.add(code)
+            unique.append(product)
+    return unique
 
 
 async def _search_codes(client: httpx.AsyncClient, query: str) -> list[str]:
@@ -83,7 +106,7 @@ async def _search_codes(client: httpx.AsyncClient, query: str) -> list[str]:
             f"{OPENFOODFACTS_SEARCH_URL}/search",
             {
                 "q": query,
-                "page_size": 5,
+                "page_size": MAX_CANDIDATES,
                 "langs": "en",
                 "fields": "code,product_name,product_name_en,completeness,ingredients_n,unique_scans_n",
             },
@@ -127,7 +150,7 @@ def _hit_rank(hit: dict, query: str) -> tuple:
     )
 
 
-async def _search_legacy(client: httpx.AsyncClient, query: str) -> dict | None:
+async def _search_legacy(client: httpx.AsyncClient, query: str) -> list[dict]:
     try:
         payload = await _get_json(
             client,
@@ -137,17 +160,15 @@ async def _search_legacy(client: httpx.AsyncClient, query: str) -> dict | None:
                 "search_simple": 1,
                 "action": "process",
                 "json": 1,
-                "page_size": 5,
+                "page_size": MAX_CANDIDATES,
                 "lc": "en",
                 "fields": PRODUCT_FIELDS,
             },
         )
     except httpx.HTTPError:
-        return None
+        return []
     products = [item for item in (payload.get("products") or []) if isinstance(item, dict)]
-    usable = [item for item in products if _is_usable_product(item)]
-    pool = usable or products
-    return pool[0] if pool else None
+    return [item for item in products if _is_usable_product(item)]
 
 
 async def _fetch_product(client: httpx.AsyncClient, code: str) -> dict | None:
@@ -213,15 +234,28 @@ def _normalize_product(product: dict) -> dict:
     grade = product.get("nutriscore_grade")
     nutriscore = str(grade).strip().lower() if grade else None
 
+    # Every known name, since the English one is often missing or differs
+    # from what is printed on the package.
+    names: list[str] = []
+    for field in ("product_name_en", "product_name"):
+        value = str(product.get(field) or "").strip()
+        if value and value.casefold() not in {item.casefold() for item in names}:
+            names.append(value)
+
     return {
         "code": code,
         "name": name,
+        "names": names or [name],
         "brands": brands_text,
         "url": f"https://world.openfoodfacts.org/product/{code}" if code else "",
         "ingredients_text": ingredients_text,
         "ingredient_names": ingredient_names,
         "additives_tags": [
             str(tag) for tag in (product.get("additives_tags") or []) if tag
+        ],
+        "labels_tags": [str(tag) for tag in (product.get("labels_tags") or []) if tag],
+        "categories_tags": [
+            str(tag) for tag in (product.get("categories_tags") or []) if tag
         ],
         "nova_group": nova,
         "nutriscore_grade": nutriscore,

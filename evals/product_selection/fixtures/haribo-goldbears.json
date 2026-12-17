@@ -1,0 +1,288 @@
+{
+ "query": "Haribo Goldbears",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "3103220009802",
+   "name": "Goldbears 300g",
+   "names": [
+    "Goldbears 300g"
+   ],
+   "brands": "Haribo",
+   "url": "https://world.openfoodfacts.org/product/3103220009802",
+   "ingredients_text": "glucose syrup, sugar, gelatin pork, acidifier : acid citric, concentrated fruit juice : apple, orange, lemon, strawberry, raspberry, pineapple, flavouring, concentrates of fruits and plants : safflower, spirulina, apple, kiwi, orange, elderberry, lemon, mango, passion fruit, blackcurrant, chokeberry, grape, coating agents : beeswax white and yellow, carnauba wax,",
+   "ingredient_names": [
+    "Glucose syrup",
+    "Sugar",
+    "Gelatin pork",
+    "Acid citric",
+    "Fruit juice",
+    "Orange",
+    "Lemon",
+    "Strawberry",
+    "Raspberry",
+    "Pineapple",
+    "Flavouring",
+    "Fruit",
+    "Plant",
+    "Spirulina",
+    "Apple",
+    "Kiwifruit",
+    "Elderberry",
+    "Mango",
+    "Passionfruit",
+    "Blackcurrant",
+    "Chokeberry",
+    "Grape",
+    "Beeswax white and yellow",
+    "E903",
+    "Safflower"
+   ],
+   "additives_tags": [
+    "en:e903"
+   ],
+   "labels_tags": [
+    "en:green-dot",
+    "en:no-colorings"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bonbons",
+    "en:candies",
+    "en:gummi-candies",
+    "fr:Oursons gélifiés"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0042238302211",
+   "name": "Goldbears",
+   "names": [
+    "Goldbears"
+   ],
+   "brands": "Haribo",
+   "url": "https://world.openfoodfacts.org/product/0042238302211",
+   "ingredients_text": "Glucose syrup (from wheat or corn), sugar, gelatin, dextrose (from wheat or corn), contains less than 2% of: citric acid, artificial and natural flavors, sunflower oil, white beeswax, yellow beeswax, yellow 5, red 40, blue 1",
+   "ingredient_names": [
+    "Glucose syrup",
+    "Sugar",
+    "E428",
+    "Dextrose",
+    "Contains less than 2% of",
+    "Artificial",
+    "Natural flavouring",
+    "Sunflower oil",
+    "E901",
+    "E102",
+    "E129",
+    "E133",
+    "Wheat glucose syrup",
+    "Corn glucose syrup",
+    "Wheat dextrose",
+    "Corn dextrose",
+    "E330"
+   ],
+   "additives_tags": [
+    "en:e102",
+    "en:e129",
+    "en:e133",
+    "en:e330",
+    "en:e428",
+    "en:e901"
+   ],
+   "labels_tags": [
+    "en:made-in-germany"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries",
+    "en:candies",
+    "en:gummi-candies",
+    "en:gummy-bears"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "8691216094178",
+   "name": "Haribo Goldbears",
+   "names": [
+    "Haribo Goldbears"
+   ],
+   "brands": "Haribo",
+   "url": "https://world.openfoodfacts.org/product/8691216094178",
+   "ingredients_text": "CONTAINS COLORS FREE FRUIT AND PLANT EXTRACT",
+   "ingredient_names": [
+    "CONTAINS COLORS FREE FRUIT",
+    "Plant extracts"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries",
+    "en:candies"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "5012035962142",
+   "name": "Haribo goldbears",
+   "names": [
+    "Haribo goldbears"
+   ],
+   "brands": "Haribo",
+   "url": "https://world.openfoodfacts.org/product/5012035962142",
+   "ingredients_text": "Glucose syrup; sugar; gelatine; dextrose; fruit juice from concentrate: apple, strawberry, raspberry, orange, lemon, pineapple; acid: citric acid; fruit and plant concentrates: safflower, spirulina, apple, elderberry, orange, blackcurrant, kiwi, lemon, aronia, mango, passion fruit, grape; flavouring; elderberry extract; glazing agents: beeswax, carnauba wax",
+   "ingredient_names": [
+    "Glucose syrup",
+    "Sugar",
+    "E428",
+    "Dextrose",
+    "Fruit juice from concentrate",
+    "Strawberry",
+    "Raspberry",
+    "Orange",
+    "Lemon",
+    "Pineapple",
+    "E330",
+    "Fruit and plant concentrates",
+    "Spirulina",
+    "Apple",
+    "Elderberry",
+    "Blackcurrant",
+    "Kiwifruit",
+    "Chokeberry",
+    "Mango",
+    "Passionfruit",
+    "Grape",
+    "Flavouring",
+    "Elderberry extract",
+    "E901",
+    "E903",
+    "Safflower"
+   ],
+   "additives_tags": [
+    "en:e330",
+    "en:e428",
+    "en:e901",
+    "en:e903"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries",
+    "en:candies",
+    "en:gummi-candies",
+    "en:gummy-bears"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0042238302815",
+   "name": "Goldbears",
+   "names": [
+    "Goldbears"
+   ],
+   "brands": "Haribo",
+   "url": "https://world.openfoodfacts.org/product/0042238302815",
+   "ingredients_text": "Glucose syrup (from wheat or corn), sugar, gelatin, dextrose (from wheat or corn), citric acid, corn starch, artificial and natural flavors, palm kernel oil, carnauba wax, white beeswax, yellow beeswax, yellow 5, red 40, blue 1.",
+   "ingredient_names": [
+    "Glucose syrup",
+    "Sugar",
+    "E428",
+    "Dextrose",
+    "E330",
+    "Corn starch",
+    "Artificial",
+    "Natural flavouring",
+    "Palm kernel oil",
+    "E903",
+    "E901",
+    "E102",
+    "E129",
+    "E133",
+    "Wheat glucose syrup",
+    "Corn glucose syrup",
+    "Wheat dextrose",
+    "Corn dextrose"
+   ],
+   "additives_tags": [
+    "en:e102",
+    "en:e129",
+    "en:e133",
+    "en:e330",
+    "en:e428",
+    "en:e901",
+    "en:e903"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries",
+    "en:candies",
+    "en:gummi-candies",
+    "en:gummy-bears"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0042238726253",
+   "name": "Haribo Wild Berry Goldbears",
+   "names": [
+    "Haribo Wild Berry Goldbears"
+   ],
+   "brands": "Haribo",
+   "url": "https://world.openfoodfacts.org/product/0042238726253",
+   "ingredients_text": "Glucose syrup (from wheat or corn), sugar, gelatin, dextrose (from wheat or corn), contains less than 2% of: citric acid, artificial and natural flavors, sunflower oil, white beeswax, yellow beeswax, yellow 5, red 40, blue 1, may contain: wheat, traces of milk",
+   "ingredient_names": [
+    "Glucose syrup",
+    "Sugar",
+    "E428",
+    "Dextrose",
+    "Contains less than 2% of",
+    "Artificial",
+    "Natural flavouring",
+    "Sunflower oil",
+    "E901",
+    "E102",
+    "E129",
+    "E133",
+    "Wheat glucose syrup",
+    "Corn glucose syrup",
+    "Wheat dextrose",
+    "Corn dextrose",
+    "E330"
+   ],
+   "additives_tags": [
+    "en:e102",
+    "en:e129",
+    "en:e133",
+    "en:e330",
+    "en:e428",
+    "en:e901"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:confectioneries",
+    "en:candies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  }
+ ]
+}

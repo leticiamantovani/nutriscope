@@ -1,0 +1,46 @@
+{
+ "query": "3017620422003",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "3017620422003",
+   "name": "Nutella",
+   "names": [
+    "Nutella"
+   ],
+   "brands": "Ferrero, Nutella",
+   "url": "https://world.openfoodfacts.org/product/3017620422003",
+   "ingredients_text": "sugar, palm oil, HAZELNUTS (13%), skimmed MILK powder (8.7%), low-fat cocoa (7.4%), emulsifiers: lecithins (SOYA), vanillin.",
+   "ingredient_names": [
+    "Sugar",
+    "Palm oil",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Fat reduced cocoa",
+    "E322",
+    "Vanillin"
+   ],
+   "additives_tags": [
+    "en:e322"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:breakfasts",
+    "en:desserts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "fr:pates-a-tartiner",
+    "en:chocolate-spreads",
+    "en:hazelnut-spreads",
+    "en:cocoa-and-hazelnuts-spreads",
+    "en:confectionary-based-spreads"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

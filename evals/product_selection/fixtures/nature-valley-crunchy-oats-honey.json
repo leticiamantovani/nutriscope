@@ -1,0 +1,355 @@
+{
+ "query": "Nature Valley Crunchy Oats & Honey",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "8410076600837",
+   "name": "Crunchy Oats & Honey",
+   "names": [
+    "Crunchy Oats & Honey"
+   ],
+   "brands": "Nature Valley",
+   "url": "https://world.openfoodfacts.org/product/8410076600837",
+   "ingredients_text": "whole grain rolled oats (60%), sugar, sunflower oil, honey (3%), salt, molasses, emulsifier: sunflower lecithin, raising agent: sodium bicarbonate, may contain  soy wheat peanuts tree nuts",
+   "ingredient_names": [
+    "Oat flakes",
+    "Sugar",
+    "Sunflower oil",
+    "Honey",
+    "Salt",
+    "Molasses",
+    "Sunflower lecithin",
+    "E500ii"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:organic",
+    "en:eu-organic",
+    "en:no-preservatives",
+    "en:made-in-france",
+    "en:no-colorings",
+    "fr:ab-agriculture-biologique"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:bars",
+    "en:cereal-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "8410076600790",
+   "name": "Nature Valley Crunchy Oats & Honey",
+   "names": [
+    "Nature Valley Crunchy Oats & Honey"
+   ],
+   "brands": "Nature Valley, General Mills",
+   "url": "https://world.openfoodfacts.org/product/8410076600790",
+   "ingredients_text": "Whole Grain Rolled _Oats_ (60%), Sugar, Vegetable Oils (Sunflower, Rapeseed in varying proportions), Honey (3%), Salt, Molasses, Emulsifier (Lecithins), Raising Agent (Sodium Bicarbonate)",
+   "ingredient_names": [
+    "Oat flakes",
+    "Sugar",
+    "Vegetable oil",
+    "Honey",
+    "Salt",
+    "Molasses",
+    "E322",
+    "E500ii",
+    "Sunflower oil",
+    "Rapeseed oil"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-artificial-flavors",
+    "en:no-colorings",
+    "en:no-preservatives",
+    "en:no-lactose",
+    "en:whole-grain"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:snacks",
+    "en:cereals-and-their-products",
+    "en:sweet-snacks",
+    "en:breakfast-cereals",
+    "en:bars",
+    "en:cereal-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "8410076600486",
+   "name": "Crunchy Oats & Honey",
+   "names": [
+    "Crunchy Oats & Honey",
+    "Nature valley crunchy oats and honey"
+   ],
+   "brands": "Nature Valley",
+   "url": "https://world.openfoodfacts.org/product/8410076600486",
+   "ingredients_text": "Avoine complète (60%), sucre, huiles végétales (colza, tournesol), miel (2,9%), sel, mélasses de sucre, émulsifiants (lécithines : colza, tournesol), poudre à lever (carbonate acide de sodium).",
+   "ingredient_names": [
+    "Wholemeal oat",
+    "Sugar",
+    "Vegetable oil",
+    "Honey",
+    "Salt",
+    "Molasses",
+    "E322",
+    "Sunflower",
+    "E500ii",
+    "Colza oil",
+    "Sunflower oil",
+    "Rapeseed lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:frozen-foods",
+    "en:sweet-snacks",
+    "en:bars",
+    "en:cereal-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0016000502666",
+   "name": "NATURE VALLEY CRUNCHY OATS & HONEY",
+   "names": [
+    "NATURE VALLEY CRUNCHY OATS & HONEY"
+   ],
+   "brands": "Nature Valley",
+   "url": "https://world.openfoodfacts.org/product/0016000502666",
+   "ingredients_text": "Whole grain rolled _oats_ (59%), sugar, sunflower oil, honey (2%), salt, molasses, emulsifier: sunflower lecithin; raising agent: sodium bicarbonate.",
+   "ingredient_names": [
+    "Oat flakes",
+    "Sugar",
+    "Sunflower oil",
+    "Honey",
+    "Salt",
+    "Molasses",
+    "Sunflower lecithin",
+    "E500ii"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:kosher",
+    "en:green-dot",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:bars",
+    "en:cereal-bars",
+    "en:Oat bar",
+    "en:Whole Grain Oat Biscuit"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0016000487598",
+   "name": "Crunchy Granola Bars Oats 'n Honey",
+   "names": [
+    "Crunchy Granola Bars Oats 'n Honey"
+   ],
+   "brands": "Nature Valley",
+   "url": "https://world.openfoodfacts.org/product/0016000487598",
+   "ingredients_text": "Whole Grain Oats, Sugar, Canola and/or Sunflower Oil, Rice Flour, Honey, Salt, Brown Sugar Syrup, Baking Soda, Soy Lecithin, Natural Flavor.",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "Canola",
+    "Sunflower oil",
+    "Rice flour",
+    "Honey",
+    "Salt",
+    "Brown sugar syrup",
+    "E500ii",
+    "Soya lecithin",
+    "Natural flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:no-artificial-flavors"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:bars",
+    "en:cereal-bars",
+    "en:Musli"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0016000432680",
+   "name": "Granola Crunchy Oats & Honey",
+   "names": [
+    "Granola Crunchy Oats & Honey"
+   ],
+   "brands": "Nature Valley",
+   "url": "https://world.openfoodfacts.org/product/0016000432680",
+   "ingredients_text": "Whole Grain Oats, Sugar, Canola and/or Sunflower Oil, Rice Flour, Honey, Brown Sugar Syrup, Salt, Baking Soda, Soy Lecithin, Natural Flavor. CONTAINS SOY INGREDIENTS Ingredientes: Avena Integral, Azúcar, Aceite de Canola ylo Girasol, Harina de Arroz, Miel, Jarabe de Azúcar Morena, Bicarbonato de Sodio, Lecitina de Saborizante Natural INGREDIENTES DE SOYA Contains Bioengineered Food Ingredients 03081144 14 16000-43261",
+   "ingredient_names": [
+    "Oat",
+    "Sugar",
+    "Canola",
+    "Sunflower oil",
+    "Rice flour",
+    "Honey",
+    "Brown sugar syrup",
+    "Salt",
+    "E500ii",
+    "Soya lecithin",
+    "Natural flavouring",
+    "INGREDIENTS Ingredientes",
+    "Azúcar",
+    "Aceite de Canola ylo Girasol",
+    "Harina de Arroz",
+    "Miel",
+    "Jarabe de Azúcar Morena",
+    "Bicarbonato de Sodio",
+    "Lecitina de Saborizante Natural INGREDIENTES DE SOYA Contains Bioengineered Food Ingredients 03081144 14 16000 43261",
+    "Avena Integral"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:no-artificial-flavors"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "8410076801104",
+   "name": "Crunchy Granola Oats & Honey",
+   "names": [
+    "Crunchy Granola Oats & Honey"
+   ],
+   "brands": "Nature Valley",
+   "url": "https://world.openfoodfacts.org/product/8410076801104",
+   "ingredients_text": "Whole grain rolled oats (60%), sugar, vegetable oils, honey (3%), salt, molasses, emulsifier (lecithins), raising agent (sodium bicarbonate).",
+   "ingredient_names": [
+    "Oat flakes",
+    "Sugar",
+    "Vegetable oil",
+    "Honey",
+    "Salt",
+    "Molasses",
+    "E322",
+    "E500ii"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:made-in-spain"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:bars",
+    "en:cereal-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "8410076601636",
+   "name": "Crunchy Oats & Honey",
+   "names": [
+    "Crunchy Oats & Honey"
+   ],
+   "brands": "Nature Valley",
+   "url": "https://world.openfoodfacts.org/product/8410076601636",
+   "ingredients_text": "Whole grain rolled oats (60%), sugar, sunflower oil, honey (3%), salt, molasses, emulsifier (sunflower lecithin), raising agent (sodium bicarbonate).",
+   "ingredient_names": [
+    "Oat flakes",
+    "Sugar",
+    "Sunflower oil",
+    "Honey",
+    "Salt",
+    "Molasses",
+    "Emulsifier",
+    "Raising agent",
+    "Sunflower lecithin",
+    "E500ii"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-preservatives",
+    "en:Source of Dietary Fibre"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:bars",
+    "en:cereal-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  }
+ ]
+}

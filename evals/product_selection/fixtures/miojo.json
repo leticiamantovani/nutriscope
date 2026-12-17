@@ -1,0 +1,64 @@
+{
+ "query": "Miojo",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7891079011805",
+   "name": "Miojo",
+   "names": [
+    "Miojo"
+   ],
+   "brands": "",
+   "url": "https://world.openfoodfacts.org/product/7891079011805",
+   "ingredients_text": "100 g 74 g %VD NORMAÇÃO NUTRICIONAL Valor energético (kcal) 33 333 17 Carboidratos (g) ५,४ 41 14 Gorduras totais (g) Gord saturadas (g) 3.4 15 23 1,5 6,4 32 ção: 74 g pacote) Açúcares totais (g) 0,2 0,9 Aç adicionados (g) 0,1 0,3 1 Gorduras trans (g) Fibras alimentares (g) 0 0 0 0,7 2,8 11 Proteínas (g) 2 8,4 17 Sódio (mg) 317 1343 67 *Percentual de valores diários fornecidos pela porção. **No alimento pronto para o consumo. entes do macarrão: farinha de trigo enriquecida com ferro e ácido fólico, gordura vegetal, sal, reguladores de acidez carbonato de potássio e carbonato de sódio, estabilizantes trifosfato pentassódica, difosfato etraródico e ato de sódio e corante beta-caroteno sintético. Ingredientes do tempero em pó: tempero sabor galinha caipira*, realçadores de sabor glutamato monossódico, inosinato dissódico e guanilate dissódico, un atiza tes,aricectante elite durante ácido cítrico, orantes caramelo IV e extrato de unucum. *(ALIMENTO TRATADO POR PROCESSO DE IRRADIAÇÃO). ALÉRGICOS: CONTÉM DERIVADOS DE TRIGO, CE DA E SOUNDE CENTEIO, AVEIA, CRUSTACEOS (CAMARÃO E CARANGUEJO), OVOS, PEIXES, LEITE, GERGELIM E LÁTEX NATURAL CONTENGUTEN.",
+   "ingredient_names": [
+    "%VD NORMAÇÃO NUTRICIONAL Valor energético",
+    "33 333 17 Carboidratos",
+    "५‚४ 41 14 Gorduras totais",
+    "Gord saturadas",
+    "3.4 15 23 1‚5 6‚4 32 ção",
+    "Farinha de trigo enriquecida com ferro",
+    "Folic acid",
+    "Vegetable fat",
+    "Salt",
+    "Acidity regulator",
+    "Estabilizantes trifosfato pentassódica",
+    "Difosfato etraródico e ato de sódio e corante beta-caroteno sintético",
+    "Ingredientes do tempero em pó",
+    "Realçadores de sabor glutamato monossódico",
+    "E631",
+    "Guanilate dissódico",
+    "Un atiza tes",
+    "Aricectante elite durante ácido cítrico",
+    "Orantes caramelo IV e extrato de unucum",
+    "ALÉRGICOS",
+    "CE DA E SOUNDE CENTEIO",
+    "Oat",
+    "Crustacean",
+    "Egg",
+    "Fish",
+    "Milk",
+    "GERGELIM E LÁTEX NATURAL CONTENGUTEN"
+   ],
+   "additives_tags": [
+    "en:e500",
+    "en:e500i",
+    "en:e501",
+    "en:e501i"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:pastas-and-dumplings",
+    "en:dried-products",
+    "en:pastas",
+    "en:dried-products-to-be-rehydrated",
+    "en:noodles",
+    "en:instant-noodles"
+   ],
+   "nova_group": null,
+   "nutriscore_grade": "unknown"
+  }
+ ]
+}

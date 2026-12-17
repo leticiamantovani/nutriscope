@@ -1,0 +1,44 @@
+{
+ "query": "5449000000996",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "5449000000996",
+   "name": "Coca-Cola Original",
+   "names": [
+    "Coca-Cola Original"
+   ],
+   "brands": "COCA-COLA SERVICES SA/NV",
+   "url": "https://world.openfoodfacts.org/product/5449000000996",
+   "ingredients_text": "Agua carbonatada, azúcar, colorante (E-150d), acidulante (ácido fosfórico), aromas naturales (contiene cafeína).",
+   "ingredient_names": [
+    "Agua carbonatada",
+    "Azúcar",
+    "Colorante",
+    "Acidulante",
+    "Aromas naturales"
+   ],
+   "additives_tags": [
+    "en:e150d"
+   ],
+   "labels_tags": [
+    "fr:triman",
+    "en:Hecho en la UE"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:sodas",
+    "en:colas",
+    "en:caffeinated-colas",
+    "pt:bebidas cafeína"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

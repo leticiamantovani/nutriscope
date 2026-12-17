@@ -1,0 +1,432 @@
+{
+ "query": "Kinder Bueno",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "80052760",
+   "name": "Kinder bueno",
+   "names": [
+    "Kinder bueno"
+   ],
+   "brands": "Kinder",
+   "url": "https://world.openfoodfacts.org/product/80052760",
+   "ingredients_text": "Chocolat au LAIT_31,5%, sucre, huile de palme, farine de blé, noisettes 10,8%, lait écrémé en poudre 8,5%, lait en poudre 5,5%, chocolat noir 1,5%, cacao maigre, lécithines, carbonate acide de sodium, sel, vanilline.",
+   "ingredient_names": [
+    "Milk chocolate",
+    "Sugar",
+    "Palm oil",
+    "Wheat flour",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Milk powder",
+    "Dark chocolate",
+    "Fat reduced cocoa",
+    "E322",
+    "E500ii",
+    "Salt",
+    "Vanillin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:green-dot",
+    "en:made-in-italy"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "80761761",
+   "name": "Kinder Bueno White 39g",
+   "names": [
+    "Kinder Bueno White 39g"
+   ],
+   "brands": "Kinder Bueno",
+   "url": "https://world.openfoodfacts.org/product/80761761",
+   "ingredients_text": "white chocolate (cocoa butter, sugar, skimmed milk powder, concentrated butter, emulsifier: lecithins (soy), vanillin), sugar, palm oil, wheat flour, skimmed milk powder, whole milk powder, hazelnuts, whey powder, starch, fat reduced cocoa, sunflower oil, milk proteins, emulsifier: lecithins (soy), raising agents (ammonium hydrogen carbonate, sodium hydrogen carbonate), flavourings, salt",
+   "ingredient_names": [
+    "White chocolate",
+    "Sugar",
+    "Palm oil",
+    "Wheat flour",
+    "Skimmed milk powder",
+    "Whole milk powder",
+    "Hazelnut",
+    "Whey powder",
+    "Starch",
+    "Fat reduced cocoa",
+    "Sunflower oil",
+    "Milk proteins",
+    "E322",
+    "E503ii",
+    "E500ii",
+    "Flavouring",
+    "Salt",
+    "Cocoa butter",
+    "Butterfat",
+    "Vanillin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e500",
+    "en:e500ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:green-dot",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500037560",
+   "name": "bueno",
+   "names": [
+    "bueno"
+   ],
+   "brands": "Kinder",
+   "url": "https://world.openfoodfacts.org/product/8000500037560",
+   "ingredients_text": "milk chocolate 31,5 % (sugar, cocoa butter, cocoa mass, skimmed milk powder, concentrated butter, emulsifiers: lecithins [soya], vanillin), sugar, palm oil, wheat flour, ground hazelnuts 10,8%, skimmed milk powder, milk powder, dark chocolate (sugar, cocoa mass, cocoa butter, emulsifiers: lecithins [soya], vanillin), lean cocoa, emulsifiers: lecithins [soya], raising agents (sodium acid carbonate, ammonium acid carbonate), salt, vanillin,",
+   "ingredient_names": [
+    "Milk chocolate",
+    "Sugar",
+    "Palm oil",
+    "Wheat flour",
+    "Ground hazelnuts",
+    "Skimmed milk powder",
+    "Milk powder",
+    "Dark chocolate",
+    "Fat reduced cocoa",
+    "E322",
+    "E500ii",
+    "E503ii",
+    "Salt",
+    "Vanillin",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Butterfat"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e500",
+    "en:e500ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:Point Vert",
+    "en:Pur beurre de cacao",
+    "en:Végétarien"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars",
+    "en:candy-chocolate-bars-filled-with-biscuit",
+    "en:chocolate-nuts-cookie-bars",
+    "fr:Snc"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500290392",
+   "name": "Barre Chocolatée Kinder Bueno Chocolat au Lait",
+   "names": [
+    "Barre Chocolatée Kinder Bueno Chocolat au Lait"
+   ],
+   "brands": "Ferrero, Kinder, Mixte",
+   "url": "https://world.openfoodfacts.org/product/8000500290392",
+   "ingredients_text": "Chocolat au LAIT 31,5% (sucre, beurre de cacao, pâte de cacao, LAIT écrémé en poudre, BEURRE concentré, émulsifiants : lecithines [SOJA]; vanilline), sucre, huile de palme, farine de FROMENT, NOISETTES broyées 10,8%, LAIT écrémé en poudre 8,5%, LAIT en poudre 5,5%, chocolat noir (sucre, pâte de cacao, beurre de cacao, émulsifiants: lécithines [SOJA]; vanilline), cacao maigre, émulsifiants: lécithines [SOJA]; poudres à lever: carbonate acide de sodium; sel, vanilline.",
+   "ingredient_names": [
+    "Milk chocolate",
+    "Sugar",
+    "Palm oil",
+    "Wheat flour",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Milk powder",
+    "Dark chocolate",
+    "Fat reduced cocoa",
+    "E322",
+    "E500ii",
+    "Salt",
+    "Vanillin",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Butterfat",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:green-dot",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars",
+    "en:candy-chocolate-bars-filled-with-biscuit",
+    "en:chocolate-nuts-cookie-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500180709",
+   "name": "Kinder bueno mini",
+   "names": [
+    "Kinder bueno mini"
+   ],
+   "brands": "Kinder",
+   "url": "https://world.openfoodfacts.org/product/8000500180709",
+   "ingredients_text": "*/ zawiera minimum 18 sztuk, sisaldab minimaalselt 18 tükki, lepakojuma at least 18 pcs, pakuotėje ne mažiau kaip 18 vnt, masa netto: 108 ge un 8 000500180709 pieno komp 99:61 20,09,2023 l048t06 - bl 41 ay/ vesiole pahar vesa",
+   "ingredient_names": [
+    "Milk chocolate",
+    "Sugar",
+    "Palm oil",
+    "Wheat flour",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Milk powder",
+    "Dark chocolate",
+    "Fat reduced cocoa",
+    "E322",
+    "E500ii",
+    "Salt",
+    "Vanillin",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Butterfat",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:green-dot",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:bonbons",
+    "en:candy-chocolate-bars",
+    "en:chocolate-confectioneries-filled-with-wafer",
+    "en:chocolate-nuts-cookie-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500015803",
+   "name": "Barre Chocolatée Kinder Bueno Chocolat au Lait",
+   "names": [
+    "Barre Chocolatée Kinder Bueno Chocolat au Lait"
+   ],
+   "brands": "Ferrero, Kinder",
+   "url": "https://world.openfoodfacts.org/product/8000500015803",
+   "ingredients_text": "milk chocolate 31,5 % (sugar, cocoa butter, cocoa paste, skimmed milk powder, concentrated butter, emulsifiers: lecithins [soy], vanillin), sugar, palm oil, wheat flour, ground hazelnuts 10.8 per cent, skimmed milk powder, milk powder, dark chocolate (sugar, cocoa paste, cocoa butter, emulsifiers: lecithins [soy], vanillin), lean cocoa, emulsifiers: lecithins [soy], powders to raising (carbonate acid sodium, hydrogen carbonate ammonium), salt, vanillin,",
+   "ingredient_names": [
+    "Milk chocolate",
+    "Sugar",
+    "Palm oil",
+    "Wheat flour",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Milk powder",
+    "Dark chocolate",
+    "Fat reduced cocoa",
+    "E322",
+    "E500ii",
+    "E503ii",
+    "Salt",
+    "Vanillin",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Butterfat",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars",
+    "en:chocolate-nuts-cookie-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500025857",
+   "name": "Kinder Bueno (x3)",
+   "names": [
+    "Kinder Bueno (x3)",
+    "Barre Chocolatée Kinder Bueno Chocolat au Lait"
+   ],
+   "brands": "Kinder",
+   "url": "https://world.openfoodfacts.org/product/8000500025857",
+   "ingredients_text": "milk chocolate 31,5 % (sugar, cocoa butter, cocoa paste, skimmed milk powder, concentrated butter, emulsifiers: lecithins [soya], vanillin), sugar, palm oil, wheat flour, crushed hazelnuts 10,8%, skimmed milk powder, milk powder, dark chocolate (sugar, cocoa paste, cocoa butter, emulsifiers: lecithins [soy], vanillin), lean cocoa, emulsifiers: lecithins [soya],  baking powders (sodium acid carbonate, ammonium acid carbonate), salt, vanillin,",
+   "ingredient_names": [
+    "Milk chocolate",
+    "Sugar",
+    "Palm oil",
+    "Wheat flour",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Milk powder",
+    "Dark chocolate",
+    "Fat reduced cocoa",
+    "E322",
+    "E500ii",
+    "E503ii",
+    "Salt",
+    "Vanillin",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Butterfat",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:candy-chocolate-bars",
+    "en:candy-chocolate-bars-filled-with-biscuit",
+    "en:chocolate-nuts-cookie-bars"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500384664",
+   "name": "Kinder bueno ice cream cone",
+   "names": [
+    "Kinder bueno ice cream cone",
+    "Bueno Cornet de glace Classic"
+   ],
+   "brands": "Kinder, Ferrero Technical Services Srl",
+   "url": "https://world.openfoodfacts.org/product/8000500384664",
+   "ingredients_text": "LAIT écrémé reconstitué, sucre, farine de FROMENT, huile de coco, LAIT écrémé en poudre, NOISETTES (6,5%), hulle de tournesol, LAIT en poudre, sirop de glucose, cacao maigre en poudre (1,7%), émulsifiants (lécithines [SOJA), mono-et diglycérides d'acides gras), stabilisants (farine de graines de caroube, gomme guar, carraghénanes), arômes, sel, amidon de BLE, protéines de LAIT, poudre à lever (carbonate acide d'ammonium). Peut contenir OEUFS, AMANDES, NOIX, NOIX DE PECAN, PISTACHES, NOIX DE MACADAMIA, MOUTARDE.",
+   "ingredient_names": [
+    "Skimmed milk",
+    "Sugar",
+    "Wheat flour",
+    "Coconut oil",
+    "Skimmed milk powder",
+    "Hazelnut",
+    "Hulle de tournesol",
+    "Milk powder",
+    "Glucose syrup",
+    "Fat reduced cocoa powder",
+    "E322",
+    "E471",
+    "Carob seed flour",
+    "E412",
+    "E407",
+    "Flavouring",
+    "Salt",
+    "Wheat starch",
+    "Milk proteins",
+    "E503ii",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e407",
+    "en:e412",
+    "en:e471",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:desserts",
+    "en:frozen-foods",
+    "en:frozen-desserts",
+    "en:ice-creams-and-sorbets",
+    "en:ice-creams",
+    "en:frozen-cones",
+    "en:ice-cream-cones"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

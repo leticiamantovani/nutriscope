@@ -9,6 +9,7 @@ async def execute_product_analysis(query: str) -> AsyncIterator[dict]:
     state = RAGState(
         question=query,
         search_query="",
+        extraction=None,
         answer="",
         product=None,
         ingredients=[],

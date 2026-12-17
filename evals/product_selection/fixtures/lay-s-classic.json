@@ -1,0 +1,353 @@
+{
+ "query": "Lay's Classic",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "8901491101837",
+   "name": "Lays Classics Salted 20rs",
+   "names": [
+    "Lays Classics Salted 20rs"
+   ],
+   "brands": "Lay's",
+   "url": "https://world.openfoodfacts.org/product/8901491101837",
+   "ingredients_text": "Potato, Edible Vegetable Oil\n\n(Palmolein Oil), &quot;Seasoning (Maltodextrin, lodised Salt, &quot;Spices & Condiments, Sugar, Flavour (Natural and Nature Identical Flavouring Substances), Anticaking Agent (551), Flavour Enhancers (627, 631), Edible Vegetable Oil (Palm)).\n\n&quot;As flavouring agent. &quot;Contains Onion & Garlic",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "Coating",
+    "Maltodextrin",
+    "Iodised salt",
+    "Spice",
+    "Condiment",
+    "Sugar",
+    "Flavouring",
+    "Anti caking agent",
+    "Flavour enhancer",
+    "\"As flavouring agent",
+    "Onion",
+    "Garlic",
+    "Palm olein",
+    "Palm oil",
+    "Natural flavouring",
+    "Nature identical flavouring"
+   ],
+   "additives_tags": [
+    "en:e551",
+    "en:e627",
+    "en:e631"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:potato-crisps"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0028400090858",
+   "name": "Classic Potato Chips",
+   "names": [
+    "Classic Potato Chips"
+   ],
+   "brands": "Lay's",
+   "url": "https://world.openfoodfacts.org/product/0028400090858",
+   "ingredients_text": "Potatoes, vegetable oil, canola, corn, soybean, and/or sunflower oil), and salt",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "Canola",
+    "Corn",
+    "Soya bean",
+    "Sunflower oil",
+    "Salt"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:kosher",
+    "en:no-artificial-flavors",
+    "en:no-preservatives",
+    "en:certified-gluten-free",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:cheeses",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:potato-crisps"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0028400199148",
+   "name": "Classic",
+   "names": [
+    "Classic"
+   ],
+   "brands": "Lay's",
+   "url": "https://world.openfoodfacts.org/product/0028400199148",
+   "ingredients_text": "POTATOES, VEGETABLE OIL (CANOLA, CORN, SOYBEAN AND/OR SUNFLOWER OIL), AND SALT",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "Salt",
+    "Canola",
+    "Corn",
+    "Soya bean",
+    "Sunflower oil"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-artificial-flavors",
+    "en:no-preservatives"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:potato-crisps"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0028400091565",
+   "name": "Classic Potato Chips",
+   "names": [
+    "Classic Potato Chips"
+   ],
+   "brands": "Lay's Classic Real Potato Chips",
+   "url": "https://world.openfoodfacts.org/product/0028400091565",
+   "ingredients_text": "Caries per gram: Fa 9 . Carbohydrate 4 Protein 4 gradients: Potatoes, Vegetable Oil (Sunflower, Corn nd/or Canola Oil), and Salt.",
+   "ingredient_names": [
+    "Caries per gram",
+    "Potato",
+    "Vegetable oil",
+    "Salt",
+    "Fa 9",
+    "Carbohydrate 4 Protein 4 gradients",
+    "Sunflower oil",
+    "Corn nd",
+    "Canola oil"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:potato-crisps"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "0028400310413",
+   "name": "Classic",
+   "names": [
+    "Classic"
+   ],
+   "brands": "Lay's",
+   "url": "https://world.openfoodfacts.org/product/0028400310413",
+   "ingredients_text": "potatoes, vegetable oil (canola oil, corn oil, soybean oil, sunflower oil), salt.",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "Salt",
+    "Canola oil",
+    "Corn oil",
+    "Soya oil",
+    "Sunflower oil"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-artificial-flavors",
+    "en:no-flavour-enhancer",
+    "en:no-preservatives",
+    "en:certified-gluten-free",
+    "en:no-msg"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:potato-crisps"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "0060410047019",
+   "name": "Classic",
+   "names": [
+    "Classic"
+   ],
+   "brands": "Lay's",
+   "url": "https://world.openfoodfacts.org/product/0060410047019",
+   "ingredients_text": "SPECIALLY SELECTED POTATOES, VEGETABLE OIL, SALT. GLUTEN-FREE. INGRÉDIENTS : POMMES DE TERRE SPÉCIALEMENT SÉLECTIONNÉES, HUILE VÉGÉTALE, SEL. SANS GLUTEN.",
+   "ingredient_names": [
+    "Specially selected potatoes",
+    "Vegetable oil",
+    "Salt",
+    "Ingredients",
+    "Huile vegetale",
+    "Sel",
+    "Sans gluten",
+    "Pommes de terre specialement selectionnees"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:kosher",
+    "en:cor-kosher",
+    "en:60410047019"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:potato-crisps",
+    "en:Aliments-d-origine-vegetale",
+    "en:Aliments-et-boissons-a-base-de-vegetaux",
+    "en:Amuse-gueules",
+    "en:Cereales-et-pommes-de-terre",
+    "en:Chips",
+    "en:Chips-de-pommes-de-terre",
+    "en:Chips-et-frites",
+    "en:Snacks-sales"
+   ],
+   "nova_group": null,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0028400019927",
+   "name": "Classic",
+   "names": [
+    "Classic"
+   ],
+   "brands": "Lay's",
+   "url": "https://world.openfoodfacts.org/product/0028400019927",
+   "ingredients_text": "potatoes, vegetable oil (sunflower, corn and/or canola oil, and salt.",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "Sunflower",
+    "Corn",
+    "Canola oil",
+    "Salt"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:potato-crisps"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "0028400200592",
+   "name": "Classic Lightly Salted Potato Chips",
+   "names": [
+    "Classic Lightly Salted Potato Chips"
+   ],
+   "brands": "Lay's",
+   "url": "https://world.openfoodfacts.org/product/0028400200592",
+   "ingredients_text": "potatoes, vegetable oil (canola, corn, soybean,and/or sunflower oil),and salt",
+   "ingredient_names": [
+    "Potato",
+    "Vegetable oil",
+    "Salt",
+    "Canola",
+    "Corn",
+    "Soya bean",
+    "Sunflower oil"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:low-or-no-salt",
+    "en:low-salt",
+    "en:no-gluten",
+    "en:no-artificial-flavors",
+    "en:no-preservatives"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:snacks",
+    "en:cereals-and-potatoes",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:potatoes-and-their-products",
+    "en:crisps",
+    "en:salty-snacks-made-from-potato",
+    "en:potato-crisps",
+    "en:potato-crisps-in-sunflower-oil"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  }
+ ]
+}

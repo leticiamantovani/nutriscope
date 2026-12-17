@@ -1,0 +1,148 @@
+{
+ "query": "Activia Strawberry",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "0036632035769",
+   "name": "Activia",
+   "names": [
+    "Activia"
+   ],
+   "brands": "Danone",
+   "url": "https://world.openfoodfacts.org/product/0036632035769",
+   "ingredients_text": "cultured grade a reduced fat milk, cane sugar, water, peaches, modified food starch, contains less than 1% of milk protein concentrate, kosher gelatin, natural flavors, agar agar, carrageenan, annatto extract and black carrot juice (for color), malic acid, sodium citrate, xanthan gum, vitamin d3.",
+   "ingredient_names": [
+    "Cultured grade a reduced fat milk",
+    "Cane sugar",
+    "Water",
+    "Peach",
+    "Modified starch",
+    "Milk protein concentrate",
+    "E428",
+    "Natural flavouring",
+    "E406",
+    "E407",
+    "E160b",
+    "Black carrot juice",
+    "E296",
+    "Sodium citrate",
+    "E415",
+    "Cholecalciferol"
+   ],
+   "additives_tags": [
+    "en:e296",
+    "en:e331",
+    "en:e406",
+    "en:e407",
+    "en:e415",
+    "en:e428"
+   ],
+   "labels_tags": [
+    "en:no-gmos",
+    "en:non-gmo-project"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:fermented-milk-products",
+    "en:desserts",
+    "en:dairy-desserts",
+    "en:fermented-dairy-desserts",
+    "en:yogurts"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "b"
+  },
+  {
+   "code": "0036632034748",
+   "name": "Activia Base Strawberry",
+   "names": [
+    "Activia Base Strawberry"
+   ],
+   "brands": "Activia",
+   "url": "https://world.openfoodfacts.org/product/0036632034748",
+   "ingredients_text": "cultured reduced fat milk, cane sugar, strawberries, water, modified food starch, natural flavors, fruit ,  vegetable juice (for color), milk protein concentrate, pectin, locust bean, agar, agar, lactic acid, calcium lactate, vitamin D3, live cultures: S. thermophilus, L. bulgaricus, L. acidophilus, live and active probiotic B. lactis DN-173 010/CNCM I-2494",
+   "ingredient_names": [
+    "Semi skimmed milk",
+    "Cane sugar",
+    "Strawberry",
+    "Water",
+    "Modified starch",
+    "Natural flavouring",
+    "Fruit",
+    "Vegetable juice",
+    "Milk protein concentrate",
+    "E440a",
+    "Locust bean",
+    "E406",
+    "E270",
+    "E327",
+    "Cholecalciferol",
+    "Microbial culture",
+    "Lactobacillus bulgaricus",
+    "Lactobacillus acidophilus",
+    "Live and active probiotic bifidobacterium lactis dn 173 010",
+    "Cncm i 2494"
+   ],
+   "additives_tags": [
+    "en:e270",
+    "en:e327",
+    "en:e406",
+    "en:e440"
+   ],
+   "labels_tags": [
+    "en:no-gmos",
+    "en:non-gmo-project"
+   ],
+   "categories_tags": [],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "0056800511352",
+   "name": "Activia Expert Strawberry",
+   "names": [
+    "Activia Expert Strawberry"
+   ],
+   "brands": "Activia",
+   "url": "https://world.openfoodfacts.org/product/0056800511352",
+   "ingredients_text": "Skim milk, Ultrafiltered skim milk and/or Milk protein concentrate, Cream, Water, Chicory root inulin, Cane sugar, Skim milk powder, Strawberry puree, Whey protein concentrate, Modified corn starch, Active probiotic and bacterial cultures, Lactase, Black carrot juice (for colour), Natural flavour, Sodium citrate, Malic acid",
+   "ingredient_names": [
+    "Skimmed milk",
+    "Ultrafiltered skim milk",
+    "Milk protein concentrate",
+    "Cream",
+    "Water",
+    "Chicory root inulin",
+    "Cane sugar",
+    "Skimmed milk powder",
+    "Strawberry puree",
+    "Whey protein",
+    "Modified corn starch",
+    "Active probiotic",
+    "Microbial culture",
+    "Lactase",
+    "Black carrot juice",
+    "Natural flavouring",
+    "Sodium citrate",
+    "E296"
+   ],
+   "additives_tags": [
+    "en:e296",
+    "en:e331"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:dairies",
+    "en:fermented-foods",
+    "en:desserts",
+    "en:fermented-milk-products",
+    "en:dairy-desserts",
+    "en:fermented-dairy-desserts",
+    "en:yogurts"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "b"
+  }
+ ]
+}

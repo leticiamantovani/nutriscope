@@ -1,0 +1,35 @@
+{
+ "query": "Forno de Minas Pão de Queijo",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7896074606735",
+   "name": "Pão De Queijo Congelado Tradicional Forno De Minas Pacote 820g",
+   "names": [
+    "Pão De Queijo Congelado Tradicional Forno De Minas Pacote 820g"
+   ],
+   "brands": "FORNO DE MINAS",
+   "url": "https://world.openfoodfacts.org/product/7896074606735",
+   "ingredients_text": "Polvilho, água, ovo integral pasteurizado, queijo, fécula de mandioca, óleo de soja, leite em pó integral, soro de leite em pó, sal e creme de leite.",
+   "ingredient_names": [
+    "Polvilho",
+    "Water",
+    "Egg",
+    "Cheese",
+    "Fécula de mandioca",
+    "Soya oil",
+    "Milk powder",
+    "Whey powder",
+    "Salt",
+    "Cream"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  }
+ ]
+}

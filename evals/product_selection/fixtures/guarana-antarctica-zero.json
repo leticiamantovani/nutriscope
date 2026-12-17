@@ -1,0 +1,129 @@
+{
+ "query": "Guaraná Antarctica Zero",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7891991000727",
+   "name": "Guaraná Antarctica zero",
+   "names": [
+    "Guaraná Antarctica zero"
+   ],
+   "brands": "Antarctica",
+   "url": "https://world.openfoodfacts.org/product/7891991000727",
+   "ingredients_text": "Água gaseificada, extrato de guaraná, aromatizante, acidulante ácido cítrico, conservador benzoato de sódio, edulcorantes ciclamato de sódio, sacarina sódica, sucralose, INS 950 e 951, edulcorante natural glicosídeos de esteviol (INS 960), estabilizante INS 452i, antioxidante ácido ascórbico.",
+   "ingredient_names": [
+    "Água gaseificada",
+    "Extrato de guaraná",
+    "Flavouring",
+    "Acid",
+    "Preservative",
+    "Sweetener",
+    "E954",
+    "Sucralose",
+    "E950e 951",
+    "Edulcorante natural glicosídeos de esteviol",
+    "Stabiliser",
+    "Antioxidant"
+   ],
+   "additives_tags": [
+    "en:e211",
+    "en:e300",
+    "en:e330",
+    "en:e452",
+    "en:e452i",
+    "en:e952",
+    "en:e954",
+    "en:e955",
+    "en:e960"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:Bebidas",
+    "en:Bebidas gaseosas",
+    "en:Refrescos",
+    "en:Refrescos de guaraná"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "a"
+  },
+  {
+   "code": "7891991016124",
+   "name": "Guaraná Antarctica zero",
+   "names": [
+    "Guaraná Antarctica zero",
+    "Refrigerante Guaraná Zero Açúcar Antarctica Garrafa 200ml"
+   ],
+   "brands": "Guaraná Antarctica",
+   "url": "https://world.openfoodfacts.org/product/7891991016124",
+   "ingredients_text": "Água carbonatada, acidificante: ácido cítrico, aromas naturais, conservante (E211), extrato de guaraná (0,017%), corante (E 150d) e edulcorantes (E951, E950). Contém uma fonte de fenilalanina.",
+   "ingredient_names": [
+    "Água carbonatada",
+    "E330",
+    "Natural flavouring",
+    "E211",
+    "Extrato de guaraná",
+    "E150d",
+    "Edulcorantes"
+   ],
+   "additives_tags": [
+    "en:e150d",
+    "en:e211",
+    "en:e330",
+    "en:e950",
+    "en:e951"
+   ],
+   "labels_tags": [
+    "en:contains-a-source-of-phenylalanine"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:carbonated-drinks",
+    "en:soft-drinks",
+    "en:sodas"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "7891991013512",
+   "name": "Guaraná Antarctica Zero",
+   "names": [
+    "Guaraná Antarctica Zero"
+   ],
+   "brands": "Antarctica",
+   "url": "https://world.openfoodfacts.org/product/7891991013512",
+   "ingredients_text": "Agua carbonatada, extracto de guaraná natural, ácido cítrico, edulcorantes (aspartamo (34,8 mg/100 ml), ciclamato de sodio, sacarina sódica, acesulfame de potasio), benzoato de sodio, aromatizante: guaraná, colorante: caramelo IV.",
+   "ingredient_names": [
+    "Carbonated water",
+    "Extracto de guaraná natural",
+    "E330",
+    "E951",
+    "E952",
+    "E954",
+    "E950",
+    "E211",
+    "Flavouring",
+    "Caramelo IV"
+   ],
+   "additives_tags": [
+    "en:e150",
+    "en:e211",
+    "en:e330",
+    "en:e950",
+    "en:e951",
+    "en:e952",
+    "en:e954"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:Bebidas",
+    "en:Bebidas de guaraná",
+    "en:Bebidas gaseosas"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "a"
+  }
+ ]
+}

@@ -9,12 +9,45 @@ Always think in English. Return only the structured fields.
 User text: {question}
 
 Rules:
-- product_name is the commercial product or generic packaged food (Nutella, Oreo, instant noodles, cola soda).
+- product_name is the commercial product or generic packaged food (Nutella, Oreo, Coca-Cola Zero, instant noodles).
+- Keep commercial names as written; translate generic words to English (biscoito recheado -> sandwich cookies).
 - If they pasted a barcode, put the digits in product_name.
 - brand is only if they named one (Ferrero, Nestlé). Otherwise null.
+- labels are variant attributes the user asked for, worded like Open Food Facts labels: "no sugar" (not "zero sugar"), "no gluten" (not "gluten free"), "no lactose", "vegan", "organic". Empty if none.
+- category is the generic English food category (cola, hazelnut spread, sandwich cookies), or null if unclear.
 - If the text is already just a product name, copy it.
 - If there is no identifiable product, leave product_name empty.
 - Do not extract individual ingredients (sugar, palm oil) unless that is the product itself.
+""".strip()
+
+
+def build_selection_prompt(
+    question: str,
+    search_query: str,
+    candidates: list[dict],
+) -> str:
+    listed = "\n".join(
+        f"- code {item.get('code')} | {' / '.join(item.get('names') or [str(item.get('name'))])} | "
+        f"brand: {item.get('brands') or 'unknown'} | "
+        f"labels: {', '.join(item.get('labels_tags') or []) or 'none'} | "
+        f"categories: {', '.join((item.get('categories_tags') or [])[-3:]) or 'none'} | "
+        f"ingredients: {', '.join((item.get('ingredient_names') or [])[:8])}"
+        for item in candidates
+    )
+    return f"""
+You pick which Open Food Facts product best matches the packaged food a user asked about.
+Always think in English. Return only the structured fields.
+
+User text: {question}
+Search query: {search_query}
+Candidates:
+{listed}
+
+Rules:
+- Prefer the candidate that is the same product the user named: same brand, variant, flavor and format.
+- If the user named no brand or variant, prefer the classic version over spin-offs (Nutella over Nutella Biscuits).
+- Return null only if no candidate is the kind of food the user asked about.
+- Copy the code exactly as listed.
 """.strip()
 
 

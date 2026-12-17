@@ -1,0 +1,397 @@
+{
+ "query": "Coke Zero",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "5449000214799",
+   "name": "Coke Zero",
+   "names": [
+    "Coke Zero",
+    "Coca-Cola sans sucres"
+   ],
+   "brands": "Coca-Cola",
+   "url": "https://world.openfoodfacts.org/product/5449000214799",
+   "ingredients_text": "carbonated water, colouring (e150d), acidifier (phosphoric acid), sweeteners (aspartame, acesulfame-k), natural flavors, caffeine aroma, acidity regulator (sodium citrates)",
+   "ingredient_names": [
+    "Carbonated water",
+    "E150d",
+    "E338",
+    "E951",
+    "E950",
+    "E960c",
+    "Natural flavouring",
+    "Caffeine flavour",
+    "E331"
+   ],
+   "additives_tags": [
+    "en:e150d",
+    "en:e331",
+    "en:e338",
+    "en:e950",
+    "en:e951",
+    "en:e960c"
+   ],
+   "labels_tags": [
+    "en:kosher",
+    "en:natural-flavors",
+    "en:no-hydrogenated-fats",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:artificially-sweetened-beverages",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:diet-beverages",
+    "en:sodas",
+    "en:colas",
+    "en:diet-sodas",
+    "en:cola-sodas-without-caffeine",
+    "en:diet-cola-soft-drink",
+    "en:sweetened-beverages"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "5449000133328",
+   "name": "Coca-Cola zero sugar",
+   "names": [
+    "Coca-Cola zero sugar"
+   ],
+   "brands": "COCA-COLA SERVICES SA/NV, Coke ZERO",
+   "url": "https://world.openfoodfacts.org/product/5449000133328",
+   "ingredients_text": "carbonated water, e150d dye, acidifiers, phosphoric acid, sodium citrate, sweeteners, aspartame, acesulfame-k, natural flavours (plant extracts), including caffeine, contains a source of phenylalanine,",
+   "ingredient_names": [
+    "Carbonated water",
+    "E150d",
+    "Acid",
+    "E338",
+    "Sodium citrate",
+    "Sweetener",
+    "E951",
+    "E950",
+    "Natural flavouring",
+    "Caffeine",
+    "Vegetable extract"
+   ],
+   "additives_tags": [
+    "en:e150d",
+    "en:e331",
+    "en:e338",
+    "en:e950",
+    "en:e951"
+   ],
+   "labels_tags": [
+    "en:contains-a-source-of-phenylalanine",
+    "en:green-dot",
+    "en:made-in-swiss",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:artificially-sweetened-beverages",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:diet-beverages",
+    "en:sodas",
+    "en:unsweetened-beverages",
+    "en:colas",
+    "en:diet-sodas",
+    "en:caffeinated-colas",
+    "en:diet-cola-soft-drink"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "5000112611762",
+   "name": "Coca-Cola zéro sucres",
+   "names": [
+    "Coca-Cola zéro sucres"
+   ],
+   "brands": "Coca-Cola, Coke ZÉRO®",
+   "url": "https://world.openfoodfacts.org/product/5000112611762",
+   "ingredients_text": "carbonated water, colour (e150d), acidifier (phosphoric acid, sodium citrate), sweeteners (aspartame, acesulfame k), natural flavourings including caffeine,",
+   "ingredient_names": [
+    "Carbonated water",
+    "E150d",
+    "E338",
+    "E951",
+    "E950",
+    "E960c",
+    "Natural flavouring",
+    "Caffeine flavour",
+    "E331",
+    "Acidity regulator"
+   ],
+   "additives_tags": [
+    "en:e150d",
+    "en:e331",
+    "en:e338",
+    "en:e950",
+    "en:e951",
+    "en:e960c"
+   ],
+   "labels_tags": [
+    "en:low-or-no-sugar",
+    "en:contains-a-source-of-phenylalanine",
+    "en:green-dot",
+    "en:no-colorings",
+    "en:no-sugar",
+    "en:with-sweeteners",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:artificially-sweetened-beverages",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:diet-beverages",
+    "en:sodas",
+    "en:colas",
+    "en:diet-sodas",
+    "en:caffeinated-colas",
+    "en:diet-cola-soft-drink",
+    "en:sweetened-beverages"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "90357473",
+   "name": "Coca-Cola Zero Sugar",
+   "names": [
+    "Coca-Cola Zero Sugar",
+    "Cocacola mini zero sugar"
+   ],
+   "brands": "Coke ZERO",
+   "url": "https://world.openfoodfacts.org/product/90357473",
+   "ingredients_text": "sparkling water, e150d dye, e338-e331 acidifiers, sweeteners: aspartame, acesulfame k, plant extracts, caffeine",
+   "ingredient_names": [
+    "Carbonated water",
+    "E150d",
+    "E338",
+    "E951",
+    "E950",
+    "Natural flavouring",
+    "Caffeine flavour",
+    "E331"
+   ],
+   "additives_tags": [
+    "en:e150d",
+    "en:e331",
+    "en:e338",
+    "en:e950",
+    "en:e951"
+   ],
+   "labels_tags": [
+    "en:low-or-no-sugar",
+    "en:no-sugar",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:artificially-sweetened-beverages",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:diet-beverages",
+    "en:sodas",
+    "en:colas",
+    "en:diet-sodas",
+    "en:diet-cola-soft-drink"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "06731906",
+   "name": "Coke Zero",
+   "names": [
+    "Coke Zero"
+   ],
+   "brands": "Coca-Cola",
+   "url": "https://world.openfoodfacts.org/product/06731906",
+   "ingredients_text": "Carbonated water, caramel colour, phosphoric acid, aspartame, Potassium benzoate, natural flavor, potassium citrate, acesulfame-potassium, caffeine",
+   "ingredient_names": [
+    "Carbonated water",
+    "E150a",
+    "E338",
+    "E951",
+    "E212",
+    "Natural flavouring",
+    "E332ii",
+    "E950",
+    "Caffeine"
+   ],
+   "additives_tags": [
+    "en:e150a",
+    "en:e212",
+    "en:e338",
+    "en:e950",
+    "en:e951"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:artificially-sweetened-beverages",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:diet-beverages",
+    "en:sodas",
+    "en:unsweetened-beverages",
+    "en:colas",
+    "en:diet-sodas",
+    "en:caffeinated-colas",
+    "en:diet-cola-soft-drink"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "9300675079655",
+   "name": "Coke Zero Sugar",
+   "names": [
+    "Coke Zero Sugar"
+   ],
+   "brands": "Coca-Cola",
+   "url": "https://world.openfoodfacts.org/product/9300675079655",
+   "ingredients_text": "Carbonated water, colour (150d) food acids (338, 331), sweeteners (951, 950), flavour, caffeine",
+   "ingredient_names": [
+    "Carbonated water",
+    "Colour",
+    "Acid",
+    "Sweetener",
+    "Flavouring",
+    "Caffeine"
+   ],
+   "additives_tags": [
+    "en:e331",
+    "en:e338",
+    "en:e950",
+    "en:e951"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:artificially-sweetened-beverages",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:diet-beverages",
+    "en:sodas",
+    "en:colas",
+    "en:diet-sodas",
+    "en:caffeinated-colas",
+    "en:diet-cola-soft-drink",
+    "en:sweetened-beverages"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0049000050141",
+   "name": "Coca-Cola Zero Sugar Zero Calorie Cola, 67.6 fl oz",
+   "names": [
+    "Coca-Cola Zero Sugar Zero Calorie Cola, 67.6 fl oz"
+   ],
+   "brands": "Coca-Cola, Coca-Cola",
+   "url": "https://world.openfoodfacts.org/product/0049000050141",
+   "ingredients_text": "Carbonated water, caramel color, phosphoric acid, aspartame, potassium benzoate (to protect taste), natural flavors, potassium citrate, acesulfame potassium, caffeine.",
+   "ingredient_names": [
+    "Carbonated water",
+    "E150a",
+    "E338",
+    "E951",
+    "E212",
+    "Natural flavouring",
+    "E332ii",
+    "E950",
+    "Caffeine",
+    "To protect taste"
+   ],
+   "additives_tags": [
+    "en:e150a",
+    "en:e212",
+    "en:e338",
+    "en:e950",
+    "en:e951"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:sodas"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "54493438",
+   "name": "Coke Zero",
+   "names": [
+    "Coke Zero"
+   ],
+   "brands": "Coca-Cola",
+   "url": "https://world.openfoodfacts.org/product/54493438",
+   "ingredients_text": "Wasser, Kohlensäure, Farbstoff E 150d, Säuerungsmittel Phosphorsäure, Süßungsmittel Natriumcyclamat, Acesulfam K, Aspartam Aroma, Säureregulator Natriumcitrate, Aroma Koffein. Enthält eine Phenylalaninquelle.",
+   "ingredient_names": [
+    "Water",
+    "Carbonic acid",
+    "E150d",
+    "E338",
+    "E952",
+    "E950",
+    "Aspartam Aroma",
+    "E331",
+    "Caffeine flavour"
+   ],
+   "additives_tags": [
+    "en:e150d",
+    "en:e331",
+    "en:e338",
+    "en:e950"
+   ],
+   "labels_tags": [
+    "en:contains-a-source-of-phenylalanine"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:artificially-sweetened-beverages",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:diet-beverages",
+    "en:sodas",
+    "en:colas",
+    "en:diet-sodas",
+    "en:diet-cola-soft-drink"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  }
+ ]
+}

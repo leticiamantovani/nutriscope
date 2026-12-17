@@ -1,0 +1,172 @@
+{
+ "query": "Barilla Spaghetti",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "8076809545440",
+   "name": "Gluten-Free Spaghetti",
+   "names": [
+    "Gluten-Free Spaghetti",
+    "Spaghetti senza glutine mais riso"
+   ],
+   "brands": "Barilla",
+   "url": "https://world.openfoodfacts.org/product/8076809545440",
+   "ingredients_text": "Hvitt maismel (60%), gult maismel (29,5%), brunt rismel (10%), vann, emulgator: mono - og diglyserider av fettsyrer",
+   "ingredient_names": [
+    "White corn flour",
+    "Yellow corn flour",
+    "Brown rice flour",
+    "Water",
+    "E471"
+   ],
+   "additives_tags": [
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:no-gluten"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:pastas-and-dumplings",
+    "en:specific-products",
+    "en:pastas",
+    "en:products-for-specific-diets",
+    "en:products-without-gluten",
+    "en:dry-pastas",
+    "en:gluten-free-pasta",
+    "en:spaghetti",
+    "en:gluten-free-dry-pasta",
+    "en:gluten-free-spaghetti"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "b"
+  },
+  {
+   "code": "0076808006575",
+   "name": "Barilla, organic, spaghetti pasta",
+   "names": [
+    "Barilla, organic, spaghetti pasta"
+   ],
+   "brands": "Barilla, Barilla G & R F.Lli S.P.A.",
+   "url": "https://world.openfoodfacts.org/product/0076808006575",
+   "ingredients_text": "Organic semolina (wheat), organic durum wheat flour. vitamins/minerals: vitamin b3 (niacin), iron (ferrous sulfate), vitamin b1 (thiamine mononitrate), vitamin b2 (riboflavin), folic acid.",
+   "ingredient_names": [
+    "Semolina",
+    "Durum wheat flour",
+    "Vitamins",
+    "Minerals",
+    "Iron",
+    "Thiamin",
+    "E101",
+    "Folic acid"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:organic"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:pastas-and-dumplings",
+    "en:pastas",
+    "en:spaghetti"
+   ],
+   "nova_group": 1,
+   "nutriscore_grade": "a"
+  },
+  {
+   "code": "76808005",
+   "name": "Barilla Spaghetti",
+   "names": [
+    "Barilla Spaghetti"
+   ],
+   "brands": "Barilla",
+   "url": "https://world.openfoodfacts.org/product/76808005",
+   "ingredients_text": "whole grain durum wheat flour, a contains wheat ingredients, barilla america, inc, northbrook, il 60062 made in the u,s,a, with u,s,a, and imported ingredients, call 1-800-922-7455 with any comments or questions, mere",
+   "ingredient_names": [
+    "Whole grain durum wheat",
+    "Ingredients",
+    "Barilla america",
+    "Inc",
+    "Northbrook",
+    "Il 60062 made in the u",
+    "S",
+    "A",
+    "And imported ingredients",
+    "Call 1 800 922 7455 with any comments and questions",
+    "Mere"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:kosher",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [],
+   "nova_group": null,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "76208003",
+   "name": "barilla gluten free spaghetti",
+   "names": [
+    "barilla gluten free spaghetti"
+   ],
+   "brands": "Barilla",
+   "url": "https://world.openfoodfacts.org/product/76208003",
+   "ingredients_text": "corn flour, rice flour, mono and diglycerides, no wheat ingredients, produced on a dedicated gluten free line barilla america, inc, northbrook, il 60062 made in the u,s,a, with u,s,a, and imported",
+   "ingredient_names": [
+    "Corn flour",
+    "Rice flour",
+    "E471",
+    "Produced on a dedicated line barilla america",
+    "Inc",
+    "Northbrook",
+    "Il 60062 made in the u",
+    "S",
+    "A",
+    "And imported"
+   ],
+   "additives_tags": [
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:kosher",
+    "en:no-wheat",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "4056260004780",
+   "name": "Barilla Veggie Spaghetti",
+   "names": [
+    "Barilla Veggie Spaghetti"
+   ],
+   "brands": "",
+   "url": "https://world.openfoodfacts.org/product/4056260004780",
+   "ingredients_text": "vitamins/minerals: vitamin b3 (niacin), iron (ferrous sulfate), vitamin b1 (thiamine mononitrate), vitamin b2 (riboflavin), folic acid, contains wheat ingredients,",
+   "ingredient_names": [
+    "Vitamins",
+    "Minerals",
+    "Iron",
+    "Thiamin",
+    "E101",
+    "Folic acid",
+    "Ingredients"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [],
+   "nova_group": null,
+   "nutriscore_grade": "unknown"
+  }
+ ]
+}

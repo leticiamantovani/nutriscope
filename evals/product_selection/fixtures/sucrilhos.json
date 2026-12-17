@@ -1,0 +1,80 @@
+{
+ "query": "Sucrilhos",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7896004006604",
+   "name": "Sucrilhos Original",
+   "names": [
+    "Sucrilhos Original"
+   ],
+   "brands": "Kellog's",
+   "url": "https://world.openfoodfacts.org/product/7896004006604",
+   "ingredients_text": "Milho, açúcar, malte, sal. acido ascórbico (vitamina C), ascorbato de sódio (vitamina C), niacina, ferro reduzido (ferro), óxido de zinco (zinco), palmitato de retinol Vitamina A), maltodextrina, cianocobalamina (vitamina B12), colecalciferol (vitamina D), cloridrato de piridoxina (vitamina B6), mononitrato de tiamina (vitamina B1) riboflavina (vitamina B2), folacina (ácido fólico) e aromatizante.",
+   "ingredient_names": [
+    "Corn",
+    "Sugar",
+    "Malt",
+    "Salt",
+    "E300",
+    "E301",
+    "E375",
+    "Ferro reduzido",
+    "Zinc oxide",
+    "Palmitato de retinol Vitamina A",
+    "Maltodextrin",
+    "Cianocobalamina",
+    "Cholecalciferol",
+    "Pyridoxine hydrochloride",
+    "Thiamin mononitrate",
+    "E101i",
+    "Folacina",
+    "Flavouring"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "7896004003856",
+   "name": "Sucrilhos superbom",
+   "names": [
+    "Sucrilhos superbom"
+   ],
+   "brands": "",
+   "url": "https://world.openfoodfacts.org/product/7896004003856",
+   "ingredients_text": "Corn, sugar, salt, malt and iron ingredients: corn, sugar, salt, malt and reduced iron (iron), contains gluten, allergic: contains barley derivatives, may contain oats, rye, soy and wheat, keep in a dry and cool place, osher b,k,a, parve",
+   "ingredient_names": [
+    "Corn",
+    "Sugar",
+    "Salt",
+    "Malt",
+    "Ferro Ingredientes",
+    "Ferro reduzido",
+    "Gluten",
+    "ALÉRGICOS",
+    "Manter em lugar seco e fresco",
+    "OSHER B",
+    "K",
+    "A",
+    "PARVE"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:contains-gluten"
+   ],
+   "categories_tags": [],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  }
+ ]
+}

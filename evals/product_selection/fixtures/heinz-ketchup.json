@@ -1,0 +1,355 @@
+{
+ "query": "Heinz Ketchup",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "8715700407760",
+   "name": "Tomato Ketchup BIO",
+   "names": [
+    "Tomato Ketchup BIO"
+   ],
+   "brands": "Heinz",
+   "url": "https://world.openfoodfacts.org/product/8715700407760",
+   "ingredients_text": "tomatoes (180 g per 100 g of ketchup), sugar, vinegar, salt, spices (contain celery), onion powder, garlic powder,",
+   "ingredient_names": [
+    "Tomato",
+    "Sugar",
+    "Alcohol vinegar",
+    "Salt",
+    "Spice",
+    "Onion powder",
+    "Garlic powder"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:organic",
+    "en:eu-agriculture",
+    "en:eu-organic",
+    "en:non-eu-agriculture",
+    "en:eu-non-eu-agriculture",
+    "en:nl-bio-01",
+    "fr:ab-agriculture-biologique",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "87157215",
+   "name": "Tomato Ketchup",
+   "names": [
+    "Tomato Ketchup"
+   ],
+   "brands": "Heinz",
+   "url": "https://world.openfoodfacts.org/product/87157215",
+   "ingredients_text": "tomatoes, vinegar, sugar, salt, extracts of herbs (celery), extracts of spices, spice",
+   "ingredient_names": [
+    "Tomato",
+    "Vinegar",
+    "Sugar",
+    "Salt",
+    "Herb",
+    "Spice"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:no-preservatives",
+    "en:vegan",
+    "en:green-dot",
+    "en:natural-flavors",
+    "en:no-thickening-agent",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:tomato-ketchup"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "8715700423913",
+   "name": "Tomato ketchup 50% moins de sucres & de sel",
+   "names": [
+    "Tomato ketchup 50% moins de sucres & de sel",
+    "Tomato ketchup"
+   ],
+   "brands": "Heinz",
+   "url": "https://world.openfoodfacts.org/product/8715700423913",
+   "ingredients_text": "Tomates (174 g pour 100 g de Tomato Ketchup), vinaigre d'alcool, sucre, sel, extraits d'épices et d'herbes (céleri), édulcorant (glycosides de stéviol), épice.",
+   "ingredient_names": [
+    "Tomato",
+    "Alcohol vinegar",
+    "Sugar",
+    "Salt",
+    "Herbs and spices",
+    "Sweetener",
+    "Spice",
+    "E960"
+   ],
+   "additives_tags": [
+    "en:e960"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:no-preservatives",
+    "en:vegan",
+    "en:natural-flavors",
+    "en:no-thickening-agent",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:tomato-ketchup"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "8715700421353",
+   "name": "Tomato Ketchup",
+   "names": [
+    "Tomato Ketchup"
+   ],
+   "brands": "Heinz",
+   "url": "https://world.openfoodfacts.org/product/8715700421353",
+   "ingredients_text": "tomatoes : 148 g per 100 g of tomato ketchup, vinegar, sugar, salt, extracts of herbs and spices (contain celery),",
+   "ingredient_names": [
+    "Tomato",
+    "Alcohol vinegar",
+    "Sugar",
+    "Salt",
+    "Estratti di spezie ed erbe aromatiche",
+    "Spice",
+    "Per 100 g Tomato Ketchup"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:green-dot",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:Groceries"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "8715700112596",
+   "name": "Tomato Ketchup Zero",
+   "names": [
+    "Tomato Ketchup Zero"
+   ],
+   "brands": "Heinz, H.J. Heinz B.V.",
+   "url": "https://world.openfoodfacts.org/product/8715700112596",
+   "ingredients_text": "tomatoes (200g per 100g of tomato ketchup), spirit vinegar, lemon juice concentrate, potassium chloride, acidifier (malic acid), citrus fibre, spice and herb extracts (contains  celery), sweetener (sucralose),",
+   "ingredient_names": [
+    "Tomato",
+    "Alcohol vinegar",
+    "Lemon juice from concentrate",
+    "E508",
+    "Citrus fibre",
+    "Herbs and spices",
+    "E955"
+   ],
+   "additives_tags": [
+    "en:e955"
+   ],
+   "labels_tags": [
+    "en:low-or-no-salt",
+    "en:no-preservatives",
+    "en:natural-flavors",
+    "en:no-added-salt",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "a"
+  },
+  {
+   "code": "87157635",
+   "name": "TOMATO KETCHUP",
+   "names": [
+    "TOMATO KETCHUP"
+   ],
+   "brands": "Heinz",
+   "url": "https://world.openfoodfacts.org/product/87157635",
+   "ingredients_text": "Tomatpuré 61%, eddik, sukker,  salt, krydder og urteekstrakt (inneholder selleri), krydder.",
+   "ingredient_names": [
+    "Tomato",
+    "Vinegar",
+    "Sugar",
+    "Salt",
+    "Herbs and spices",
+    "Spice",
+    "Contiennent du céleri"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:groceries"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "8715700017006",
+   "name": "Tomato Ketchup",
+   "names": [
+    "Tomato Ketchup"
+   ],
+   "brands": "Heinz, H.J. Heinz B.V.",
+   "url": "https://world.openfoodfacts.org/product/8715700017006",
+   "ingredients_text": "tomato, alcohol vinegar, sugar, salt, spice extracts, aromatic herb extracts (contains celery), spice,",
+   "ingredient_names": [
+    "Tomato",
+    "Vinegar",
+    "Sugar",
+    "Salt",
+    "Spice extract",
+    "Herb extract",
+    "Spice"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-preservatives",
+    "en:green-dot",
+    "en:natural-flavors",
+    "en:without-sweeteners",
+    "fr:triman",
+    "fr:Végane"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:tomato-ketchup"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "50457243",
+   "name": "Heinz Ketchup",
+   "names": [
+    "Heinz Ketchup"
+   ],
+   "brands": "Heinz",
+   "url": "https://world.openfoodfacts.org/product/50457243",
+   "ingredients_text": "Tomatoes, Spirit Vinegar, Sugar, Salt, Spice and Herb Extracts (contain Celery), Spice.",
+   "ingredient_names": [
+    "Tomato",
+    "Spirit vinegar",
+    "Sugar",
+    "Salt",
+    "Spice",
+    "Herb extract",
+    "Celery"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:kosher",
+    "en:no-artificial-colors",
+    "en:no-artificial-flavors",
+    "en:no-artificial-preservatives",
+    "en:vegan",
+    "en:green-dot",
+    "en:manchester-beth-din",
+    "en:no-thickening-agent"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:fruits-and-vegetables-based-foods",
+    "en:vegetable-based-foods-and-beverages",
+    "en:condiments",
+    "en:vegetables-based-foods",
+    "en:tomatoes-and-their-products",
+    "en:sauces",
+    "en:tomato-sauces",
+    "en:ketchup",
+    "en:tomato-ketchup",
+    "en:Groceries"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "d"
+  }
+ ]
+}

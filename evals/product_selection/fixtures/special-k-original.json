@@ -1,0 +1,380 @@
+{
+ "query": "Special K Original",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "20621469",
+   "name": "Special Flakes Original",
+   "names": [
+    "Special Flakes Original"
+   ],
+   "brands": "",
+   "url": "https://world.openfoodfacts.org/product/20621469",
+   "ingredients_text": "62% Shredded Wholegrain Wheat, Rice, Sugar, Barley Malt Extract, Salt.",
+   "ingredient_names": [
+    "Wheat",
+    "Rice",
+    "Sugar",
+    "Barley malt extract",
+    "Salt"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:low-or-no-fat",
+    "en:vegetarian",
+    "en:low-fat",
+    "en:fsc",
+    "en:nutriscore",
+    "en:source-of-fibre",
+    "en:vegan",
+    "en:green-dot",
+    "en:high-fibres",
+    "en:made-in-germany",
+    "en:nutriscore-grade-a",
+    "en:pefc"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:breakfast-cereals-rich-in-fibre",
+    "en:mixed-cereal-flakes"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "a"
+  },
+  {
+   "code": "3560071010058",
+   "name": "Le Pain aux céréales",
+   "names": [
+    "Le Pain aux céréales"
+   ],
+   "brands": "Carrefour Original",
+   "url": "https://world.openfoodfacts.org/product/3560071010058",
+   "ingredients_text": "Eau, farine de _blé_ 18%, levain de _seigle_ (eau, farine de _seigle_ 7,7%), farine de _blé_ complet 8,7%, farine de _seigle_ 5,9%, graines de lin brun 5,5%, graines de tournesol 3,6%, flocons d'_avoine_ 3,2%, farine de _seigle_ complet 2,6%, flocons d'_orge_ 2,6%, graines de millet 2,6%, levure, extrait de malt d'orge, huile de tournesol, sel, protéines de _blé_, conservateur : acide sorbique, correcteur d'acidité : acétates de sodium, agent de traitement de la farine : acide ascorbique, arôme naturel (contient alcool). Peut contenir des traces de graines de sésame, lupin, moutarde et soja.",
+   "ingredient_names": [
+    "Water",
+    "Wheat flour",
+    "Rye sourdough",
+    "Whole wheat flour",
+    "Rye flour",
+    "Brown flax seeds",
+    "Sunflower seed",
+    "Oat flakes",
+    "Wholemeal rye flour",
+    "Barley flakes",
+    "Millet seed",
+    "Yeast",
+    "Barley malt extract",
+    "Sunflower oil",
+    "Salt",
+    "Wheat protein",
+    "E200",
+    "E262",
+    "E300",
+    "Natural flavouring"
+   ],
+   "additives_tags": [
+    "en:e200",
+    "en:e262",
+    "en:e300"
+   ],
+   "labels_tags": [
+    "en:source-of-fibre",
+    "en:green-dot",
+    "en:high-fibres",
+    "en:made-in-germany",
+    "en:nutriscore",
+    "en:nutriscore-grade-a"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:multigrain-breads"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "b"
+  },
+  {
+   "code": "5050083296079",
+   "name": "Cereales special K original",
+   "names": [
+    "Cereales special K original"
+   ],
+   "brands": "Kellogg's",
+   "url": "https://world.openfoodfacts.org/product/5050083296079",
+   "ingredients_text": "Riz (47%), blé complet (37%), sucre, orge (5%), farine d'orge maltée, sel, extrait de malt d'orge, niacine, fer, riboflavine, thiamine, vitamine B6, acide folique, vitamine D, vitamine B12.",
+   "ingredient_names": [
+    "Rice",
+    "Whole wheat",
+    "Sugar",
+    "Barley",
+    "Barley malt flour",
+    "Salt",
+    "Barley malt extract",
+    "E375",
+    "Iron",
+    "E101i",
+    "Thiamin",
+    "Vitamins",
+    "Vitamin b6",
+    "Folic acid",
+    "Vitamin d",
+    "Vitamin b12"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:halal",
+    "en:kosher",
+    "en:no-artificial-flavors",
+    "en:no-preservatives",
+    "en:green-dot",
+    "en:halal-food-authority",
+    "en:kosher-parve",
+    "en:no-colorings",
+    "en:no-palm-oil",
+    "en:nutriscore",
+    "en:nutriscore-grade-b",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:breakfast-cereals-rich-in-fibre",
+    "en:mixed-cereal-flakes"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "5010044000701",
+   "name": "Original Crumpets",
+   "names": [
+    "Original Crumpets"
+   ],
+   "brands": "Warburtons",
+   "url": "https://world.openfoodfacts.org/product/5010044000701",
+   "ingredients_text": "Wheat Flour [with Calcium, Niacin (B3), Iron, Folic Acid and Thiamin (B1)], Water, Yeast, Raising Agents: E450, E500, E501; Salt, Sugar, Preservative: Calcium Propionate",
+   "ingredient_names": [
+    "Wheat flour",
+    "Water",
+    "Yeast",
+    "E450",
+    "E500",
+    "E501",
+    "Salt",
+    "Sugar",
+    "E282",
+    "Calcium",
+    "E375",
+    "Iron",
+    "Folic acid",
+    "Thiamin"
+   ],
+   "additives_tags": [
+    "en:e282",
+    "en:e450",
+    "en:e500",
+    "en:e501"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:halal",
+    "en:kosher",
+    "en:vegan",
+    "en:halal-food-authority",
+    "en:kashrut-division-of-the-london-beth-din",
+    "en:vegetarian-society",
+    "en:Tetra"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:special-breads",
+    "en:crumpets"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "5020364010113",
+   "name": "New York Bakery Co The Original Plain Bagels",
+   "names": [
+    "New York Bakery Co The Original Plain Bagels"
+   ],
+   "brands": "New York Bakery Co",
+   "url": "https://world.openfoodfacts.org/product/5020364010113",
+   "ingredients_text": "WHEAT Flour (Wheat Flour, Calcium Carbonate, folic acid, Iron, Niacin, Thiamin), Water, Yeast, Salt, Rapeseed Oil, spirit vinegar, Preservative (Calcium Propionate), Maize, Malted BARLEY Flour, Flour Treatment Agent (Ascorbic Acid), cultured dextrose",
+   "ingredient_names": [
+    "Wheat flour",
+    "Water",
+    "Yeast",
+    "Salt",
+    "Rapeseed oil",
+    "Spirit vinegar",
+    "E282",
+    "Corn",
+    "Barley malt flour",
+    "E300",
+    "Dextrose",
+    "E170i",
+    "Folic acid",
+    "Iron",
+    "E375",
+    "Thiamin"
+   ],
+   "additives_tags": [
+    "en:e282",
+    "en:e300"
+   ],
+   "labels_tags": [
+    "en:low-or-no-fat",
+    "en:vegetarian",
+    "en:low-fat",
+    "en:no-artificial-flavors",
+    "en:vegan",
+    "en:contains-gluten",
+    "en:no-artificial-colors",
+    "en:no-artificial-colours-or-flavours",
+    "en:Made in the UK",
+    "en:Suitable for freezing"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breads",
+    "en:special-breads",
+    "en:bagel-breads"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "5010044005126",
+   "name": "Original Crumpets",
+   "names": [
+    "Original Crumpets"
+   ],
+   "brands": "Warburtons",
+   "url": "https://world.openfoodfacts.org/product/5010044005126",
+   "ingredients_text": "Wheat Flour [with Calcium, Iron, Niacin (B3) and Thiamin (B1)], Water, Yeast, Raising Agents: E450, E500, E501; Salt, Sugar, Preservative: Calcium Propionate.",
+   "ingredient_names": [
+    "Wheat flour",
+    "Water",
+    "Yeast",
+    "E450",
+    "E500",
+    "E501",
+    "Salt",
+    "Sugar",
+    "E282",
+    "Calcium",
+    "Iron",
+    "E375",
+    "Thiamin"
+   ],
+   "additives_tags": [
+    "en:e282",
+    "en:e450",
+    "en:e500",
+    "en:e501"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:halal",
+    "en:kosher",
+    "en:vegan",
+    "en:halal-food-authority",
+    "en:kashrut-division-of-the-london-beth-din",
+    "en:vegetarian-society",
+    "en:Suitable for home freezing"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:crepes-and-pancakes",
+    "en:breads",
+    "en:special-breads",
+    "en:white-breads",
+    "en:wheat-breads",
+    "en:crumpets",
+    "en:Warburtons crumpets"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "5059319029016",
+   "name": "SPECIAL K The Original",
+   "names": [
+    "SPECIAL K The Original"
+   ],
+   "brands": "Kellogg's",
+   "url": "https://world.openfoodfacts.org/product/5059319029016",
+   "ingredients_text": "Rice (47%), wholewheat (37%), sugar, barley (5%), malted barley flour, salt, barley malt extract, niacin, iron, riboflavin, thiamin, vitamin B6, folic acid, vitamin D, vitamin B12.",
+   "ingredient_names": [
+    "Rice",
+    "Whole wheat",
+    "Sugar",
+    "Barley",
+    "Barley malt flour",
+    "Salt",
+    "Barley malt extract",
+    "E375",
+    "Iron",
+    "E101i",
+    "Thiamin",
+    "Vitamins",
+    "Vitamin b6",
+    "Folic acid",
+    "Vitamin d",
+    "Vitamin b12"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:kosher"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:flakes",
+    "en:cereal-flakes",
+    "en:extruded-cereals",
+    "en:extruded-flakes",
+    "en:mixed-cereal-flakes"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  }
+ ]
+}

@@ -1,0 +1,252 @@
+{
+ "query": "Cola Cao",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "8410014478764",
+   "name": "Cola Cao el Original",
+   "names": [
+    "Cola Cao el Original"
+   ],
+   "brands": "IDILIA FOODS S.L.",
+   "url": "https://world.openfoodfacts.org/product/8410014478764",
+   "ingredients_text": "Azúcar, cacao desgrasado en polvo (20%), harina de trigo, sales minerales (calcio, fósforo), aroma, sal",
+   "ingredient_names": [
+    "Sugar",
+    "Fat reduced cocoa powder",
+    "Wheat flour",
+    "Minerals",
+    "Flavouring",
+    "Salt",
+    "Calcium",
+    "Phosphor"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:sustainable-farming",
+    "en:rainforest-alliance",
+    "en:utz-certified",
+    "en:green-dot",
+    "en:new",
+    "en:no-additives",
+    "en:utz-certified-cocoa"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:cocoa-and-its-products",
+    "en:beverage-preparations",
+    "en:instant-beverages",
+    "en:cocoa-and-chocolate-powders",
+    "en:instant-chocolate-powders",
+    "en:Bebidas en polvo"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "8410014468628",
+   "name": "Cola Cao Original",
+   "names": [
+    "Cola Cao Original"
+   ],
+   "brands": "IDILIA FOODS S.L.",
+   "url": "https://world.openfoodfacts.org/product/8410014468628",
+   "ingredients_text": "cane sugar, natural defatted cocoa (22%), kola-malted cereal cream (wheat flour, barley malt extract, natural flavouring: kola nut extract), mineral salts (calcium, phosphorus), flavourings, salt,",
+   "ingredient_names": [
+    "Cane sugar",
+    "Natural defatted cocoa",
+    "Kola malted cereal cream",
+    "Minerals",
+    "Phosphorus",
+    "Flavouring",
+    "Salt",
+    "Wheat flour",
+    "Barley malt extract",
+    "Natural flavouring",
+    "Calcium",
+    "Kola nut extract"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:sustainable-farming",
+    "en:utz-certified",
+    "en:no-additives",
+    "en:utz-certified-cocoa"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:cocoa-and-its-products",
+    "en:beverage-preparations",
+    "en:instant-beverages",
+    "en:cocoa-and-chocolate-powders",
+    "en:instant-chocolate-powders"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "8410014464941",
+   "name": "Cola Cao Noir imp",
+   "names": [
+    "Cola Cao Noir imp"
+   ],
+   "brands": "IDILIA FOODS S.L.",
+   "url": "https://world.openfoodfacts.org/product/8410014464941",
+   "ingredients_text": "Cacao desgrasado (50%), maltodextrina, harina de _trigo_, emulgente (lecitina de _soja_), espesante (carragenano), antiaglomerante (fosfato tricálcico), edulcorantes (acesulfamo K, sucralosa), aroma",
+   "ingredient_names": [
+    "Fat reduced cocoa",
+    "Maltodextrin",
+    "Wheat flour",
+    "Soya lecithin",
+    "E407",
+    "E341iii",
+    "E950",
+    "E955",
+    "Flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e341",
+    "en:e341iii",
+    "en:e407",
+    "en:e950",
+    "en:e955"
+   ],
+   "labels_tags": [
+    "en:green-dot"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:cocoa-and-its-products",
+    "en:beverage-preparations",
+    "en:instant-beverages",
+    "en:cocoa-and-chocolate-powders",
+    "en:instant-chocolate-powders"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "8410014465429",
+   "name": "Original cocoa drink powder",
+   "names": [
+    "Original cocoa drink powder",
+    "Cola Cao el Original"
+   ],
+   "brands": "Cola Cao",
+   "url": "https://world.openfoodfacts.org/product/8410014465429",
+   "ingredients_text": "cane sugar, natural defatted cocoa (22%), kola-malted cereal cream (wheat flour, barley malt extract, natural flavouring: kola nut extract), mineral salts (calcium, phosphorus), flavourings, salt,",
+   "ingredient_names": [
+    "Cane sugar",
+    "Cacao desgrasado natural",
+    "Crema de cereal kola-malteado",
+    "Minerals",
+    "Flavouring",
+    "Salt",
+    "Wheat flour",
+    "Barley malt extract",
+    "Natural flavouring",
+    "Calcium",
+    "Phosphor",
+    "Cola nut"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:breakfasts",
+    "en:cocoa-and-its-products",
+    "en:beverage-preparations",
+    "en:instant-beverages",
+    "en:cocoa-and-chocolate-powders",
+    "en:instant-chocolate-powders"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "8410128191702",
+   "name": "Cola Cao Energy",
+   "names": [
+    "Cola Cao Energy"
+   ],
+   "brands": "CALIDAD PASCUAL S.A.",
+   "url": "https://world.openfoodfacts.org/product/8410128191702",
+   "ingredients_text": "partially skimmed milk, sugar, defatted cocoa, starch, flavourings, mineral salts (stabilising bistic phosphate and sulphate (e 339, e 471, e 407, salt,",
+   "ingredient_names": [
+    "Semi skimmed milk",
+    "Sugar",
+    "Fat reduced cocoa",
+    "Starch",
+    "Flavouring",
+    "Minerals",
+    "Fosfato bicàtcico y sulfato estabilizantes",
+    "E339",
+    "E471",
+    "E407",
+    "Salt"
+   ],
+   "additives_tags": [
+    "en:e339",
+    "en:e407",
+    "en:e471"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:dairies",
+    "en:dairy-drinks",
+    "en:flavoured-milks",
+    "en:chocolate-milks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8410014020277",
+   "name": "ColaCao el Original",
+   "names": [
+    "ColaCao el Original",
+    "Cola Cao"
+   ],
+   "brands": "ColaCao",
+   "url": "https://world.openfoodfacts.org/product/8410014020277",
+   "ingredients_text": "Azúcar, cacao desgrasado natural (22%), crema de cereal kola-malteado [harina de trigo, extracto de malta de cebada, aroma natural (extracto de nuez de cola)], sales minerales (calcio, fósforo), aromas, sal.",
+   "ingredient_names": [
+    "Azúcar",
+    "Cacao desgrasado natural",
+    "Crema de cereal kola-malteado",
+    "Sales minerales",
+    "Aromas",
+    "Sal tree",
+    "Harina de trigo",
+    "Extracto de malta de cebada",
+    "Aroma natural",
+    "Calcio",
+    "Fósforo",
+    "Extracto de nuez de cola"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:sustainable-farming",
+    "en:utz-certified",
+    "en:no-additives"
+   ],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:cocoa-and-its-products",
+    "en:beverage-preparations",
+    "en:instant-beverages",
+    "en:cocoa-and-chocolate-powders",
+    "en:instant-chocolate-powders"
+   ],
+   "nova_group": null,
+   "nutriscore_grade": "unknown"
+  }
+ ]
+}

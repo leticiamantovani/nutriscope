@@ -1,0 +1,343 @@
+{
+ "query": "Skippy Creamy Peanut Butter",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "0037600110754",
+   "name": "Creamy Peanut Butter",
+   "names": [
+    "Creamy Peanut Butter"
+   ],
+   "brands": "Skippy",
+   "url": "https://world.openfoodfacts.org/product/0037600110754",
+   "ingredients_text": "roasted peanuts, sugar, hydrogenated vegetable oil (cottonseed, soybean and rapeseed oil) to prevent separation, salt.",
+   "ingredient_names": [
+    "Roasted peanut",
+    "Sugar",
+    "Hydrogenated vegetable oil",
+    "To prevent separation",
+    "Salt",
+    "Cottonseed",
+    "Soya bean",
+    "Rapeseed oil"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:fair-trade",
+    "en:no-gluten",
+    "en:no-preservatives",
+    "en:vitamin-e-source"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:legumes-and-their-products",
+    "en:spreads",
+    "en:plant-based-spreads",
+    "en:oilseed-purees",
+    "en:legume-butters",
+    "en:peanut-butters"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0037600223324",
+   "name": "Creamy Peanut Butter",
+   "names": [
+    "Creamy Peanut Butter"
+   ],
+   "brands": "Skippy",
+   "url": "https://world.openfoodfacts.org/product/0037600223324",
+   "ingredients_text": "ROASTED PEANUTS SUGAR, HYDROGENATED VEGETABLE OIL (COTTONSEED, SOYBEAN AND RAPESEED OIL) TO PREVENT SEPARATION, SALT.",
+   "ingredient_names": [
+    "Roasted peanuts sugar",
+    "Hydrogenated vegetable oil",
+    "To prevent separation",
+    "Salt",
+    "Cottonseed",
+    "Soya bean",
+    "Rapeseed oil"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:kosher",
+    "en:no-artificial-flavors",
+    "en:no-preservatives",
+    "en:no-colorings",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:legumes-and-their-products",
+    "en:breakfasts",
+    "en:fats",
+    "en:spreads",
+    "en:nuts-and-their-products",
+    "en:plant-based-spreads",
+    "en:sweet-spreads",
+    "en:vegetable-fats",
+    "en:oilseed-purees",
+    "en:legume-butters",
+    "en:peanut-butters",
+    "fr:pates-a-tartiner",
+    "en:nut-butters"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0037600106740",
+   "name": "Natural Creamy Peanut Butter Spread",
+   "names": [
+    "Natural Creamy Peanut Butter Spread"
+   ],
+   "brands": "Skippy",
+   "url": "https://world.openfoodfacts.org/product/0037600106740",
+   "ingredients_text": "ROASTED PEANUTS, SUGAR, PALM OIL, SALT.",
+   "ingredient_names": [
+    "Roasted peanut",
+    "Sugar",
+    "Palm oil",
+    "Salt"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-gmos",
+    "en:no-preservatives",
+    "en:non-gmo-project",
+    "en:Verified"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:legumes-and-their-products",
+    "en:fats",
+    "en:spreads",
+    "en:nuts-and-their-products",
+    "en:plant-based-spreads",
+    "en:vegetable-fats",
+    "en:oilseed-purees",
+    "en:legume-butters",
+    "en:peanut-butters",
+    "en:nut-butters"
+   ],
+   "nova_group": 2,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0037600106252",
+   "name": "Creamy Peanut Butter",
+   "names": [
+    "Creamy Peanut Butter"
+   ],
+   "brands": "Skippy",
+   "url": "https://world.openfoodfacts.org/product/0037600106252",
+   "ingredients_text": "ROASTED PEANUTS, SUGAR, HYDROGENATED VEGETABLE OIL (COTTONSEED, SOYBEAN AND RAPESEED OIL), SALT.",
+   "ingredient_names": [
+    "Roasted peanut",
+    "Sugar",
+    "Hydrogenated vegetable oil",
+    "Salt",
+    "Cottonseed",
+    "Soya bean",
+    "Rapeseed oil"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:no-preservatives",
+    "en:vegan"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:legumes-and-their-products",
+    "en:spreads",
+    "en:plant-based-spreads",
+    "en:oilseed-purees",
+    "en:legume-butters",
+    "en:peanut-butters",
+    "en:creamy-peanut-butters"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0037600106436",
+   "name": "Extra Smooth",
+   "names": [
+    "Extra Smooth"
+   ],
+   "brands": "Skippy",
+   "url": "https://world.openfoodfacts.org/product/0037600106436",
+   "ingredients_text": "ROASTED PEANUTS (90%), SUGAR, HYDROGENATED PALM OIL, SALT.",
+   "ingredient_names": [
+    "Roasted peanut",
+    "Sugar",
+    "Hydrogenated palm oil",
+    "Salt"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:legumes-and-their-products",
+    "en:spreads",
+    "en:plant-based-spreads",
+    "en:nuts-and-their-products",
+    "en:oilseed-purees",
+    "en:legume-butters",
+    "en:peanut-butters",
+    "en:nut-butters",
+    "en:creamy-peanut-butters"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0037600105064",
+   "name": "Peanut Butter Spread",
+   "names": [
+    "Peanut Butter Spread"
+   ],
+   "brands": "Skippy Natural Creamy",
+   "url": "https://world.openfoodfacts.org/product/0037600105064",
+   "ingredients_text": "Roasted Peanuts, Sugar, Vegetable Oil (Palm), and Salt",
+   "ingredient_names": [
+    "Roasted peanut",
+    "Sugar",
+    "Vegetable oil",
+    "Salt",
+    "Palm oil"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-gmos",
+    "en:no-preservatives",
+    "en:non-gmo-project"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:legumes-and-their-products",
+    "en:spreads",
+    "en:fats",
+    "en:plant-based-spreads",
+    "en:nuts-and-their-products",
+    "en:vegetable-fats",
+    "en:oilseed-purees",
+    "en:legume-butters",
+    "en:nut-butters",
+    "en:peanut-butters"
+   ],
+   "nova_group": 2,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0037600105682",
+   "name": "Natural Creamy Peanut Butter Spread",
+   "names": [
+    "Natural Creamy Peanut Butter Spread"
+   ],
+   "brands": "Skippy",
+   "url": "https://world.openfoodfacts.org/product/0037600105682",
+   "ingredients_text": "Roasted peanuts, sugar, palm oil, salt.",
+   "ingredient_names": [
+    "Roasted peanut",
+    "Sugar",
+    "Palm oil",
+    "Salt"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-gmos",
+    "en:no-preservatives",
+    "en:non-gmo-project"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:legumes-and-their-products",
+    "en:spreads",
+    "en:fats",
+    "en:plant-based-spreads",
+    "en:nuts-and-their-products",
+    "en:vegetable-fats",
+    "en:oilseed-purees",
+    "en:legume-butters",
+    "en:peanut-butters",
+    "en:nut-butters",
+    "en:creamy-peanut-butters"
+   ],
+   "nova_group": 2,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0037600105002",
+   "name": "Reduced Fat Creamy Peanut Butter",
+   "names": [
+    "Reduced Fat Creamy Peanut Butter"
+   ],
+   "brands": "Skippy",
+   "url": "https://world.openfoodfacts.org/product/0037600105002",
+   "ingredients_text": "Roasted peanuts, corn syrup solids, sugar, soy protein concentrate, salt, hydrogenated vegetable oil (cottonseed, soybean and rapeseed oil) to prevent separation, mono - and diglycerides, minerals (magnesium oxide, zinc oxide, ferric orthophosphate, copper sulfate), vitamins (niacinamide, pyridoxine hydrochloride, folic acid).",
+   "ingredient_names": [
+    "Roasted peanut",
+    "Corn syrup solids",
+    "Sugar",
+    "Soy protein",
+    "Salt",
+    "Hydrogenated vegetable oil",
+    "To prevent separation",
+    "E471",
+    "Minerals",
+    "Vitamins",
+    "Cottonseed",
+    "Soya bean",
+    "Rapeseed oil",
+    "E530",
+    "Zinc oxide",
+    "Ferric orthophosphate",
+    "E519",
+    "E375",
+    "Pyridoxine hydrochloride",
+    "Folic acid"
+   ],
+   "additives_tags": [
+    "en:e471"
+   ],
+   "labels_tags": [
+    "en:no-gluten"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:legumes-and-their-products",
+    "en:breakfasts",
+    "en:fats",
+    "en:spreads",
+    "en:nuts-and-their-products",
+    "en:plant-based-spreads",
+    "en:sweet-spreads",
+    "en:vegetable-fats",
+    "en:oilseed-purees",
+    "en:legume-butters",
+    "en:peanut-butters",
+    "fr:pates-a-tartiner",
+    "en:nut-butters",
+    "en:creamy-peanut-butters",
+    "en:Cremas de cacahuate"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "query": "Doritos",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "3168930173311",
+   "name": "Doritos goût nature",
+   "names": [
+    "Doritos goût nature"
+   ],
+   "brands": "Doritos",
+   "url": "https://world.openfoodfacts.org/product/3168930173311",
+   "ingredients_text": "corn (83%), rapeseed oil, salt, antioxidants (rosemary extracts, ascorbic acid, tocopherol rich extract, citric acid), may contain: soy, wheat (gluten), product composition varies in the european union, visit www,info,pepsico,eu for more details, packaged in a protective atmosphere,",
+   "ingredient_names": [
+    "Corn",
+    "Colza oil",
+    "Salt",
+    "E392",
+    "E300",
+    "E306",
+    "E330"
+   ],
+   "additives_tags": [
+    "en:e300",
+    "en:e306",
+    "en:e330",
+    "en:e392"
+   ],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:nutriscore",
+    "en:nutriscore-grade-b"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps",
+    "en:corn-chips"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "3168930173373",
+   "name": "Doritos cheese",
+   "names": [
+    "Doritos cheese"
+   ],
+   "brands": "Doritos, PepsiCo",
+   "url": "https://world.openfoodfacts.org/product/3168930173373",
+   "ingredients_text": "corn (72%), rapeseed oil, cheese flavouring base [whey powder, flavouring (milk), salt, buttermilk powder (milk), cheese powder (milk), tomato powder, onion powder, potassium chloride, sugar, garlic powder, acidity regulators (citric acid, lactic acid), colours (annatto bixin, common caramel), milk protein, spices, skimmed milk powder, flavour enhancer (5'-disodium ribonucleotide),  antioxidants (ascorbic acid, rosemary extract, tocopherol-rich extract), citric acid,\r\n\r\nmay contain: soy, wheat (gluten),",
+   "ingredient_names": [
+    "Corn",
+    "Colza oil",
+    "Base aromatisante fromage",
+    "Whey powder",
+    "Flavouring",
+    "Salt",
+    "Buttermilk",
+    "Cheese",
+    "Tomato",
+    "Onion powder",
+    "E508",
+    "Sugar",
+    "Garlic powder",
+    "E330",
+    "E270",
+    "E160bi",
+    "E150a",
+    "Milk proteins",
+    "Spice",
+    "Skimmed milk powder",
+    "E635",
+    "E300",
+    "E392",
+    "E306"
+   ],
+   "additives_tags": [
+    "en:e150a",
+    "en:e160b",
+    "en:e160bi",
+    "en:e270",
+    "en:e300",
+    "en:e306",
+    "en:e330",
+    "en:e392",
+    "en:e635"
+   ],
+   "labels_tags": [
+    "en:nutriscore",
+    "en:nutriscore-grade-b",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps",
+    "en:corn-chips"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "3168930173199",
+   "name": "Sweet Chilli Pepper Tortillas",
+   "names": [
+    "Sweet Chilli Pepper Tortillas"
+   ],
+   "brands": "Doritos",
+   "url": "https://world.openfoodfacts.org/product/3168930173199",
+   "ingredients_text": "Maïs (72%), huile de colza, base aromatisante piment doux (sucre, arômes, exhausteurs de goût (glutamate monosodique, guanylate disodique), chlorure de potassium, protéine végétale hydrolysée, paprika en poudre, oignon en poudre, ail en poudre, sel, acidifiant (acide citrique), piment , colorant (extrait de paprika)), antioxydants (acide ascorbique, extrait de romarin, extrait riche en tocophérols, acide citrique).",
+   "ingredient_names": [
+    "Corn",
+    "Colza oil",
+    "Sweet chili pepper flavouring",
+    "Antioxidant",
+    "Sugar",
+    "Flavouring",
+    "Flavour enhancer",
+    "E508",
+    "Hydrolysed vegetable protein",
+    "Paprika powder",
+    "Onion",
+    "Garlic",
+    "Salt",
+    "Acid",
+    "Chili pepper",
+    "Colour",
+    "Vitamin c",
+    "E392",
+    "E306",
+    "E330",
+    "E621",
+    "E627",
+    "E160c"
+   ],
+   "additives_tags": [
+    "en:e160c",
+    "en:e300",
+    "en:e306",
+    "en:e330",
+    "en:e392",
+    "en:e508",
+    "en:e621",
+    "en:e627"
+   ],
+   "labels_tags": [
+    "en:nutriscore",
+    "en:nutriscore-grade-b"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps",
+    "en:corn-chips"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "3168930174189",
+   "name": "Doritos",
+   "names": [
+    "Doritos"
+   ],
+   "brands": "Doritos",
+   "url": "https://world.openfoodfacts.org/product/3168930174189",
+   "ingredients_text": "corn (83%), rapeseed oil, salt, antioxidants (rosemary extracts, ascorbic acid, tocopherol-rich extract, citric acid may contain soy, wheat (gluten), the composition of the products varies in the european union, visit www,info,pepsico,eu for more details,",
+   "ingredient_names": [
+    "Corn",
+    "Colza oil",
+    "Salt",
+    "Antioxidant",
+    "E392",
+    "Vitamin c",
+    "E306",
+    "E330"
+   ],
+   "additives_tags": [
+    "en:e300",
+    "en:e306",
+    "en:e330",
+    "en:e392"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps",
+    "en:corn-chips",
+    "fr:Chips-nature"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "3168930173250",
+   "name": "paprika",
+   "names": [
+    "paprika"
+   ],
+   "brands": "Doritos",
+   "url": "https://world.openfoodfacts.org/product/3168930173250",
+   "ingredients_text": "Maïs (73%), huile de colza, base aromatisante paprika (paprika en poudre, oignon en poudre, tomate en poudre, ail en poudre, sucre, exhausteurs de goût (glutamate monosodique, guanylate disodique, inosinate disodique), arômes, chlorure de potassium, colorant (extrait de paprika), correcteur d'acidité (acide citrique), paprika fumé en poudre], antioxydants (extraits de romarin, acide ascorbique, extrait riche en tocopherols, acide citrique). Peut contenir du soja, du blé (gluten).",
+   "ingredient_names": [
+    "Corn",
+    "Colza oil",
+    "Base aromatisante paprika",
+    "Paprika powder",
+    "Onion powder",
+    "Tomato",
+    "Garlic powder",
+    "Sugar",
+    "E621",
+    "E627",
+    "E631",
+    "Flavouring",
+    "E508",
+    "E160c",
+    "E330",
+    "Paprika",
+    "E392",
+    "E300",
+    "E306"
+   ],
+   "additives_tags": [
+    "en:e160c",
+    "en:e300",
+    "en:e306",
+    "en:e330",
+    "en:e392",
+    "en:e508",
+    "en:e621",
+    "en:e627",
+    "en:e631"
+   ],
+   "labels_tags": [
+    "en:nutriscore",
+    "en:nutriscore-grade-b",
+    "en:nutriscore-grade-b-new-calculation"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps",
+    "en:corn-chips",
+    "fr:Chips-doritos",
+    "fr:Doritos"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "8410199271396",
+   "name": "Doritos TEX-MEX",
+   "names": [
+    "Doritos TEX-MEX"
+   ],
+   "brands": "Doritos",
+   "url": "https://world.openfoodfacts.org/product/8410199271396",
+   "ingredients_text": "corn (80%), vegetable oils (corn, sunflower), prepared seasoning with cheese flavor (whey powder, wheat flour, salt, cheese powder (milk), tomato powder, flavouring preparations and substances (contains milk), onion powder, buttermilk powder (milk), potassium chloride, flavour enhancer (monosodium glutamate), milk proteins, garlic powder,  dextrose, acidity regulators (lactic acid, citric acid), colors (paprika extract, annato, natural caramel), spices,   sugar, skimmed milk powder)",
+   "ingredient_names": [
+    "Corn",
+    "Vegetable oil",
+    "Prepared seasoning with cheese flavor",
+    "Sunflower oil",
+    "Whey powder",
+    "Wheat flour",
+    "Salt",
+    "Cheese powder",
+    "Tomato powder",
+    "Flavouring preparation",
+    "Onion powder",
+    "Buttermilk",
+    "E508",
+    "E621",
+    "Milk proteins",
+    "Garlic powder",
+    "Dextrose",
+    "E270",
+    "E330",
+    "E160c",
+    "Annato",
+    "Natural caramel",
+    "Spice",
+    "Sugar",
+    "Skimmed milk powder"
+   ],
+   "additives_tags": [
+    "en:e150",
+    "en:e160c",
+    "en:e270",
+    "en:e330",
+    "en:e621"
+   ],
+   "labels_tags": [
+    "en:no-colorings"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps",
+    "en:corn-chips"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "3168930173403",
+   "name": "3168930173403",
+   "names": [
+    "3168930173403"
+   ],
+   "brands": "Doritos",
+   "url": "https://world.openfoodfacts.org/product/3168930173403",
+   "ingredients_text": "Maïs (73%), huile de colza, base aromatisante barbecue [sucre, arômes, sel, correcteurs d'acidité (acétates de sodium, acide citrique), chlorure de potassium, paprika fumé en poudre, huile de tournesol fumée, colorant (extrait de paprika)], antioxydants (extraits de romarin, acide ascorbique, extrait riche en tocopherols, acide citrique). Peut contenir du soja, blé (gluten).",
+   "ingredient_names": [
+    "Corn",
+    "Colza oil",
+    "Barbecue flavouring",
+    "E392",
+    "E300",
+    "E306",
+    "E330",
+    "Sugar",
+    "Flavouring",
+    "Salt",
+    "E262",
+    "E508",
+    "Paprika",
+    "Sunflower oil",
+    "E160c"
+   ],
+   "additives_tags": [
+    "en:e160c",
+    "en:e262",
+    "en:e300",
+    "en:e306",
+    "en:e330",
+    "en:e392"
+   ],
+   "labels_tags": [
+    "en:nutriscore",
+    "en:nutriscore-grade-b"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps",
+    "en:corn-chips"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "3168930174219",
+   "name": "Tortillas chips Nacho cheese",
+   "names": [
+    "Tortillas chips Nacho cheese"
+   ],
+   "brands": "Doritos",
+   "url": "https://world.openfoodfacts.org/product/3168930174219",
+   "ingredients_text": "corn (72%), rapeseed oil, cheese flavouring base [whey powder, flavouring (milk), salt, buttermilk powder (milk), cheese powder (milk), tomato powder, onion powder, potassium chloride, sugar, garlic powder, acidity regulators (citric acid, lactic acid), colours (annatto bixin, common caramel), milk protein, spices, skimmed milk powder, flavour enhancer (5-ribonucleotide disodium,  antioxidants (ascorbic acid, rosemary extracts, tocopherol-rich extract, citric acid), may contain: soy, wheat (gluten),",
+   "ingredient_names": [
+    "Corn",
+    "Colza oil",
+    "Base aromatisante fromage",
+    "Whey powder",
+    "Flavouring",
+    "Salt",
+    "Buttermilk",
+    "Cheese",
+    "Tomato",
+    "Onion",
+    "E508",
+    "Sugar",
+    "Garlic",
+    "Acidity regulator",
+    "Colour",
+    "Milk proteins",
+    "Spice",
+    "Skimmed milk powder",
+    "Flavour enhancer",
+    "E635",
+    "Antioxidant",
+    "E330",
+    "E270",
+    "Bixine de rocou",
+    "E150a",
+    "Vitamin c",
+    "E392",
+    "E306"
+   ],
+   "additives_tags": [
+    "en:e150a",
+    "en:e160b",
+    "en:e160bii",
+    "en:e270",
+    "en:e300",
+    "en:e306",
+    "en:e330",
+    "en:e392",
+    "en:e635"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:salty-snacks",
+    "en:appetizers",
+    "en:chips-and-fries",
+    "en:crisps",
+    "en:corn-chips"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  }
+ ]
+}

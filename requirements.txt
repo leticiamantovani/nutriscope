@@ -1,6 +1,7 @@
 fastapi[standard]
 langchain-google-genai
 langgraph
+langsmith
 httpx
 python-dotenv
 pydantic

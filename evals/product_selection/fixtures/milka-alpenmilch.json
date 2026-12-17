@@ -1,0 +1,376 @@
+{
+ "query": "Milka Alpenmilch",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7622202257124",
+   "name": "Alpenmilch",
+   "names": [
+    "Alpenmilch",
+    "Alpenmilch Schokolade"
+   ],
+   "brands": "Milka, Alpenmilch, Milka-Alpenmilch",
+   "url": "https://world.openfoodfacts.org/product/7622202257124",
+   "ingredients_text": "sugar, cocoa butter, cocoa mass, skimmed milk powder, sweet whey powder (from milk), clarified butter, emulsifier (soy lecithins), hazelnut mass, flavouring, cocoa: 33%",
+   "ingredient_names": [
+    "Sugar",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Skimmed milk powder",
+    "Sweet whey powder",
+    "Butterfat",
+    "Soya lecithin",
+    "Hazelnut paste",
+    "Flavouring",
+    "Cocoa",
+    "Milk"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:made-in-the-eu"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:milk-chocolates"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622200009084",
+   "name": "Milka Schoko & Keks",
+   "names": [
+    "Milka Schoko & Keks"
+   ],
+   "brands": "Milka, Mondelez",
+   "url": "https://world.openfoodfacts.org/product/7622200009084",
+   "ingredients_text": "sugar, palm oil, wheat flour, cocoa mass, cocoa butter, skimmed milk powder, sweet whey powder (from milk), clarified butter, cocoa powder (1%), emulsifier (soy lecithins), glucose syrup, hazelnut mass, salt, raising agents (e500, e503), flavourings (contain milk), 7% skimmed milk powder in the milk cream filling,",
+   "ingredient_names": [
+    "Sugar",
+    "Palm oil",
+    "Wheat flour",
+    "Cocoa paste",
+    "Cocoa butter",
+    "Skimmed milk powder",
+    "Sweet whey powder",
+    "Butterfat",
+    "Cocoa powder",
+    "Soya lecithin",
+    "Glucose syrup",
+    "Hazelnut paste",
+    "Salt",
+    "E500",
+    "E503",
+    "Flavouring",
+    "Magermilchpulver in der Milchcrèmefüllung",
+    "Milk"
+   ],
+   "additives_tags": [
+    "en:e500",
+    "en:e503"
+   ],
+   "labels_tags": [
+    "en:cocoa-life",
+    "en:green-dot",
+    "de:Nationalpark Hohe Tauern Offizieller Förderer"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:biscuits",
+    "en:chocolate-candies",
+    "en:bars",
+    "en:chocolates",
+    "en:chocolate-biscuits",
+    "en:milk-chocolates",
+    "en:filled-chocolates",
+    "en:milk-chocolate-biscuits",
+    "en:filled-milk-chocolates"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "4025700001450",
+   "name": "Milka Joghurt",
+   "names": [
+    "Milka Joghurt",
+    "Schokolade Joghurt"
+   ],
+   "brands": "Milka",
+   "url": "https://world.openfoodfacts.org/product/4025700001450",
+   "ingredients_text": "Sugar, palm oil, cocoa butter, cocoa mass, skimmed MILK powder, whey powder (from MILK), skimmed MILK yogurt powder (2,5%), MILK fat, emulsifier (SOYA lecithins), HAZELNUT paste, acid (citric acid), flavourings. Milk solids: 18% minimum in the Alpine milk chocolate. MAY CONTAIN OTHER NUTS AND WHEAT.",
+   "ingredient_names": [
+    "Sugar",
+    "Palm oil",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Skimmed milk powder",
+    "Süssmolkenpulver",
+    "Skimmed milk yogurt powder",
+    "Butterfat",
+    "Soya lecithin",
+    "Hazelnut paste",
+    "E330",
+    "Flavouring",
+    "Milk"
+   ],
+   "additives_tags": [
+    "en:e330"
+   ],
+   "labels_tags": [
+    "en:cocoa-life",
+    "en:green-dot",
+    "de:Offizieller Förderer Nationalpark Hohe Tauern"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:milk-chocolates",
+    "en:filled-chocolates",
+    "en:filled-milk-chocolates"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "3045140280902",
+   "name": "pl milka",
+   "names": [
+    "pl milka",
+    "Trauben-Nuss"
+   ],
+   "brands": "Milka",
+   "url": "https://world.openfoodfacts.org/product/3045140280902",
+   "ingredients_text": "Sugar, dried grapes (19 %), cocoa butter, cocoa mass, skimmed MILK powder, whey powder (from MILK), HAZELNUT pieces (5 %), MILK fat, emulsifier (SOYA lecithins), HAZELNUT paste, flavouring. Cocoa solids: 33 % minimum in the Alpine milk chocolate. Milk solids: 18 % minimum in the Alpine milk chocolate. MAY CONTAIN OTHER NUTS AND WHEAT.",
+   "ingredient_names": [
+    "Sugar",
+    "Getrocknete Weintrauben",
+    "Cocoa butter",
+    "Skimmed milk powder",
+    "Cocoa paste",
+    "Sweet whey",
+    "Hazelnut",
+    "Butterfat",
+    "Soya lecithin",
+    "Hazelnut paste",
+    "Flavouring"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:cocoa-life",
+    "en:green-dot",
+    "en:made-in-germany",
+    "en:made-in-the-eu"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:confectioneries",
+    "en:chocolate-candies",
+    "en:chocolates",
+    "en:milk-chocolates",
+    "en:milk-chocolate-with-dried-grapes-and-hazelnut-pieces",
+    "en:susser-snack"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622300786687",
+   "name": "milka cookie choco",
+   "names": [
+    "milka cookie choco",
+    "XL Cookies"
+   ],
+   "brands": "Milka",
+   "url": "https://world.openfoodfacts.org/product/7622300786687",
+   "ingredients_text": "Zucker, WEIZENMEHL, Palmöl, VOLLMILCHPULVER, Kakaomasse, Kakaobutter, Süssmolkenpulver (aus MILCH), Backtriebmittel (Ammoniumcarbonate, Natriumcarbonate, Natriumphosphat), Speisesalz, Emulgator (SOJALECITHINE), Aromen, Farbstoff (Carotin). KANN ENTHALTEN: EI UND NÜSSE.",
+   "ingredient_names": [
+    "Sugar",
+    "Wheat flour",
+    "Palm oil",
+    "Whole milk powder",
+    "Cocoa paste",
+    "Cocoa butter",
+    "Süssmolkenpulver",
+    "E503",
+    "E500",
+    "E339",
+    "Salt",
+    "Soya lecithin",
+    "Flavouring",
+    "E160a",
+    "Milk"
+   ],
+   "additives_tags": [
+    "en:e160a",
+    "en:e339",
+    "en:e500",
+    "en:e503"
+   ],
+   "labels_tags": [
+    "en:vegetarian"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits",
+    "en:drop-cookies",
+    "en:chocolate-chip-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622201813598",
+   "name": "ja Zartbitter",
+   "names": [
+    "ja Zartbitter",
+    "darkmilk"
+   ],
+   "brands": "Milka, Schokolade",
+   "url": "https://world.openfoodfacts.org/product/7622201813598",
+   "ingredients_text": "sugar, cocoa mass, skimmed milk powder (11%), cocoa butter, clarified butter (6%), emulsifier ( soy lecithins ), natural vanilla flavouring",
+   "ingredient_names": [
+    "Sugar",
+    "Cocoa paste",
+    "Skimmed milk powder",
+    "Cocoa butter",
+    "Butterfat",
+    "Soya lecithin",
+    "Natural vanilla flavouring"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:green-dot",
+    "de:Cacao Life"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:dark-chocolates"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622202257520",
+   "name": "Luflée  Alpenmilch",
+   "names": [
+    "Luflée  Alpenmilch"
+   ],
+   "brands": "Milka",
+   "url": "https://world.openfoodfacts.org/product/7622202257520",
+   "ingredients_text": "Alpenmilch Luftschokolade. Zutaten: Zucker, Kakaobutter, Kakaomasse, MAGERMILCHPULVER, Süssmolkenpulver (aus MILCH), BUTTERREINFETT, HASELNUSSMASSE, Emulgatoren (SOJALECITHINE, E476), Aromen. Kakao: 33% mindestens. KANN ENTHALTEN: ANDERE NÜSSE UND WEIZEN.",
+   "ingredient_names": [
+    "Alpenmilch Luftschokolade",
+    "Zutaten",
+    "Cocoa butter",
+    "Cocoa paste",
+    "Skimmed milk powder",
+    "Sweet whey powder",
+    "Butterfat",
+    "Hazelnut paste",
+    "Soya lecithin",
+    "E476",
+    "Flavouring",
+    "Cocoa",
+    "Sugar",
+    "Milk"
+   ],
+   "additives_tags": [
+    "en:e476"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates",
+    "en:milk-chocolates"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622202258091",
+   "name": "Alpenmilch",
+   "names": [
+    "Alpenmilch"
+   ],
+   "brands": "Milka",
+   "url": "https://world.openfoodfacts.org/product/7622202258091",
+   "ingredients_text": "PULVER, Su TEN: ANDERE s MILCH), BUTTERREINFETT, EIZEN. sza, sovány TEJPOR, TEJSAVÓPOR, TEJZSÍR, emulgeálószer T EGYÉB DÍÓFÉLÉKET ÉS BÚZÁT. Sušené odstředěné MLÉKO, sušená syrovátka (z MLÉKA), dě z alpského mléka obsah kakaové sušiny nejméně 33%. ené odtučnené MLIEKO, sušená srvátka (z MLIEKA), MLIEČNY láde z alpského mlieka kakaová sušina najmenej 33%. ÄÄ JA VEHNÄÄ. auhe (MAITO), VOIÖLJY, emulgointiaine (SOIJALESITIINIT), kakaomassa, SKUMMJÖLKS-/SKUMMETMÆLKS-/SKUMMET - EFETT, emulgeringsmedel (SOJALECITINER), HASSELNÖT-/ EHÅLLA ANDRA NÖTTER OCH VETE./KAN INDEHOLDE ANDRE NOTHER NUTS AND WHEAT. whey powder (from MILK), MILK fat, emulsifier (SOYA lecithins), e 250 g LLER Snack 7 622202 258091",
+   "ingredient_names": [
+    "Pulver",
+    "Su ten",
+    "Butterreinfett",
+    "Eizen",
+    "Sza",
+    "Sovany tejpor",
+    "Tejsavopor",
+    "Tejzsir",
+    "Emulgealoszer t egyeb diofeleket es buzat",
+    "Sušene odstředěne mleko",
+    "Sušena syrovatka",
+    "Dě z alpskeho mleka obsah kakaove sušiny nejmeně",
+    "Ene odtučnene mlieko",
+    "Sušena srvatka",
+    "Mliečny lade z alpskeho mlieka kakaova sušina najmenej",
+    "Aa ja vehnaa",
+    "Auhe",
+    "Voioljy",
+    "Emulgointiaine",
+    "Kakaomassa",
+    "Skummjolks",
+    "Skummetmaelks",
+    "Skummet",
+    "Efett",
+    "Emulgeringsmedel",
+    "Hasselnot",
+    "Ehalla andra notter och vete",
+    "Kan indeholde andre nother nuts",
+    "Wheat",
+    "Whey powder",
+    "Milkfat",
+    "Emulsifier",
+    "E250g ller snack 7 622202 258091",
+    "Andere s milch",
+    "Z mleka",
+    "Z mlieka",
+    "Maito",
+    "Soijalesitiinit",
+    "Sojalecitiner",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:cocoa-and-its-products",
+    "en:chocolates"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  }
+ ]
+}

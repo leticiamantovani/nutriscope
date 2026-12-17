@@ -1,0 +1,122 @@
+{
+ "query": "La Lechera",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "8410297132223",
+   "name": "Mantequilla Fácil de Untar Ligera",
+   "names": [
+    "Mantequilla Fácil de Untar Ligera",
+    "Mantequilla Ligera"
+   ],
+   "brands": "Central Lechera Asturiana",
+   "url": "https://world.openfoodfacts.org/product/8410297132223",
+   "ingredients_text": "butter (milk), water, milk proteins, salt (1.5%), stabilizer (e401), emulsifiers (e471, e476), preservative (e202), aroma and coloring (beta-carotene),",
+   "ingredient_names": [
+    "Water",
+    "Milkfat",
+    "Starch",
+    "Natural flavouring",
+    "Salt",
+    "Oat fibre"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:no-gluten"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:fats",
+    "en:spreads",
+    "en:spreadable-fats",
+    "en:animal-fats",
+    "en:dairy-spreads",
+    "en:milkfat",
+    "en:butters",
+    "en:light-butter"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "d"
+  },
+  {
+   "code": "7506475104722",
+   "name": "La Lechera Original Leche Condensada",
+   "names": [
+    "La Lechera Original Leche Condensada"
+   ],
+   "brands": "Nestlé",
+   "url": "https://world.openfoodfacts.org/product/7506475104722",
+   "ingredients_text": "Leche parcialmente descremada de vaca (5.0% de grasa butirica y 64% de proteinas de la leche) y azúcares añadidos (azúcar), pasteurizados. *Contiene: Leche.*",
+   "ingredient_names": [
+    "Cow s milk",
+    "Added sugar",
+    "Pasteurizados",
+    "Butterfat",
+    "Milk proteins",
+    "Sugar"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:dairies",
+    "en:condensed-milks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8410100000152",
+   "name": "La Lechera leche condensada",
+   "names": [
+    "La Lechera leche condensada"
+   ],
+   "brands": "Nestlé",
+   "url": "https://world.openfoodfacts.org/product/8410100000152",
+   "ingredients_text": "_Leche_, azúcar, _lactosa_.",
+   "ingredient_names": [
+    "Milk",
+    "Sugar",
+    "Lactose"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:100-natural",
+    "en:green-dot"
+   ],
+   "categories_tags": [
+    "en:dairies",
+    "en:condensed-milks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8410297132216",
+   "name": "Mantequilla tradicional con sal",
+   "names": [
+    "Mantequilla tradicional con sal"
+   ],
+   "brands": "Central Lechera Asturiana",
+   "url": "https://world.openfoodfacts.org/product/8410297132216",
+   "ingredients_text": "Mantequilla (leche), sal marina 0.7%.",
+   "ingredient_names": [
+    "Butter",
+    "Sea salt"
+   ],
+   "additives_tags": [],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:dairies",
+    "en:spreads",
+    "en:fats",
+    "en:spreadable-fats",
+    "en:animal-fats",
+    "en:dairy-spreads",
+    "en:milkfat",
+    "en:butters"
+   ],
+   "nova_group": 2,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "query": "chocolate sandwich cookies",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "7622300315269",
+   "name": "Oreo Original Challenge",
+   "names": [
+    "Oreo Original Challenge"
+   ],
+   "brands": "Mondelez Schweiz GmbH",
+   "url": "https://world.openfoodfacts.org/product/7622300315269",
+   "ingredients_text": "wheat  flour, sugar, palm oil, rapeseed oil, fat reduced cocoa powder 4,5%,  wheat  starch, glucose-fructose syrup, raising agents (potassium carbonates, ammonium carbonates, sodium carbonates), salt, emulsifiers ( soya  lecithin, sunflower lecithin), flavouring",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Palm oil",
+    "Rapeseed oil",
+    "Fat reduced cocoa powder",
+    "Wheat starch",
+    "Glucose fructose syrup",
+    "E501",
+    "E503",
+    "E500",
+    "Salt",
+    "Soya lecithin",
+    "Sunflower lecithin",
+    "Flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e502"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:cocoa-life"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8410000810004",
+   "name": "Oreo original box",
+   "names": [
+    "Oreo original box"
+   ],
+   "brands": "Oreo",
+   "url": "https://world.openfoodfacts.org/product/8410000810004",
+   "ingredients_text": "wheat flour, sugar, palm oil, rapeseed oil, wheat starch, low-fat cocoa powder 4,7%, glucose-fructose syrup, raising agents (ammonium carbonates, potassium carbonates, sodium carbonates), salt, emulsifier (soy lecithins), acidity regulator (sodium hydroxide), flavourings, may contain milk,",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Palm oil",
+    "Rapeseed oil",
+    "Wheat starch",
+    "Fat reduced cocoa powder",
+    "Glucose fructose syrup",
+    "E503",
+    "E501",
+    "E500",
+    "Salt",
+    "Soya lecithin",
+    "E524",
+    "Flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e503",
+    "en:e524"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:cocoa-life",
+    "en:green-dot",
+    "en:made-in-the-eu",
+    "fr:tidy-man",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622300281182",
+   "name": "Oreo Original",
+   "names": [
+    "Oreo Original"
+   ],
+   "brands": "Mondelez Schweiz GmbH",
+   "url": "https://world.openfoodfacts.org/product/7622300281182",
+   "ingredients_text": "g GALLETAS DE CACAO RELLENAS DE CREMA (29%) SABOR VAINILLA. Ingredientes: harina de TRIGO, azúcar, grasa de pelna, ascite de nabina, almidón de TRIGG, cacao magro en polvo 4,7 %, jarabe de glucosa y fructosa, gasificantes (carbonatos de amonio, carbonatos de potasio, carbonatos de sodio), sal, emulgente (lecitinas de SOJA), corrector de acidez (hidróxido sódico), aromas. PUEDE CONTENER LECHE. PT BOLACHAS DE CACAU RECHEADAS DE CREME (29%) SABOR BAUNILHA. Ingredientes: farinha de TRIGO, açúcar, gordura de palma, óleo de colza, amido de TRIGO, cacau magro em pó 4,7 %, xarope de glucose-frutose, levedantes ente decitinas de soJA egulador le de potássio carbonate mosio, carbonatos 7",
+   "ingredient_names": [
+    "G GALLETAS DE CACAO RELLENAS DE CREMA",
+    "SABOR VAINILLA",
+    "Ingredientes",
+    "Azúcar",
+    "Grasa de pelna",
+    "Ascite de nabina",
+    "Almidón de TRIGG",
+    "Cacao magro en polvo",
+    "Jarabe de glucosa y fructosa",
+    "Gasificantes",
+    "Sal",
+    "Emulgente",
+    "Corrector de acidez",
+    "Flavouring",
+    "PUEDE CONTENER LECHE",
+    "PT BOLACHAS DE CACAU RECHEADAS DE CREME",
+    "SABOR BAUNILHA",
+    "Açúcar",
+    "Gordura de palma",
+    "Óleo de colza",
+    "Amido de TRIGO",
+    "Cacau magro em pó",
+    "Xarope de glucose frutose",
+    "Levedantes ente decitinas de soJA egulador le de potássio carbonate mosio",
+    "Carbonatos 7",
+    "Harina de TRIGO",
+    "Carbonatos de amonio",
+    "Carbonatos de potasio",
+    "Carbonatos de sodio",
+    "Lecitinas de SOJA",
+    "Hidróxido sódico",
+    "Farinha de TRIGO"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:cocoa-life",
+    "en:green-dot"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622300315283",
+   "name": "Oreo Original Challenge",
+   "names": [
+    "Oreo Original Challenge"
+   ],
+   "brands": "Oreo",
+   "url": "https://world.openfoodfacts.org/product/7622300315283",
+   "ingredients_text": "wheat flour, sugar, palm oil, rapeseed oil, fat-reduced cocoa powder 4,5 %, wheat starch, glucose-fructose syrup, raising agents (potassium carbonates, ammonium carbonates, sodium carbonates), salt, emulsifiers (soya lecithin, sunflower lecithin), flavouring,",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Palm oil",
+    "Rapeseed oil",
+    "Fat reduced cocoa powder",
+    "Wheat starch",
+    "Glucose fructose syrup",
+    "E501",
+    "E503",
+    "E500",
+    "Salt",
+    "Soya lecithin",
+    "Sunflower lecithin",
+    "Flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e502"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:green-dot"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8008698005231",
+   "name": "Chocolate Os",
+   "names": [
+    "Chocolate Os"
+   ],
+   "brands": "Schär",
+   "url": "https://world.openfoodfacts.org/product/8008698005231",
+   "ingredients_text": "_Milk_ cream 35% [vegetable fats (coco, palm), whole _milk_ powder 21,6%, dextrose, sugar, lactose (_milk_), emulsifier: _soya_ lecithin E 322; natural flavouring], maize starch, sugar, palm oil, maize flour, skimmed cocoa powder* 5%, _soya_ flour, potato starch, whole _milk_ powder, salt, raising agents: ammonium hydrogen carbonate E503(ii), sodium hydrogen carbonate E500(ii). May contain _eggs_.\r\n*Rainforest Alliance Certified cocoa. Find out more at ra.org",
+   "ingredient_names": [
+    "Cream",
+    "Corn starch",
+    "Sugar",
+    "Palm oil",
+    "Corn flour",
+    "Skimmed cocoa powder",
+    "Soya flour",
+    "Potato starch",
+    "Whole milk powder",
+    "Salt",
+    "E503ii",
+    "E500ii",
+    "Find out more at ra.org",
+    "Vegetable fat",
+    "Dextrose",
+    "Lactose",
+    "_soya_ lecithin e322",
+    "Natural flavouring",
+    "Coco",
+    "Palm"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e500",
+    "en:e500ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:crossed-grain-trademark",
+    "en:fsc",
+    "en:fsc-mix",
+    "en:green-dot",
+    "en:rainforest-alliance",
+    "en:rainforest-alliance-cocoa",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622300165628",
+   "name": "Mini Oreo",
+   "names": [
+    "Mini Oreo"
+   ],
+   "brands": "Mondelez Schweiz GmbH",
+   "url": "https://world.openfoodfacts.org/product/7622300165628",
+   "ingredients_text": "wheat flour, sugar, vegetable fats (palm kernel), defatted cocoa powder 4,6%, wheat starch, glucose-fructose syrup, raising agents (potassium acid carbonate, ammonium acid carbonate, sodium acid carbonate), salt, emulsifiers (soy lecithin, sunflower lecithin), flavourings (vanilla),",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Vegetable fat",
+    "Cocoa powder",
+    "Wheat starch",
+    "Glucose fructose syrup",
+    "Potassium acid carbonate",
+    "E503ii",
+    "E500ii",
+    "Salt",
+    "Soya lecithin",
+    "Sunflower lecithin",
+    "Flavouring",
+    "Palm kernel oil",
+    "Vanilla flavouring"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii",
+    "en:e502",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:cocoa-life"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:chocolate-biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "7622210018922",
+   "name": "Oreo",
+   "names": [
+    "Oreo"
+   ],
+   "brands": "Oreo",
+   "url": "https://world.openfoodfacts.org/product/7622210018922",
+   "ingredients_text": "biscuits cocoa with a filling of creamy taste of vanilla (29%) - protecting: wheat flour, sugar, palm oil, lean cocoa powder 4,6%, wheat starch syrup, fructose, baking powders (carbonates of potassium, carbonate of ammonium, carbonates of sodium), salt, émuls±s (lécitline, soy lecithin toumesol), flavour (vanillin)",
+   "ingredient_names": [
+    "Biscuits cocoa with a filling of creamy taste of vanilla",
+    "Protecting",
+    "Sugar",
+    "Palm oil",
+    "Fat reduced cocoa powder",
+    "Wheat starch",
+    "Fructose",
+    "Baking powder",
+    "Salt",
+    "Émuls±s",
+    "Flavouring",
+    "Wheat flour",
+    "Carbonates of potassium",
+    "Carbonate of ammonium",
+    "Carbonates of sodium",
+    "Lécitline",
+    "Soy lecithin toumesol",
+    "Vanillin"
+   ],
+   "additives_tags": [],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:vegan",
+    "en:cocoa-life"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8992760221028",
+   "name": "17000725 Oreo Original (Vanilla)",
+   "names": [
+    "17000725 Oreo Original (Vanilla)"
+   ],
+   "brands": "BABYMONSTER OREO",
+   "url": "https://world.openfoodfacts.org/product/8992760221028",
+   "ingredients_text": "wheat  flour, sugar, non-hydrogenated vegetable oil (palm), cocoa powder, fructose syrup, sodium bicarbonate (ins500), ammonium bicarbonate (ins503), corn starch, salt,  soy  lecithin (ins322), vanilla flavor,",
+   "ingredient_names": [
+    "Wheat flour",
+    "Sugar",
+    "Non hydrogenated vegetable oils",
+    "Cocoa powder",
+    "Fructose syrup",
+    "E500ii",
+    "E503ii",
+    "Corn starch",
+    "Salt",
+    "Soya lecithin",
+    "Vanilla flavouring",
+    "Palm oil",
+    "E500",
+    "E503",
+    "E322"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e500",
+    "en:e500ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:halal",
+    "en:Haram"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:filled-biscuits",
+    "en:sandwich-biscuits",
+    "en:chocolate-sandwich-cookies"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

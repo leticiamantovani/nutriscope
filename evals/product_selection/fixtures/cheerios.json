@@ -1,0 +1,472 @@
+{
+ "query": "Cheerios",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "5900020036988",
+   "name": "Cheerios avena/aveia",
+   "names": [
+    "Cheerios avena/aveia",
+    "Cheerios Aveia"
+   ],
+   "brands": "CEREAL PARTNERS POLAND TORUŃ-PACIFIC Sp. z o.o.",
+   "url": "https://world.openfoodfacts.org/product/5900020036988",
+   "ingredients_text": "Farinha de _aveia_ integral (90,9%). açúcar, amido de _trigo_, carbonato de cálcio, sal, xarope de açúcar invertido, regulador de acidez (fosfatos de potássio), melaço, óleo de girassol e/ou óleo de palma, antioxidante (extrato rico em tocoferóis), ferro, vitamina C, niacina, ácido pantoténico, ácido fólico, vitamina B6, riboflavina, vitamina D.",
+   "ingredient_names": [
+    "Wholemeal oat flour",
+    "Sugar",
+    "Wheat starch",
+    "E170i",
+    "Salt",
+    "Invert sugar syrup",
+    "E340",
+    "Molasses",
+    "Sunflower oil",
+    "Palm oil",
+    "E306",
+    "Iron",
+    "Vitamins",
+    "Vitamin c",
+    "E375",
+    "Pantothenic acid",
+    "Folic acid",
+    "Vitamin b6",
+    "E101",
+    "Vitamin d"
+   ],
+   "additives_tags": [
+    "en:e340"
+   ],
+   "labels_tags": [
+    "en:no-artificial-colors",
+    "en:no-artificial-flavors",
+    "en:no-colorings",
+    "en:nutriscore",
+    "en:source-of-fibre",
+    "en:green-dot",
+    "en:high-fibres",
+    "en:no-artificial-colours-or-flavours",
+    "en:nutriscore-grade-a",
+    "pt:Cereais-imtegrais"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "a"
+  },
+  {
+   "code": "3387390331523",
+   "name": "Cheerios",
+   "names": [
+    "Cheerios",
+    "NESTLE CHEERIOS Céréales 375g"
+   ],
+   "brands": "Cheerios, Nestlé",
+   "url": "https://world.openfoodfacts.org/product/3387390331523",
+   "ingredients_text": "Δημητριακά ( αλεύριβρμης ολικής άλεσης 26,79%, αλεύρι σταριού ολικής άλεσης, 26,79%, αλεύρι κριθαριού ολικής άλεσης 16,4% , αλεύρι καλαμποκιού ολικής άλεσης 29%, ρυζάλευρο ολικής άλεσης 2%, ζάχαρη, άμυλο σιταριού, μέλί 3.9%, μερικς μβερτοποιημένο σιρόπι καστανής ζάκαρης, αλάτ, ρυθμιστής οξύτητας: φωσφορικά άλατα του καλίου, αρωματική ύλη, αντιοξειδωτικό: τοκοφερόλες, χρωστική: ειχύλισμα αννάτο. Βιταμίνη C, Νίασίνη, Παντοβενικό οξύ, Βιταμίνη Β6, Ριβοφλάβίνη Β2), δολικό οξύ (φολασίνη ), Βιταμίνη D, Ασβέστιο, Σίδήρος. ΠΙΘΑΝΟΝ ΝΑ ΠΕΡΙΕΧΕΙ ΓΑΛΑ, ΦΙΣΤΙΚΙΑ ΚΑΙ ΑΛΛΟΥΣ ΞΗΡΟΥΣ ΚΑΡΠΟΥΣ",
+   "ingredient_names": [
+    "Wholemeal oat flour",
+    "Whole wheat flour",
+    "Sugar",
+    "Wholemeal barley flour",
+    "Wheat flour",
+    "Invert sugar syrup",
+    "Honey",
+    "E170i",
+    "Salt",
+    "Sunflower oil",
+    "Molasses",
+    "Natural flavouring",
+    "E306",
+    "Iron",
+    "Vitamins",
+    "Vitamin c",
+    "E375",
+    "Pantothenic acid",
+    "Folic acid",
+    "Vitamin b6",
+    "E101i",
+    "Vitamin d"
+   ],
+   "additives_tags": [
+    "en:e306"
+   ],
+   "labels_tags": [
+    "en:nutriscore",
+    "en:rainforest-alliance",
+    "en:made-in-france",
+    "en:nutriscore-grade-c",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals",
+    "en:cereals-with-honey"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "8445291301948",
+   "name": "Multigrain Cheerios",
+   "names": [
+    "Multigrain Cheerios"
+   ],
+   "brands": "Nestlé",
+   "url": "https://world.openfoodfacts.org/product/8445291301948",
+   "ingredients_text": "whole grain oat flour (31,9%), whole grain wheat flour (29,6%), whole grain barley flour (18,2%), sugar, wheat flour (contains calcium carbonate, vitamin b3, iron, vitamin b1), invert sugar syrup, calcium carbonate, sunflower oil, molasses, salt, caramelised sugar syrup, colours: carotene, annatto norbixin, antioxidant: tocopherols, iron, vitamins c, b3, b5, b9, d, b6, b2",
+   "ingredient_names": [
+    "Oat flour",
+    "Wheat flour",
+    "Barley flour",
+    "Sugar",
+    "Invert sugar syrup",
+    "E170i",
+    "Sunflower oil",
+    "Molasses",
+    "Salt",
+    "Caramelised sugar syrup",
+    "E160a",
+    "E160b",
+    "E306",
+    "Iron",
+    "Vitamins",
+    "Vitamin c",
+    "E375",
+    "Pantothenic acid",
+    "Folic acid",
+    "Vitamin d",
+    "Vitamin b6",
+    "E101",
+    "Thiamin"
+   ],
+   "additives_tags": [
+    "en:e160a",
+    "en:e160b",
+    "en:e160bii",
+    "en:e306"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0016000275263",
+   "name": "Cheerios",
+   "names": [
+    "Cheerios"
+   ],
+   "brands": "General Mills",
+   "url": "https://world.openfoodfacts.org/product/0016000275263",
+   "ingredients_text": "Whole Grain Oats. Corn Starch, Sugar, Salt, Tripotassium Phosphate. Vitamin E (mixed tocopherols) Added to Preserve Freshness. Vitamins and Minerals: Calcium Carbonate, Iron and Zinc (mineral nutrients), Vitamin C (sodium ascorbate), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin A (palmitate), Vitamin B₁ (thiamin mononitrate), A B Vitamin (folic acid), Vitamin B12, Vitamin D3.",
+   "ingredient_names": [
+    "Oat",
+    "Corn starch",
+    "Sugar",
+    "Salt",
+    "E340iii",
+    "Vitamin e",
+    "Added to Preserve Freshness",
+    "Vitamins",
+    "Minerals",
+    "Iron",
+    "Zinc",
+    "Vitamin c",
+    "A B Vitamin",
+    "Vitamin b6",
+    "Pyridoxine hydrochloride",
+    "Vitamin a",
+    "Vitamin B₁",
+    "A B vitamins",
+    "Folic acid",
+    "Vitamin b12",
+    "Cholecalciferol",
+    "E306",
+    "E170i",
+    "Mineral nutrients",
+    "E301",
+    "E375",
+    "Retinyl palmitate",
+    "Thiamin mononitrate"
+   ],
+   "additives_tags": [
+    "en:e340",
+    "en:e340iii"
+   ],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:kosher",
+    "en:no-artificial-flavors",
+    "en:orthodox-union-kosher",
+    "en:Verified"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0016000170032",
+   "name": "Cheerios",
+   "names": [
+    "Cheerios"
+   ],
+   "brands": "General Mills",
+   "url": "https://world.openfoodfacts.org/product/0016000170032",
+   "ingredients_text": "Whole Grain Oats, Corn Starch, Sugar, Salt, Tripotassium Phosphate. Vitamin E (mixed tocopherols) (added for freshness). Vitamins and Minerals: Calcium Carbonate, Iron and Zinc (mineral nutrients), Vitamin C (sodium ascorbate), A B Vitamin (niacinamide), Vitamin B6 (pyridoxine hydrochloride), Vitamin A (palmitate), Vitamin B₁ (thiamin mononitrate), A B Vitamin (folic acid), Vitamin B12, Vitamin D3.",
+   "ingredient_names": [
+    "Oat",
+    "Corn starch",
+    "Sugar",
+    "Salt",
+    "E340iii",
+    "Vitamin e",
+    "Vitamins",
+    "Minerals",
+    "Iron",
+    "Zinc",
+    "Vitamin c",
+    "B Vitamin",
+    "Vitamin b6",
+    "Pyridoxine hydrochloride",
+    "Vitamin a",
+    "Thiamin",
+    "B vitamins",
+    "Folic acid",
+    "Vitamin b12",
+    "Cholecalciferol",
+    "E306",
+    "Added for freshness",
+    "E170i",
+    "Mineral nutrients",
+    "E301",
+    "E375",
+    "Retinyl palmitate",
+    "Thiamin mononitrate"
+   ],
+   "additives_tags": [
+    "en:e306",
+    "en:e340",
+    "en:e340iii"
+   ],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:kosher",
+    "en:no-artificial-flavors",
+    "en:orthodox-union-kosher"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "7613036669498",
+   "name": "CHEERIOS BIO Céréale 375g",
+   "names": [
+    "CHEERIOS BIO Céréale 375g"
+   ],
+   "brands": "Cheerios, Nestlé",
+   "url": "https://world.openfoodfacts.org/product/7613036669498",
+   "ingredients_text": "Farine d'AVOINE complète* 29,7%, Farine de BLE complet* 29,7%, farine d'ORGE complète* 18,3%, sucre*, farine de BLE*, miel* 3,8%, huile de tournesol*, sirop de sucre inverti*, sel, arôme naturel de miel, mélasse*, antioxydant : extrait riche en tocophérols. *Ingrédients issus de l'agriculture biologique. Peut contenir du LAIT et des FRUITS A COQUE.",
+   "ingredient_names": [
+    "Wholemeal oat flour",
+    "Whole wheat flour",
+    "Wholemeal barley flour",
+    "Sugar",
+    "Wheat flour",
+    "Honey",
+    "Sunflower oil",
+    "Invert sugar syrup",
+    "Salt",
+    "Natural honey flavouring",
+    "Molasses",
+    "E306"
+   ],
+   "additives_tags": [
+    "en:e306"
+   ],
+   "labels_tags": [
+    "en:organic",
+    "en:eu-organic",
+    "en:fr-bio-01",
+    "en:green-dot",
+    "en:no-palm-oil",
+    "en:nutriscore",
+    "en:nutriscore-grade-a",
+    "fr:ab-agriculture-biologique",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "8445290345608",
+   "name": "Multigrain Cheerios",
+   "names": [
+    "Multigrain Cheerios"
+   ],
+   "brands": "Nestlé",
+   "url": "https://world.openfoodfacts.org/product/8445290345608",
+   "ingredients_text": "whole grain oat flour (29,5%) , whole grain wheat (29,5%), whole grain barley flour (17,8%), sugar, wheat starch, invert sugar syrup, whole grain maize flour (2,0%), whole grain rice flour (2,0%), sunflower oil, calcium carbonate, salt, molasses, caramelised sugar syrup, colours: annatto norbixin, carotene, antioxidant: tocopherols, iron, vitamin c, b3, b5, b9, d, b6, b2, allergy advice:    for allergens, including cereals containing gluten, see ingredients in bold,",
+   "ingredient_names": [
+    "Oat flour",
+    "Wheat",
+    "Barley flour",
+    "Sugar",
+    "Wheat starch",
+    "Invert sugar syrup",
+    "Corn flour",
+    "Rice flour",
+    "Sunflower oil",
+    "E170i",
+    "Salt",
+    "Molasses",
+    "Caramelised sugar syrup",
+    "Colour",
+    "E160a",
+    "Antioxidant",
+    "Iron",
+    "Vitamins",
+    "Vitamin c",
+    "E375",
+    "Pantothenic acid",
+    "Folic acid",
+    "Vitamin d",
+    "Vitamin b6",
+    "E101",
+    "Cereals containing gluten",
+    "E160b",
+    "E306"
+   ],
+   "additives_tags": [
+    "en:e160a",
+    "en:e160b",
+    "en:e160bii",
+    "en:e306"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:cereals-and-their-products",
+    "en:breakfast-cereals",
+    "en:extruded-cereals"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0016000435094",
+   "name": "Toasted Whole Grain Oat Cereal",
+   "names": [
+    "Toasted Whole Grain Oat Cereal"
+   ],
+   "brands": "Cheerios",
+   "url": "https://world.openfoodfacts.org/product/0016000435094",
+   "ingredients_text": "Whole Grain Oats, Corn Starch, Sugar, Salt, Tripotassium Phosphate. Vitamin E (mixed tocopherols) (Added to Preserve Freshness). Vitamins and Minerals [Calcium Carbonate, Iron (mineral), Zinc (mineral), Vitamin C (sodium ascorbate), niacinamide, Vitamin B6 (pyridoxine hydrochloride), Vitamin A (palmitate), Vitamin B1 (thiamin mononitrate), folic acid, Vitamin B12, Vitamin D3].",
+   "ingredient_names": [
+    "Oat",
+    "Corn starch",
+    "Sugar",
+    "Salt",
+    "E340iii",
+    "Vitamin e",
+    "Vitamins",
+    "Minerals",
+    "E306",
+    "Added to Preserve Freshness",
+    "E170i",
+    "Iron",
+    "Zinc",
+    "Vitamin c",
+    "E375",
+    "Vitamin b6",
+    "Pyridoxine hydrochloride",
+    "Vitamin a",
+    "Thiamin",
+    "Thiamin mononitrate",
+    "Folic acid",
+    "Vitamin b12",
+    "Cholecalciferol",
+    "E301",
+    "Retinyl palmitate"
+   ],
+   "additives_tags": [
+    "en:e306",
+    "en:e340",
+    "en:e340iii"
+   ],
+   "labels_tags": [
+    "en:no-gluten",
+    "en:no-gmos",
+    "en:kosher",
+    "en:limited-edition",
+    "en:lowers-cholesterol",
+    "en:orthodox-union-kosher",
+    "en:whole-grain"
+   ],
+   "categories_tags": [
+    "en:plant-based-foods-and-beverages",
+    "en:plant-based-foods",
+    "en:breakfasts",
+    "en:cereals-and-potatoes",
+    "en:specific-products",
+    "en:cereals-and-their-products",
+    "en:products-for-specific-diets",
+    "en:breakfast-cereals",
+    "en:products-without-gluten",
+    "en:extruded-cereals",
+    "en:breakfast-cereals-puffed-cereals-wholemeal-fortified-with-vitamins-and-chemical-elements"
+   ],
+   "nova_group": 3,
+   "nutriscore_grade": "c"
+  }
+ ]
+}

@@ -1,0 +1,386 @@
+{
+ "query": "Nutella",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "3017620422003",
+   "name": "Nutella",
+   "names": [
+    "Nutella"
+   ],
+   "brands": "Ferrero, Nutella",
+   "url": "https://world.openfoodfacts.org/product/3017620422003",
+   "ingredients_text": "sugar, palm oil, HAZELNUTS (13%), skimmed MILK powder (8.7%), low-fat cocoa (7.4%), emulsifiers: lecithins (SOYA), vanillin.",
+   "ingredient_names": [
+    "Sugar",
+    "Palm oil",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Fat reduced cocoa",
+    "E322",
+    "Vanillin"
+   ],
+   "additives_tags": [
+    "en:e322"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:breakfasts",
+    "en:desserts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "fr:pates-a-tartiner",
+    "en:chocolate-spreads",
+    "en:hazelnut-spreads",
+    "en:cocoa-and-hazelnuts-spreads",
+    "en:confectionary-based-spreads"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "3017620425035",
+   "name": "Nutella",
+   "names": [
+    "Nutella"
+   ],
+   "brands": "Nutella, FERRERO FRANCE COMMERCIALE",
+   "url": "https://world.openfoodfacts.org/product/3017620425035",
+   "ingredients_text": "UARE ALLE CAD be nutella FERRERO Da co 2252 336 KALE",
+   "ingredient_names": [
+    "Sugar",
+    "Palm oil",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Fat reduced cocoa",
+    "E322",
+    "Vanillin",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:no-colorings",
+    "en:no-preservatives",
+    "en:no-hydrogenated-fats",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:breakfasts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "fr:pates-a-tartiner",
+    "en:chocolate-spreads",
+    "en:hazelnut-spreads",
+    "en:cocoa-and-hazelnuts-spreads",
+    "en:confectionary-based-spreads",
+    "en:pates-a-tartiner-au-chocolat",
+    "en:pates-a-tartiner-aux-noisettes",
+    "en:pates-a-tartiner-aux-noisettes-et-au-cacao",
+    "en:petit-dejeuners",
+    "en:produits-a-tartiner",
+    "en:produits-a-tartiner-sucres"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "3017620429484",
+   "name": "Nutella",
+   "names": [
+    "Nutella"
+   ],
+   "brands": "Nutella, Ferrero",
+   "url": "https://world.openfoodfacts.org/product/3017620429484",
+   "ingredients_text": "Sucre, huile de palme, NOISETTES 13%, LAIT écrémé en poudre 8,7%, cacao maigre 7,4%, émulsifiants : lécithines [ SOJA ] vanilline",
+   "ingredient_names": [
+    "Sugar",
+    "Palm oil",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Fat reduced cocoa",
+    "E322",
+    "Vanillin",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:no-preservatives",
+    "en:green-dot",
+    "en:no-colorings",
+    "en:no-hydrogenated-fats",
+    "fr:triman",
+    "en:Certifié par SGS"
+   ],
+   "categories_tags": [
+    "en:breakfasts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "fr:pates-a-tartiner",
+    "en:chocolate-spreads",
+    "en:hazelnut-spreads",
+    "en:cocoa-and-hazelnuts-spreads",
+    "en:confectionary-based-spreads"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500426494",
+   "name": "Nutella Plant-Based",
+   "names": [
+    "Nutella Plant-Based"
+   ],
+   "brands": "Ferrero",
+   "url": "https://world.openfoodfacts.org/product/8000500426494",
+   "ingredients_text": "Sugar, palm oil, HAZELNUTS (13%), chickpeas, fat-reduced cocoa powder (7.4%), powdered rice syrup, emulsifier: lecithins (SOYA), salt, flavourings. May contain MILK because the product is manufactured in a facility which handles milk. SUITABLE FOR VEGANS",
+   "ingredient_names": [
+    "INGREDIENTS",
+    "Palm oil",
+    "HAZELNUTS",
+    "Chickpeas",
+    "Fat-reduced cocoa powder",
+    "Powdered rice syrup",
+    "Emulsifier",
+    "Salt",
+    "Flavourings",
+    "May contain MILK because the product is manufactured in a facility which handles milk",
+    "SUITABLE FOR VEGANS NUTRITIONAL INFORMATION * Der",
+    "Sugar",
+    "Lecithins",
+    "SOYA"
+   ],
+   "additives_tags": [
+    "en:e322"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:vegan",
+    "en:vegetarian-society-approved",
+    "en:plant-based",
+    "en:vegetarian-society-approved-vegan",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:breakfasts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "fr:pates-a-tartiner",
+    "en:hazelnut-spreads",
+    "en:chocolate-spreads",
+    "en:cocoa-and-hazelnuts-spreads"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "80176800",
+   "name": "Nutella 750g",
+   "names": [
+    "Nutella 750g",
+    "Nutella"
+   ],
+   "brands": "Ferrero",
+   "url": "https://world.openfoodfacts.org/product/80176800",
+   "ingredients_text": "Sugar, vegetable fat (palm), hazelnuts (13%), skimmed milk powder (8.7%), fat-reduced cocoa powder (7.4%), emulsifier: lecithins (soya), flavouring (vanillin).",
+   "ingredient_names": [
+    "Sugar",
+    "Palm oil",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Fat reduced cocoa",
+    "E322",
+    "Vanillin"
+   ],
+   "additives_tags": [
+    "en:e322"
+   ],
+   "labels_tags": [
+    "en:made-in-poland",
+    "en:green-dot"
+   ],
+   "categories_tags": [
+    "en:breakfasts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "fr:pates-a-tartiner",
+    "en:chocolate-spreads",
+    "en:hazelnut-spreads",
+    "en:cocoa-and-hazelnuts-spreads"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500310427",
+   "name": "Nutella B-ready",
+   "names": [
+    "Nutella B-ready",
+    "Biscuits NUTELLA Biscuits Noisettes et Cacao x22 - 304g"
+   ],
+   "brands": "Ferrero Technical Services Srl, Nutella biscuits",
+   "url": "https://world.openfoodfacts.org/product/8000500310427",
+   "ingredients_text": "Crema alle nocciole e al cacao 81,5% (zucchero, olio di palma, nocciole 13%, latte scremato in polvere 8,7%, cacao magro 7,4%, emulsionanti: lecitine (soia); vanillina), cialda 16% (farina di frumento, lievito di birra, estratto di malto d'orzo, sale, latte scremato in polvere, emulsionanti: lecitine (soia), proteine di frumento, proteine del latte), chicchi di soia 2,5%.",
+   "ingredient_names": [
+    "Hazelnut and cocoa spread",
+    "Wheat flour",
+    "Vegetable fat",
+    "Cane sugar",
+    "Lactose",
+    "Wheat bran",
+    "Milk powder",
+    "Honey",
+    "E450i",
+    "E500ii",
+    "E503ii",
+    "Barley malt flour",
+    "Fat reduced cocoa powder",
+    "Salt",
+    "Malted barley",
+    "Corn",
+    "Wheat starch",
+    "E322",
+    "Vanillin",
+    "Sugar",
+    "Palm oil",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Fat reduced cocoa",
+    "Palm kernel oil",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i",
+    "en:e450",
+    "en:e450i",
+    "en:e500",
+    "en:e500ii",
+    "en:e503",
+    "en:e503ii"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "en:no-preservatives",
+    "en:made-in-italy",
+    "fr:Ponto Verde"
+   ],
+   "categories_tags": [
+    "en:snacks",
+    "en:sweet-snacks",
+    "en:biscuits-and-cakes",
+    "en:biscuits-and-crackers",
+    "en:biscuits",
+    "en:biscuits-cookies-shelf-stable",
+    "en:Biscotti",
+    "en:Snack dolci"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "59032823",
+   "name": "nutella 630 g",
+   "names": [
+    "nutella 630 g",
+    "nutella"
+   ],
+   "brands": "Nutella, Ferrero, Nutellagg",
+   "url": "https://world.openfoodfacts.org/product/59032823",
+   "ingredients_text": "Sugar, Palm Oil, Hazelnuts (13%), Skim Milk Powder (8.7%), Cocoa (7.4%), Soy Lecithin As Emulsifier,Vanillin.",
+   "ingredient_names": [
+    "Sugar",
+    "Palm oil",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Fat reduced cocoa",
+    "E322",
+    "Vanillin",
+    "Soya lecithin"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i"
+   ],
+   "labels_tags": [
+    "en:vegetarian",
+    "en:no-gluten",
+    "fr:triman"
+   ],
+   "categories_tags": [
+    "en:breakfasts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "en:spreadable-fats",
+    "fr:pates-a-tartiner",
+    "en:hazelnut-spreads",
+    "en:chocolate-spreads",
+    "en:cocoa-and-hazelnuts-spreads",
+    "en:confectionary-based-spreads",
+    "en:Creme-para-barrar-de-avelã",
+    "en:Creme-para-barrar-de-avelã-e-cacau",
+    "en:Pequenos-alomoços"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  },
+  {
+   "code": "8000500179864",
+   "name": "Nutella",
+   "names": [
+    "Nutella"
+   ],
+   "brands": "Ferrero",
+   "url": "https://world.openfoodfacts.org/product/8000500179864",
+   "ingredients_text": "Sucre, graisse végétale (palme), noisettes (13%), lait écrémé en poudre (8,7%), cacao maigre en poudre (7,4%), émulsifiant: lécithines (soja)(0,43%), arôme: vanilline (0,02%).",
+   "ingredient_names": [
+    "Sugar",
+    "Vegetable fat",
+    "Hazelnut",
+    "Skimmed milk powder",
+    "Fat reduced cocoa powder",
+    "E322",
+    "Flavouring",
+    "Palm oil",
+    "Soya lecithin",
+    "Vanillin flavour"
+   ],
+   "additives_tags": [
+    "en:e322",
+    "en:e322i"
+   ],
+   "labels_tags": [
+    "en:sustainable",
+    "en:no-gluten",
+    "en:sustainable-palm-oil",
+    "en:roundtable-on-sustainable-palm-oil"
+   ],
+   "categories_tags": [
+    "en:breakfasts",
+    "en:spreads",
+    "en:sweet-spreads",
+    "fr:pates-a-tartiner",
+    "en:hazelnut-spreads",
+    "en:chocolate-spreads",
+    "en:cocoa-and-hazelnuts-spreads"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "e"
+  }
+ ]
+}

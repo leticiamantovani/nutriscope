@@ -1,0 +1,196 @@
+{
+ "query": "Red Bull Sugarfree",
+ "recorded_on": "2026-12-17",
+ "candidates": [
+  {
+   "code": "0611269716467",
+   "name": "Red Bull Sugarfree",
+   "names": [
+    "Red Bull Sugarfree"
+   ],
+   "brands": "Red Bull",
+   "url": "https://world.openfoodfacts.org/product/0611269716467",
+   "ingredients_text": "Carbonated Water, Citric Acid, Taurine, Natural and Artificial Flavors, Sodium Bicarbonate (Baking Soda) Magnesium Carbonate, Colors, Caffeine, Sucralose, Xanthan Gum, Acesulfame K, Niacinamide, Pyridoxine HCI (Vitamin B6), Calcium O Pantothenate, Vitamin B12",
+   "ingredient_names": [
+    "Carbonated water",
+    "E330",
+    "Taurine",
+    "Natural and artificial flavouring",
+    "E500ii",
+    "E504i",
+    "Colour",
+    "Caffeine",
+    "E955",
+    "E415",
+    "E950",
+    "E375",
+    "Pyridoxine HCI",
+    "Calcium O Pantothenate",
+    "Vitamin b12"
+   ],
+   "additives_tags": [
+    "en:e330",
+    "en:e415",
+    "en:e500",
+    "en:e500ii",
+    "en:e950",
+    "en:e955"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:soft-drinks",
+    "en:carbonated-drinks",
+    "en:flavoured-soft-drinks",
+    "en:sodas",
+    "en:functional-drinks",
+    "en:energy-drinks",
+    "en:energy-drink-without-sugar-and-with-artificial-sweeteners",
+    "en:sweetened-beverages"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "unknown"
+  },
+  {
+   "code": "90457517",
+   "name": "Red Bull Sugarfree",
+   "names": [
+    "Red Bull Sugarfree",
+    "Red Bull Zero"
+   ],
+   "brands": "Red Bull",
+   "url": "https://world.openfoodfacts.org/product/90457517",
+   "ingredients_text": "Nährstoffbezugswerte ten: Wasser, Säuerungsmittel (Citronensäure), Kohler nesiumcarbonate), Koffein (0,03%), Süßungsmittel Tourin (0,4%), Säureregulatoren (Natriumcarbona Soulose, Acesulfam K), Vitamine (Niacin, Pantothen € 9045 75 17 säure, B6, B12), Aromen, Verdickungsmittel (Xanthan), Farbstoffe (Zuckerkulör, Riboflavine). Red Bull GmbH, Am Brunnen 1, 5330 Fuschl am See, Österreich Pasteurisiert.",
+   "ingredient_names": [
+    "Nährstoffbezugswerte ten",
+    "E330",
+    "Kohler nesiumcarbonate",
+    "Caffeine",
+    "Süßungsmittel Tourin",
+    "Natriumcarbona Soulose",
+    "E950",
+    "Vitamins",
+    "Flavouring",
+    "E415",
+    "E150a",
+    "E101i",
+    "Red Bull GmbH",
+    "Am Brunnen 1",
+    "Fuschl am See",
+    "Österreich Pasteurisiert"
+   ],
+   "additives_tags": [
+    "en:e101",
+    "en:e101i",
+    "en:e150a",
+    "en:e330",
+    "en:e415",
+    "en:e950"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:functional-drinks",
+    "en:energy-drinks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "0180854000606",
+   "name": "Red Bull Sugarfree",
+   "names": [
+    "Red Bull Sugarfree"
+   ],
+   "brands": "Red Bull",
+   "url": "https://world.openfoodfacts.org/product/0180854000606",
+   "ingredients_text": "Carbonated water, Citric acid, Taurine, Sodium bicarbonate, Magnesium carbonate, Caffeine, Acesulfame-potassium, Aspartame (phenylalanine), Niacin, Pantothenate, Vitamin B6, Vitamin B12, Xanthan gum, Artificial flavour, Colour",
+   "ingredient_names": [
+    "Carbonated water",
+    "E330",
+    "Taurine",
+    "E500ii",
+    "E504i",
+    "Caffeine",
+    "E950",
+    "E951",
+    "E375",
+    "Pantothenate",
+    "Vitamins",
+    "Vitamin b6",
+    "Vitamin b12",
+    "E415",
+    "Artificial flavouring",
+    "Colour"
+   ],
+   "additives_tags": [
+    "en:e330",
+    "en:e415",
+    "en:e500",
+    "en:e500ii",
+    "en:e950",
+    "en:e951"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:functional-drinks",
+    "en:energy-drinks",
+    "en:energy-drink-without-sugar-and-with-artificial-sweeteners"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  },
+  {
+   "code": "90453601",
+   "name": "Red Bull sugarfree",
+   "names": [
+    "Red Bull sugarfree"
+   ],
+   "brands": "Red Bull",
+   "url": "https://world.openfoodfacts.org/product/90453601",
+   "ingredients_text": "koolzuurhoudend water, voedingszuur (citroenzuur, taurine (0,4%), zuurteregelaars (natriumcarbonaten, magnesiumcarbonaten), cafeïne (0,03%), zoetstoffen (sucralose, acesulfaam-K), vitaminen (niacine, pantotheenzuur, riboflavine, vitamine B6, vitamine B12), aroma's, verdikkingsmiddel (xanthaangom, kleurstof (karamel).",
+   "ingredient_names": [
+    "Carbonated water",
+    "Acid",
+    "E330",
+    "Taurine",
+    "E500",
+    "E504",
+    "Caffeine",
+    "E955",
+    "E950",
+    "Vitamins",
+    "Flavouring",
+    "Thickener",
+    "E415",
+    "E150"
+   ],
+   "additives_tags": [
+    "en:e150",
+    "en:e330",
+    "en:e415",
+    "en:e500",
+    "en:e504",
+    "en:e950",
+    "en:e955"
+   ],
+   "labels_tags": [],
+   "categories_tags": [
+    "en:beverages-and-beverages-preparations",
+    "en:beverages",
+    "en:non-alcoholic-beverages",
+    "en:functional-drinks",
+    "en:energy-drinks"
+   ],
+   "nova_group": 4,
+   "nutriscore_grade": "c"
+  }
+ ]
+}
