@@ -30,3 +30,9 @@ ALLOWED_ORIGINS = [
 ]
 # Optional regex for dynamic origins, e.g. Vercel preview deployments.
 ALLOWED_ORIGIN_REGEX = os.getenv("ALLOWED_ORIGIN_REGEX") or None
+# Per-client limits on /analyze. Each run costs several LLM calls.
+RATE_LIMIT_PER_MINUTE = int(os.getenv("RATE_LIMIT_PER_MINUTE", "5"))
+RATE_LIMIT_PER_HOUR = int(os.getenv("RATE_LIMIT_PER_HOUR", "30"))
+# Header the edge proxy sets to the real client IP (Railway: X-Real-IP).
+# Empty string falls back to the socket address.
+RATE_LIMIT_CLIENT_IP_HEADER = os.getenv("RATE_LIMIT_CLIENT_IP_HEADER", "X-Real-IP")

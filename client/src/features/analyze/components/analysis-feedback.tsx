@@ -50,16 +50,12 @@ export interface ErrorStateProps extends FeedbackActions {
 
 /** Generic failure with a clear retry path. */
 export function ErrorState({ failure, onRetry, onEdit }: ErrorStateProps) {
-  const isNetwork = failure.kind === "network";
+  const { stamp, title, description } = describeFailure(failure);
   return (
     <EmptyState
-      stamp={isNetwork ? "No signal" : "Misprint"}
-      title={isNetwork ? "We couldn't connect" : "The analysis failed"}
-      description={
-        isNetwork
-          ? "Check your connection and try again. What you typed is still in the search box."
-          : failure.message || "Something went wrong while reading this product."
-      }
+      stamp={stamp}
+      title={title}
+      description={description}
       action={
         <>
           <Button size="lg" onClick={onRetry}>
@@ -73,6 +69,37 @@ export function ErrorState({ failure, onRetry, onEdit }: ErrorStateProps) {
       }
     />
   );
+}
+
+function describeFailure(failure: AnalyzeFailure) {
+  switch (failure.kind) {
+    case "network":
+      return {
+        stamp: "No signal",
+        title: "We couldn't connect",
+        description:
+          "Check your connection and try again. What you typed is still in the search box.",
+      };
+    case "rate_limited": {
+      const seconds = Number(failure.message);
+      const wait =
+        seconds > 0
+          ? `in ${seconds < 90 ? `${seconds} seconds` : `${Math.ceil(seconds / 60)} minutes`}`
+          : "in a moment";
+      return {
+        stamp: "Slow down",
+        title: "Too many analyses",
+        description: `You've hit the limit for now. Try again ${wait}.`,
+      };
+    }
+    default:
+      return {
+        stamp: "Misprint",
+        title: "The analysis failed",
+        description:
+          failure.message || "Something went wrong while reading this product.",
+      };
+  }
 }
 
 /** Inline notice shown above partial results when the stream broke. */

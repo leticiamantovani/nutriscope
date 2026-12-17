@@ -5,7 +5,7 @@ import {
   useQuery,
 } from "@tanstack/react-query";
 import { useMemo } from "react";
-import { analyzeClient } from "../api";
+import { AnalyzeRateLimitError, analyzeClient } from "../api";
 import {
   EMPTY_ANALYSIS,
   derivePhase,
@@ -59,6 +59,12 @@ export function useAnalyze(query: string | null): UseAnalyzeResult {
   const failure = useMemo<AnalyzeFailure | null>(() => {
     if (data?.failure) return data.failure;
     if (!error) return null;
+    if (error instanceof AnalyzeRateLimitError) {
+      return {
+        kind: "rate_limited",
+        message: error.retryAfterSeconds ? String(error.retryAfterSeconds) : "",
+      };
+    }
     return hasPartialData(data)
       ? { kind: "interrupted", message: error.message }
       : { kind: "network", message: error.message };

@@ -12,12 +12,15 @@ import type {
  * - `not_found`: backend could not identify the product (specific UX).
  * - `interrupted`: the stream broke after partial data arrived.
  * - `network`: the request never produced data.
+ * - `rate_limited`: the API refused the run (429); `message` holds the
+ *   seconds to wait, or is empty when unknown.
  * - `unknown`: anything else the backend reports.
  */
 export type AnalyzeFailureKind =
   | "not_found"
   | "interrupted"
   | "network"
+  | "rate_limited"
   | "unknown";
 
 export interface AnalyzeFailure {

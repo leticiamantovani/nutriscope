@@ -1,5 +1,9 @@
 import type { AnalyzeRequest, AnalyzeStreamEvent } from "../../model/types";
-import { AnalyzeTransportError, type AnalyzeClient } from "../analyze-client";
+import {
+  AnalyzeRateLimitError,
+  AnalyzeTransportError,
+  type AnalyzeClient,
+} from "../analyze-client";
 
 /**
  * Real transport. Expects `POST {baseUrl}/analyze` answering
@@ -33,6 +37,10 @@ export function createHttpAnalyzeClient({
         throw new AnalyzeTransportError("Could not connect to the API", cause);
       }
 
+      if (response.status === 429) {
+        const retryAfter = Number(response.headers.get("Retry-After"));
+        throw new AnalyzeRateLimitError(retryAfter > 0 ? retryAfter : null);
+      }
       if (!response.ok || !response.body) {
         throw new AnalyzeTransportError(`API responded ${response.status}`);
       }

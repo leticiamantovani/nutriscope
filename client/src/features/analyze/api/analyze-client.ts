@@ -29,3 +29,11 @@ export class AnalyzeTransportError extends Error {
     this.name = "AnalyzeTransportError";
   }
 }
+
+/** Thrown when the API refuses the run because of its rate limit (429). */
+export class AnalyzeRateLimitError extends AnalyzeTransportError {
+  constructor(readonly retryAfterSeconds: number | null) {
+    super("Too many analyses");
+    this.name = "AnalyzeRateLimitError";
+  }
+}

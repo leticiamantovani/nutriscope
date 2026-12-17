@@ -16,4 +16,4 @@ export const analyzeClient: AnalyzeClient = apiUrl
   : createMockAnalyzeClient();
 
 export type { AnalyzeClient, AnalyzeStreamOptions } from "./analyze-client";
-export { AnalyzeTransportError } from "./analyze-client";
+export { AnalyzeRateLimitError, AnalyzeTransportError } from "./analyze-client";

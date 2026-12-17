@@ -11,4 +11,6 @@ def add_cors_middleware(app: FastAPI) -> None:
         allow_origin_regex=ALLOWED_ORIGIN_REGEX,
         allow_methods=["*"],
         allow_headers=["*"],
+        # Lets the browser read how long to wait after a 429.
+        expose_headers=["Retry-After"],
     )

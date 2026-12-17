@@ -47,7 +47,11 @@ export function AnalysisPanel({
   onEdit,
 }: AnalysisPanelProps) {
   const isNotFound = failure?.kind === "not_found";
-  const isHardError = failure && (failure.kind === "network" || failure.kind === "unknown");
+  const isHardError =
+    failure &&
+    (failure.kind === "network" ||
+      failure.kind === "rate_limited" ||
+      failure.kind === "unknown");
   const isInterrupted = failure?.kind === "interrupted";
 
   return (
